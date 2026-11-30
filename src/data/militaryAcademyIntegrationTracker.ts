@@ -15,19 +15,19 @@ export const militaryAcademyIntegrationTracker: PublicInterestWatchCase = {
     en: "Will Merging the Service Academies Make the Military Stronger?",
   },
   summary: {
-    "ko": "국방부는 11월 18일 4년 통합교육안을 수정했습니다. 2029학년도 신입생부터 1·4학년은 함께, 2·3학년은 각 군 사관학교에서 교육하고 선발도 각 군이 맡는다는 계획입니다. 충청권 육사 이전 부지, 설치법, 총사업비와 ROTC·학사장교 교육 방안을 추적합니다.",
-    "en": "On November 18, the Defense Ministry revised its plan for four years of joint instruction. Starting with the 2029 intake, cadets would train jointly in years one and four and at their service academies in years two and three. Each service would continue to select its cadets. This tracker follows the Army academy’s new site, legislation, costs and officer training outside the academies."
+    "ko": "국방부는 7월의 자운대 4년 통합안을 11월 18일 ‘1+2+1’로 바꾸고, 27일에는 창설추진단의 12월 2일 출범 계획을 발표했습니다. 2029학년도 신입생은 1·4학년에 함께 배우고 2·3학년에 각 군 교육을 받습니다. 약 1조 5천억 원으로 보도된 사업비 추산의 근거와 실제 예산, 육군 캠퍼스 부지, 후속 입법을 추적합니다.",
+    "en": "The ministry replaced its July plan for four years at Jaun-dae with joint instruction in years one and four and service-specific education in years two and three, starting with the 2029 intake. On November 27 it announced a December 2 launch date for the task force. This tracker follows the basis for the reported KRW 1.5 trillion estimate, funding, legislation and the Army campus site."
   },
   status: {
-    "ko": "11월 18일 수정안 · 1·4학년 통합, 2·3학년 군별 교육",
-    "en": "November 18 revision · Joint instruction in years one and four"
+    "ko": "1+2+1 수정안 · 12월 2일 창설추진단 출범 예정",
+    "en": "Revised 1–2–1 plan · Task force scheduled to launch December 2"
   },
   openedAt: "2025-06-26",
   publishedAt: "2026-09-17",
-  updatedAt: "2026-11-20",
+  updatedAt: "2026-11-30",
   nextCheck: {
-    "ko": "국군사관학교 설치법 발의·심사, 충청권 육사 이전 부지 선정, 자운대 공동교육 시설과 총사업비, 2029학년도 모집 일정, ROTC·학사장교 합동교육 계획 공개를 확인합니다.",
-    "en": "Follow the academy bill, selection of a new Army academy site in the Chungcheong region, joint-training facilities and costs at Jaun-dae, the 2029 admissions calendar and joint training for ROTC and officer candidates."
+    "ko": "12월 2일 추진단의 실제 출범과 업무계획, 선행연구 범위와 총사업비, 설치법 발의·심사, 육군 캠퍼스 부지 선정, 2029학년도 모집 일정과 학군·학사장교 합동교육 계획을 확인합니다.",
+    "en": "Check the December 2 launch and work plan, the scope of the cost study, the academy bill, the Army campus site, 2029 admissions and joint education for ROTC and officer candidates."
   },
   heroImage: {
     src: "images/monitoring/military-academy-integration-tracker.webp",
@@ -53,6 +53,13 @@ export const militaryAcademyIntegrationTracker: PublicInterestWatchCase = {
     "en": "The ministry plans to introduce the model for the 2029 intake. Each service would continue to select its cadets. The new Army academy site, total costs and construction schedule remain to be established. The September 10 bill to keep the academies separate is a member’s proposal. Political punishment is an interpretation of official statements about breaking with the past."
   },
   keyChanges: [
+    {
+      "date": "2026-11-27",
+      "text": {
+        "ko": "국방부, 창설추진단 출범 예고와 재학생 설문 결과 공개",
+        "en": "Ministry announces task force launch date and releases cadet survey"
+      }
+    },
     {
       "date": "2026-11-18",
       "text": {
@@ -126,6 +133,46 @@ export const militaryAcademyIntegrationTracker: PublicInterestWatchCase = {
   ],
   timeline: [
     {
+      "date": "2026-11-27",
+      "title": {
+        "ko": "국방부, 창설추진단 출범 예고와 재학생 설문 결과 공개",
+        "en": "Ministry announces task force launch date and releases cadet survey"
+      },
+      "description": {
+        "ko": "국방부는 11월 27일 기존 창설추진팀을 확대해 12월 2일 국군사관학교창설추진단을 출범시킬 예정이라고 밝혔습니다. 국방부·교육부·국토교통부 등이 참여하는 3개 팀, 20여 명 규모입니다. 추진단은 교육과정·교수진·시설과 법령 정비를 맡습니다. 같은 날 국방부가 공개한 설문에는 재학생 2,526명 중 2,240명이 응답했습니다. 신설 대학원에 지원할 의향이 없다는 응답은 66.3%였습니다. 이 수치는 대학원 지원 의향에 대한 답입니다.",
+        "en": "On November 27, the Defense Ministry announced that an interministerial task force would replace its existing planning team on December 2. About 20 members across three teams, drawn from the defense, education and land ministries and the armed forces, will work on curricula, faculty, facilities and legislation. In a separate survey released that day, 2,240 of 2,526 cadets responded. Of the respondents, 66.3 percent expressed no intention of applying to the proposed graduate school. The question concerned graduate enrollment."
+      },
+      "status": "confirmed",
+      "sources": [
+        {
+          "kind": "document",
+          "publisher": {
+            "ko": "국방부",
+            "en": "Ministry of National Defense"
+          },
+          "title": {
+            "ko": "국군사관학교창설추진단 신설",
+            "en": "Establishment of the Armed Forces Academy task force"
+          },
+          "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791208",
+          "publishedAt": "2026-11-27"
+        },
+        {
+          "kind": "document",
+          "publisher": {
+            "ko": "국방부",
+            "en": "Ministry of National Defense"
+          },
+          "title": {
+            "ko": "국군사관학교 창설 관련 사관생도 설문조사 결과",
+            "en": "Cadet survey on the proposed Armed Forces Academy"
+          },
+          "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791187",
+          "publishedAt": "2026-11-27"
+        }
+      ]
+    },
+    {
       "date": "2026-11-18",
       "title": {
         "ko": "국방부, 4년 통합안 수정해 1·2·1 교육체계 발표",
@@ -149,6 +196,33 @@ export const militaryAcademyIntegrationTracker: PublicInterestWatchCase = {
           },
           "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148975989",
           "publishedAt": "2026-11-18"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "title": {
+        "ko": "국방부, 실제 예산은 선행연구 뒤 산정한다고 설명",
+        "en": "Ministry says the budget will depend on a preliminary study"
+      },
+      "description": {
+        "ko": "수정안의 사업비가 약 1조 5천억 원이라는 수치는 국방부가 국회에 설명한 내부 추산액을 인용한 보도에서 나왔습니다. 국방부 대변인은 11월 12일 실제 예산은 선행연구를 거쳐 정한다고 밝혔습니다. [14](https://www.yna.co.kr/view/AKR20261111093351504) [15](https://www.korea.kr/briefing/policyBriefingView.do?newsId=156788928)",
+        "en": "Yonhap reported an internal estimate of about KRW 1.5 trillion presented to lawmakers. On November 12 the ministry said the actual budget would depend on a preliminary study. [14](https://www.yna.co.kr/view/AKR20261111093351504) [15](https://www.korea.kr/briefing/policyBriefingView.do?newsId=156788928)"
+      },
+      "status": "confirmed",
+      "sources": [
+        {
+          "kind": "document",
+          "publisher": {
+            "ko": "국방부",
+            "en": "Ministry of National Defense"
+          },
+          "title": {
+            "ko": "국방부 일일 정례 브리핑",
+            "en": "Defense Ministry daily briefing"
+          },
+          "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156788928",
+          "publishedAt": "2026-11-12"
         }
       ]
     },
@@ -488,6 +562,14 @@ export const militaryAcademyIntegrationTracker: PublicInterestWatchCase = {
   ],
   confirmedFacts: [
     {
+      "ko": "국방부는 11월 27일 기존 창설추진팀을 확대해 12월 2일 국군사관학교창설추진단을 출범시킬 예정이라고 밝혔습니다. 국방부·교육부·국토교통부 등이 참여하는 3개 팀, 20여 명 규모입니다. 추진단은 교육과정·교수진·시설과 법령 정비를 맡습니다. 같은 날 국방부가 공개한 설문에는 재학생 2,526명 중 2,240명이 응답했습니다. 신설 대학원에 지원할 의향이 없다는 응답은 66.3%였습니다. 이 수치는 대학원 지원 의향에 대한 답입니다.",
+      "en": "On November 27, the Defense Ministry announced that an interministerial task force would replace its existing planning team on December 2. About 20 members across three teams, drawn from the defense, education and land ministries and the armed forces, will work on curricula, faculty, facilities and legislation. In a separate survey released that day, 2,240 of 2,526 cadets responded. Of the respondents, 66.3 percent expressed no intention of applying to the proposed graduate school. The question concerned graduate enrollment."
+    },
+    {
+      "ko": "수정안의 사업비가 약 1조 5천억 원이라는 수치는 국방부가 국회에 설명한 내부 추산액을 인용한 보도에서 나왔습니다. 국방부 대변인은 11월 12일 실제 예산은 선행연구를 거쳐 정한다고 밝혔습니다. [14](https://www.yna.co.kr/view/AKR20261111093351504) [15](https://www.korea.kr/briefing/policyBriefingView.do?newsId=156788928)",
+      "en": "Yonhap reported an internal estimate of about KRW 1.5 trillion presented to lawmakers. On November 12 the ministry said the actual budget would depend on a preliminary study. [14](https://www.yna.co.kr/view/AKR20261111093351504) [15](https://www.korea.kr/briefing/policyBriefingView.do?newsId=156788928)"
+    },
+    {
       "ko": "국방부는 당정협의에서 국군사관학교 창설 기본계획 수정안을 공개했습니다. 2029학년도 신입생부터 1·4학년은 대전 자운대의 통합본교에서, 2·3학년은 각 군 사관학교에서 교육한다는 계획입니다. 선발과 하계 군사훈련은 각 군이 맡습니다. 육사는 충청권 이전을 추진하고 해사와 공사는 기존 부지를 활용합니다. 후속 입법과 부지 선정, 예산 편성은 별도로 확인합니다.",
       "en": "The ministry unveiled its revised academy blueprint after consultations with the ruling party. Beginning with the 2029 intake, the plan calls for joint first- and fourth-year instruction at Jaun-dae in Daejeon, with years two and three at the service academies. Each service would retain admissions and summer training. The Army academy would move to the Chungcheong region, while the Navy and Air Force academies would use their existing sites. Legislation, site selection and funding remain separate steps."
     },
@@ -628,6 +710,31 @@ export const militaryAcademyIntegrationTracker: PublicInterestWatchCase = {
         "en": "Yonhap News Agency · Army academy move and the 1–2–1 education model"
       },
       "url": "https://www.yna.co.kr/view/AKR20261118032254001"
+    },
+    {
+      "label": {
+        "ko": "연합뉴스 · 수정안 국회 설명과 비용 추산",
+        "en": "Yonhap · Cost estimate presented to lawmakers"
+      },
+      "url": "https://www.yna.co.kr/view/AKR20261111093351504"
+    },
+    {
+      "label": {
+        "ko": "국방부 일일 정례 브리핑",
+        "en": "Defense Ministry daily briefing"
+      },
+      "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156788928"
+    },
+    {
+      "label": {
+        "ko": "국군사관학교창설추진단 신설",
+        "en": "Establishment of the Armed Forces Academy task force"
+      },
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791208"
+    },
+    {
+      label: { ko: "국방부 · 사관생도 설문조사 결과", en: "Ministry of National Defense · Cadet survey results" },
+      url: "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791187"
     }
   ],
 };
