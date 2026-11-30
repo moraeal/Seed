@@ -76,6 +76,7 @@ export type EditorialSeriesChapter = {
   readMinutes: number;
   image: { src: string; alt: string };
   sequence: number;
+  issue: number;
 };
 
 export type EditorialSeries = {
@@ -117,6 +118,7 @@ export function getEditorialSeries(language: Language): EditorialSeries[] {
         readMinutes: item.readMinutes,
         image: translated.heroImage,
         sequence: index + 1,
+        issue: item.issue,
       };
     });
     return [{

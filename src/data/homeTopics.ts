@@ -148,15 +148,16 @@ export const getHomeTopic = (path: string) => {
 export function claimHomeStories<T>(
   items: readonly T[],
   pathOf: (item: T) => string,
-  claimedTopics: Set<string>,
+  claimed: Set<string>,
   limit: number,
+  identity: (path: string) => string = getHomeTopic,
 ): T[] {
   if (limit <= 0) return [];
   const selected: T[] = [];
   for (const item of items) {
-    const key = getHomeTopic(pathOf(item));
-    if (claimedTopics.has(key)) continue;
-    claimedTopics.add(key);
+    const key = identity(pathOf(item));
+    if (claimed.has(key)) continue;
+    claimed.add(key);
     selected.push(item);
     if (selected.length >= limit) break;
   }
