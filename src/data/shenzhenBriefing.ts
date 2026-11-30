@@ -163,18 +163,6 @@ export const shenzhenBriefing: Briefing = {
       "label": "동아일보 사설, 11월 19일",
       "url": "https://faq.donga.com/NEWS/Opinion/article/all/20261119/135057596/2"
     }
-  ],
-  "paragraphLinks": [
-    {
-      "sectionIndex": 0,
-      "paragraphIndex": 1,
-      "links": [
-        {
-          "label": "함께 읽는 칼럼 | 세 정상은 자기 나라의 이익을 챙겼다. 한국은 무엇을 지킬 것인가",
-          "url": "/columns/shenzhen-summit-koreas-security-2026"
-        }
-      ]
-    }
   ]
 };
 
@@ -283,17 +271,5 @@ export const shenzhenEnglish: BriefingTranslation = {
     "Yonhap News Agency · President Lee’s contacts at APEC",
     "The Kyunghyang Shinmun · Editorial, November 19",
     "The Dong-A Ilbo · Editorial, November 19"
-  ],
-  "paragraphLinks": [
-    {
-      "sectionIndex": 0,
-      "paragraphIndex": 1,
-      "links": [
-        {
-          "label": "Companion column · Three Leaders Looked After Their Countries. What Will South Korea Protect?",
-          "url": "/columns/shenzhen-summit-koreas-security-2026"
-        }
-      ]
-    }
   ]
 };
