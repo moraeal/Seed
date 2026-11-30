@@ -9,6 +9,10 @@ import {
 export type { EditorialContentKind, EditorialContinuation } from "./editorialContinuationsLegacy";
 
 const extraContinuations: Record<string, { ko: EditorialContinuation; en: EditorialContinuation }> = {
+  "column:shenzhen-summit-koreas-security-2026": {
+    ko: { href: "/columns/peace-talks-north-korea-nuclear-threat-2026", title: "평화를 말하는 동안, 북핵은 커지고 있다", relationship: "한반도와 핵위험", reason: "북한 핵시설의 변화와 한국이 요구할 안전의 조건을 살펴봅니다.", listHref: "/columns", listLabel: "칼럼 전체 보기" },
+    en: { href: "/columns/peace-talks-north-korea-nuclear-threat-2026", title: "As Leaders Talk Peace, North Korea’s Nuclear Program Grows", relationship: "Security on the Korean Peninsula", reason: "Read about changes at North Korea’s nuclear facilities and what they mean for South Korean security.", listHref: "/columns", listLabel: "All columns" },
+  },
   "column:why-soldiers-pay-for-politicians-decisions-2026": {
     ko: { href: "/monitoring/military-academy-integration-tracker", title: "사관학교를 합치면 군은 강해지나", relationship: "사관학교 통합 뉴스트래커", reason: "통합안의 변화와 사업비 추산, 생도 설문을 날짜별로 확인합니다.", listHref: "/columns", listLabel: "칼럼 전체 보기" },
     en: { href: "/monitoring/military-academy-integration-tracker", title: "Will Merging the Service Academies Make the Military Stronger?", relationship: "Service academy tracker", reason: "Follow revisions to the integration plan, cost estimates and the cadet survey.", listHref: "/columns", listLabel: "All columns" },
