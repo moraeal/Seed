@@ -95,7 +95,7 @@ export const issue138: ColumnTranslation = {
         "South Korea need not cultivate fear that war is inevitable. Nor can it rely only on the hope that China will never accept the economic costs.",
         "Watch whether military exercises become actual restrictions on shipping, whether clashes occur near Taiwan’s offshore islands, and how Washington and Beijing interpret one another’s actions. South Koreans should also be able to assess their government’s preparation for energy, logistics, protection of citizens abroad and defense of the peninsula.",
         "Seoul cannot decide whether China attacks Taiwan. How many choices South Korean citizens and businesses retain in a crisis depends in part on preparation now.",
-        "The next chapter will examine whether China can influence Taiwan’s choices without a landing, through politics, public opinion, the economy and culture."
+        "[Part 9, “Once a Trade Secret Is Out, You Cannot Take It Back,”](/columns/china-stolen-technology-part9-2026) asks what choices Korean firms retain when Chinese customers become competitors."
       ]
     }
   ],
