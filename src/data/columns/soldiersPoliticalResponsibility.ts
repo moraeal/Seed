@@ -14,25 +14,25 @@ export const soldiersPoliticalResponsibility: SeedColumn = {
   "summary": "계엄이 끝난 뒤에도 동네 사람들의 시선을 견뎌야 했던 장병들이 있다. 사관학교 통합 예산을 승인하기 전에, 국회는 누구에게 어떤 책임을 물어야 하는지부터 가려야 한다.",
   "heroImage": {
     "src": "images/columns/why-soldiers-pay-for-politicians-decisions-2026/cover.webp",
-    "alt": "정장 소매에서 뻗은 커다란 손가락이 낡은 군화 한 켤레를 가리키는 삽화",
+    "alt": "콘크리트 벽에 드리운 정장 소매와 손가락 그림자가 군모를 손에 쥔 군인을 가리킨다.",
     "caption": "그날 명령을 내린 사람과 그 명령을 받아 국회 앞에 선 사람에게, 우리는 각각 무엇을 묻고 있는가.",
     "credit": "AI 이미지",
     "sourceUrl": ""
   },
   "inlineImage": {
-    "src": "images/monitoring/military-academy-integration-tracker.webp",
-    "alt": "세 군의 모자가 놓인 회의 테이블 곁의 빈 의자",
-    "caption": "씨앗의 소리 사관학교 뉴스트래커 삽화",
+    "src": "images/columns/why-soldiers-pay-for-politicians-decisions-2026/family.webp",
+    "alt": "현관에서 군복 입은 부모와 노란 카디건을 입은 아이가 손을 잡고 있다.",
+    "caption": "부대 밖에서도 군인은 누군가의 부모다. 가족은 그날 어떤 명령도 내리지 않았다.",
     "credit": "AI 이미지",
     "sourceUrl": ""
   },
   "displayInlineImage": false,
   "additionalImages": [
     {
-      "afterSection": 1,
-      "src": "images/monitoring/military-academy-integration-tracker.webp",
-      "alt": "세 군의 모자가 놓인 회의 테이블 곁의 빈 의자",
-      "caption": "씨앗의 소리 사관학교 뉴스트래커 삽화",
+      "afterSection": 0,
+      "src": "images/columns/why-soldiers-pay-for-politicians-decisions-2026/family.webp",
+      "alt": "현관에서 군복 입은 부모와 노란 카디건을 입은 아이가 손을 잡고 있다.",
+      "caption": "부대 밖에서도 군인은 누군가의 부모다. 가족은 그날 어떤 명령도 내리지 않았다.",
       "credit": "AI 이미지",
       "sourceUrl": ""
     },
