@@ -56,8 +56,8 @@ export const militaryAcademyIntegrationTracker: PublicInterestWatchCase = {
     {
       "date": "2026-11-27",
       "text": {
-        "ko": "국방부, 12월 2일 국군사관학교창설추진단 출범 예고",
-        "en": "Defense Ministry schedules academy task force launch for December 2"
+        "ko": "국방부, 창설추진단 출범 예고와 재학생 설문 결과 공개",
+        "en": "Ministry announces task force launch date and releases cadet survey"
       }
     },
     {
@@ -135,12 +135,12 @@ export const militaryAcademyIntegrationTracker: PublicInterestWatchCase = {
     {
       "date": "2026-11-27",
       "title": {
-        "ko": "국방부, 12월 2일 국군사관학교창설추진단 출범 예고",
-        "en": "Defense Ministry schedules academy task force launch for December 2"
+        "ko": "국방부, 창설추진단 출범 예고와 재학생 설문 결과 공개",
+        "en": "Ministry announces task force launch date and releases cadet survey"
       },
       "description": {
-        "ko": "국방부는 11월 27일 기존 창설추진팀을 확대해 12월 2일 국군사관학교창설추진단을 출범시킬 예정이라고 밝혔습니다. 국방부·교육부·국토교통부 등이 참여하는 3개 팀, 20여 명 규모입니다. 추진단은 교육과정·교수진·시설과 법령 정비를 맡습니다.",
-        "en": "On November 27, the Defense Ministry announced that an interministerial task force would replace its existing planning team on December 2. About 20 members across three teams, drawn from the defense, education and land ministries and the armed forces, will work on curricula, faculty, facilities and legislation."
+        "ko": "국방부는 11월 27일 기존 창설추진팀을 확대해 12월 2일 국군사관학교창설추진단을 출범시킬 예정이라고 밝혔습니다. 국방부·교육부·국토교통부 등이 참여하는 3개 팀, 20여 명 규모입니다. 추진단은 교육과정·교수진·시설과 법령 정비를 맡습니다. 같은 날 국방부가 공개한 설문에는 재학생 2,526명 중 2,240명이 응답했습니다. 신설 대학원에 지원할 의향이 없다는 응답은 66.3%였습니다. 이 수치는 대학원 지원 의향에 대한 답입니다.",
+        "en": "On November 27, the Defense Ministry announced that an interministerial task force would replace its existing planning team on December 2. About 20 members across three teams, drawn from the defense, education and land ministries and the armed forces, will work on curricula, faculty, facilities and legislation. In a separate survey released that day, 2,240 of 2,526 cadets responded. Of the respondents, 66.3 percent expressed no intention of applying to the proposed graduate school. The question concerned graduate enrollment."
       },
       "status": "confirmed",
       "sources": [
@@ -155,6 +155,19 @@ export const militaryAcademyIntegrationTracker: PublicInterestWatchCase = {
             "en": "Establishment of the Armed Forces Academy task force"
           },
           "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791208",
+          "publishedAt": "2026-11-27"
+        },
+        {
+          "kind": "document",
+          "publisher": {
+            "ko": "국방부",
+            "en": "Ministry of National Defense"
+          },
+          "title": {
+            "ko": "국군사관학교 창설 관련 사관생도 설문조사 결과",
+            "en": "Cadet survey on the proposed Armed Forces Academy"
+          },
+          "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791187",
           "publishedAt": "2026-11-27"
         }
       ]
@@ -549,8 +562,8 @@ export const militaryAcademyIntegrationTracker: PublicInterestWatchCase = {
   ],
   confirmedFacts: [
     {
-      "ko": "국방부는 11월 27일 기존 창설추진팀을 확대해 12월 2일 국군사관학교창설추진단을 출범시킬 예정이라고 밝혔습니다. 국방부·교육부·국토교통부 등이 참여하는 3개 팀, 20여 명 규모입니다. 추진단은 교육과정·교수진·시설과 법령 정비를 맡습니다.",
-      "en": "On November 27, the Defense Ministry announced that an interministerial task force would replace its existing planning team on December 2. About 20 members across three teams, drawn from the defense, education and land ministries and the armed forces, will work on curricula, faculty, facilities and legislation."
+      "ko": "국방부는 11월 27일 기존 창설추진팀을 확대해 12월 2일 국군사관학교창설추진단을 출범시킬 예정이라고 밝혔습니다. 국방부·교육부·국토교통부 등이 참여하는 3개 팀, 20여 명 규모입니다. 추진단은 교육과정·교수진·시설과 법령 정비를 맡습니다. 같은 날 국방부가 공개한 설문에는 재학생 2,526명 중 2,240명이 응답했습니다. 신설 대학원에 지원할 의향이 없다는 응답은 66.3%였습니다. 이 수치는 대학원 지원 의향에 대한 답입니다.",
+      "en": "On November 27, the Defense Ministry announced that an interministerial task force would replace its existing planning team on December 2. About 20 members across three teams, drawn from the defense, education and land ministries and the armed forces, will work on curricula, faculty, facilities and legislation. In a separate survey released that day, 2,240 of 2,526 cadets responded. Of the respondents, 66.3 percent expressed no intention of applying to the proposed graduate school. The question concerned graduate enrollment."
     },
     {
       "ko": "수정안의 사업비가 약 1조 5천억 원이라는 수치는 국방부가 국회에 설명한 내부 추산액을 인용한 보도에서 나왔습니다. 국방부 대변인은 11월 12일 실제 예산은 선행연구를 거쳐 정한다고 밝혔습니다. [14](https://www.yna.co.kr/view/AKR20261111093351504) [15](https://www.korea.kr/briefing/policyBriefingView.do?newsId=156788928)",
@@ -718,6 +731,10 @@ export const militaryAcademyIntegrationTracker: PublicInterestWatchCase = {
         "en": "Establishment of the Armed Forces Academy task force"
       },
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791208"
+    },
+    {
+      label: { ko: "국방부 · 사관생도 설문조사 결과", en: "Ministry of National Defense · Cadet survey results" },
+      url: "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791187"
     }
   ],
 };
