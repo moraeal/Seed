@@ -6,19 +6,19 @@ export const issue153: ColumnTranslation = {
   "author": "Small Seed",
   "summary": "After martial law ended, some soldiers still dreaded facing their neighbors. Before funding an academy merger, lawmakers should ask who made the decisions and what the people sent to carry them out actually did.",
   "heroImage": {
-    "alt": "A large hand in a suit sleeve points down at a worn pair of empty combat boots",
+    "alt": "The shadow of a hand in a suit sleeve points at a soldier holding his cap beside a concrete wall.",
     "caption": "What should the country ask of the people who gave the order, and of those who stood outside the Assembly that night?",
     "credit": "AI image"
   },
   "inlineImage": {
-    "alt": "An empty chair at a conference table beside caps from the three military services",
-    "caption": "Illustration from the SEED VOICE service academy tracker.",
+    "alt": "In an apartment entryway, a child in a yellow cardigan holds the hand of a parent in uniform.",
+    "caption": "At home, the soldier is a parent. The family gave no orders that night.",
     "credit": "AI image"
   },
   "additionalImages": [
     {
-      "alt": "An empty chair at a conference table beside caps from the three military services",
-      "caption": "Illustration from the SEED VOICE service academy tracker.",
+      "alt": "In an apartment entryway, a child in a yellow cardigan holds the hand of a parent in uniform.",
+      "caption": "At home, the soldier is a parent. The family gave no orders that night.",
       "credit": "AI image"
     },
     {
