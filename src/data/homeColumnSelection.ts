@@ -9,7 +9,7 @@ import { canonicalHomePath, claimHomeStories } from "./homeTopics";
 export function selectHomeStandaloneColumns<T extends { slug: string }>(
   columns: readonly T[],
   series: readonly Pick<EditorialSeries, "chapters">[],
-  claimedTopics: Set<string>,
+  placedPaths: Set<string>,
   limit = 5,
 ): T[] {
   const seriesArticlePaths = new Set(series.flatMap((item) =>
@@ -20,7 +20,8 @@ export function selectHomeStandaloneColumns<T extends { slug: string }>(
       !seriesArticlePaths.has(canonicalHomePath(`/columns/${column.slug}`)),
     ),
     (column) => `/columns/${column.slug}`,
-    claimedTopics,
+    placedPaths,
     limit,
+    canonicalHomePath,
   );
 }

@@ -20,7 +20,7 @@ import { getLatestArticles } from "../data/latestArticles";
 import { getEditorialSeries } from "../data/editorialSeries";
 import { selectHomeCommentaries } from "../data/homeCommentarySelection";
 import { selectHomeStandaloneColumns } from "../data/homeColumnSelection";
-import { claimHomeStory, claimHomeStories, getHomeTopic } from "../data/homeTopics";
+import { canonicalHomePath, claimHomeStory, claimHomeStories, getHomeTopic } from "../data/homeTopics";
 import { seedLanguageTerms } from "../data/seedLanguageTerms";
 import { topicTaxonomy } from "../data/topicTaxonomy";
 import { useLanguage } from "../i18n";
@@ -160,7 +160,7 @@ export default function Home() {
   const [recommendedTopicPage, setRecommendedTopicPage] = useState(0);
   const [recommendedTopicsPaused, setRecommendedTopicsPaused] = useState(false);
   const editorialSeries = getEditorialSeries(language)
-    .sort((a, b) => b.latest.date.localeCompare(a.latest.date));
+    .sort((a, b) => b.latest.date.localeCompare(a.latest.date) || b.latest.issue - a.latest.issue);
   const allBriefings = getAllBriefingsNewestFirst();
   const localizedBriefings = allBriefings.map((item) => localizeBriefing(item, language));
   const allJournalColumns = getColumnsNewestFirst().map((item) => localizeColumn(item, language));
@@ -193,7 +193,7 @@ export default function Home() {
   };
   // The lead is excluded from Hot Issues, but the editor's previous lead
   // selections take priority over automatically populated homepage desks.
-  const claimedHomePaths = new Set(activeFeaturedPath ? [getHomeTopic(activeFeaturedPath)] : []);
+  const topStoryTopics = new Set(activeFeaturedPath ? [getHomeTopic(activeFeaturedPath)] : []);
   // Editorial placement: keep the pine forest column in its own desk, while retaining its homepage history.
   const columnDeskOnlyPath = "/columns/dying-pines-cannot-read-press-releases-2026";
   const selectedHotIssueCards = featuredReady ? selectHotIssueCards(
@@ -203,7 +203,10 @@ export default function Home() {
     new Set(),
     8,
   ) : [];
-  for (const card of selectedHotIssueCards) claimedHomePaths.add(getHomeTopic(card.to));
+  // Use topics within the top-story package and exact article paths between desks.
+  // An older Hot Issue must not hide a new briefing or column on the same event.
+  const placedPaths = new Set(selectedHotIssueCards.map((card) => canonicalHomePath(card.to)));
+  if (activeFeaturedPath) placedPaths.add(canonicalHomePath(activeFeaturedPath));
   // Keep the right rail focused on No More Tax commentary; serialized ATR
   // chapters are already available in the dedicated Editorial Series section.
   // The shared published-content registry prevents drafts from appearing here.
@@ -218,23 +221,26 @@ export default function Home() {
     "/briefings/korean-civic-tax-watch-movement-ktr",
   ]);
   const noMoreTaxSidebarArticles = claimHomeStories(
-    featuredCandidates.filter((article) => noMoreTaxSidebarPaths.has(article.path)).sort((a, b) => b.date.localeCompare(a.date) || a.path.localeCompare(b.path)),
+    featuredCandidates.filter((article) => noMoreTaxSidebarPaths.has(article.path) && !placedPaths.has(article.path)).sort((a, b) => b.date.localeCompare(a.date) || a.path.localeCompare(b.path)),
     (article) => article.path,
-    claimedHomePaths,
+    topStoryTopics,
     2,
   );
+  for (const article of noMoreTaxSidebarArticles) placedPaths.add(article.path);
   const seedLanguageArticle = claimHomeStory(
-    seedLanguageCandidates,
+    seedLanguageCandidates.filter((item) => !placedPaths.has(`/seed-language/${item.slug}`)),
     (item) => `/seed-language/${item.slug}`,
-    claimedHomePaths,
+    topStoryTopics,
   );
+  if (seedLanguageArticle) placedPaths.add(`/seed-language/${seedLanguageArticle.slug}`);
   const seedLanguageTerm = seedLanguageArticle ? seedLanguageTerms[ko ? seedLanguageArticle.term : getSeedLanguageEnvironmentArticle(seedLanguageArticle.slug, "ko")?.term ?? getSeedLanguageArticle(seedLanguageArticle.slug, "ko")?.term ?? ""] : undefined;
   // Reserve the newest briefings before the historical carousel can claim them.
   const briefings = claimHomeStories(
     localizedBriefings.filter((item) => item.homeBriefingLeadEligible !== false),
     (item) => `/briefings/${item.slug}`,
-    claimedHomePaths,
+    placedPaths,
     5,
+    canonicalHomePath,
   );
   const briefingLead = briefings[0];
   const briefingList = briefings.slice(1);
@@ -243,46 +249,42 @@ export default function Home() {
   const journalColumns = selectHomeStandaloneColumns(
     allJournalColumns.filter((column) => !legislativeColumnPaths.has(`/columns/${column.slug}`)),
     editorialSeries,
-    claimedHomePaths,
+    placedPaths,
     5,
   ).map((column) => ({ ...column, to: `/columns/${column.slug}` }));
   const voiceLeadColumn = journalColumns[0];
   const voiceListColumns = journalColumns.slice(1);
   const archiveHotIssueCards = featuredReady ? selectHotIssueCards(
-    getHomepageArchiveCards(language, legislativeBills, featuredHistory).filter((card) => card.to !== columnDeskOnlyPath),
-    claimedHomePaths,
+    getHomepageArchiveCards(language, legislativeBills, featuredHistory).filter((card) =>
+      card.to !== columnDeskOnlyPath && !placedPaths.has(canonicalHomePath(card.to)),
+    ),
+    new Set(selectedHotIssueCards.map((card) => getHomeTopic(card.to))),
     8 - selectedHotIssueCards.length,
   ) : [];
   const visibleHotIssueCards = [...selectedHotIssueCards, ...archiveHotIssueCards]
     .sort((a, b) => Date.parse(b.updatedAt) - Date.parse(a.updatedAt));
-  for (const card of archiveHotIssueCards) claimedHomePaths.add(getHomeTopic(card.to));
+  for (const card of archiveHotIssueCards) placedPaths.add(canonicalHomePath(card.to));
 
   const newsTrackingCards = featuredReady
-    ? selectNewsTrackingCards(getNewsTrackingCards(language), claimedHomePaths, 8)
+    ? selectNewsTrackingCards(
+      getNewsTrackingCards(language).filter((card) => !placedPaths.has(canonicalHomePath(card.to))),
+      new Set(),
+      8,
+    )
     : [];
-  for (const card of newsTrackingCards) claimedHomePaths.add(getHomeTopic(card.to));
+  for (const card of newsTrackingCards) placedPaths.add(canonicalHomePath(card.to));
 
-  const upperArticlePaths = new Set([
-    activeFeaturedPath,
-    ...noMoreTaxSidebarArticles.map((article) => article.path),
-    seedLanguageArticle ? `/seed-language/${seedLanguageArticle.slug}` : undefined,
-    ...visibleHotIssueCards.map((card) => card.to),
-    ...newsTrackingCards.map((card) => card.to),
-    ...briefings.map((briefing) => `/briefings/${briefing.slug}`),
-    ...journalColumns.map((column) => column.to),
-  ].filter((path): path is string => Boolean(path)));
   const recentCivicWatchItems = selectLatestCivicWatchItems(
     getCivicWatchFeed(language, legislativeBills).map((item) => ({
       ...item,
       updatedAt: new Date(Math.max(sectionTimestamp(item.to, item.date), sectionTimestamp("", item.updatedAt || item.date))).toISOString(),
     })), new Set([
-      ...upperArticlePaths,
+      ...placedPaths,
       // Reserve legislative commentaries for the illustrated row above.
       ...legislativeCommentaries.map((article) => `/monitoring/legislation/commentary/${article.slug}`),
       ...linkedLegislativeColumnCommentaries.map((article) => article.href),
     ]),
   );
-  for (const item of recentCivicWatchItems) claimedHomePaths.add(getHomeTopic(item.to));
 
   const civicWatchCategoryLabels: Record<CivicWatchItem["category"], string> = {
     issue: ko ? "이슈감시" : "Issue Watch",
@@ -340,10 +342,10 @@ export default function Home() {
     .sort((a, b) => b.date.localeCompare(a.date));
 
   const commentaryItems = selectHomeCommentaries(commentaryCandidates, new Set([
-    ...upperArticlePaths,
+    ...placedPaths,
     ...recentCivicWatchItems.map((item) => item.to),
   ]), 3);
-  for (const article of commentaryItems) claimedHomePaths.add(getHomeTopic(article.to));
+
   useEffect(() => watchHomePublication(), []);
 
   useEffect(() => {

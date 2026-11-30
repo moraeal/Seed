@@ -149,7 +149,7 @@ try {
     /^\/(?:columns|briefings|news|seed-language)\/[^/]+$/.test(path) ||
     /^\/monitoring\/(?:[^/]+\/)*[^/]+$/.test(path);
   // A former lead must go to Hot Issues before an automatic column desk can
-  // claim it (or another article on its topic).
+  // claim the same article. Related new reporting belongs in its own desk.
   const followUp = columns.find(x => x.slug === "emergency-room-warrant-defensive-medicine-2026");
   assert(followUp);
   const publicationDate = followUp.date;
@@ -164,7 +164,7 @@ try {
       const hot = [...html.matchAll(/<section\b[^>]*>[\s\S]*?<\/section>/g)].find(x => x[0].includes('id="hot-issues-title"'))?.[0];
       assert(hot?.includes('/columns/politics-abandon-devotion-conviction-2026'), `${route}: a previous featured selection must appear in Hot Issues`);
       assert(!desk?.includes('/columns/politics-abandon-devotion-conviction-2026'), `${route}: the previous lead must not be duplicated in columns`);
-      assert(!desk?.includes(`/columns/${followUp.slug}`), `${route}: the same topic must not be duplicated across homepage desks`);
+      assert(desk?.includes(`/columns/${followUp.slug}`), `${route}: an older selection on the same topic must not hide a newly published column`);
     }
   } finally { followUp.date = publicationDate; setFixtureHistory(null); }
   // The live sequence observed on Nov. 5: after the webtoon became the lead,
