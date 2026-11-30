@@ -1,7 +1,7 @@
 import type { ColumnTranslation } from "../types";
 
 export const issue153: ColumnTranslation = {
-  "title": "No More Tax | When the Chip Windfall Ends, Child Benefits Still Come Due",
+  "title": "When the Chip Windfall Ends, Child Benefits Still Come Due",
   "subtitle": "Korea plans to spend 4.89 trillion won on child allowances in 2029, when its new fund is projected to receive no new windfall tax revenue.",
   "author": "Little Seed",
   "summary": "One day between two births could mean a 12.5 million won difference through age twelve. Who pays for promises made during the chip boom once the reserve runs dry?",

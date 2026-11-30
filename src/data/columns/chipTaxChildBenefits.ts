@@ -3,7 +3,7 @@ import type { SeedColumn } from "../columns";
 export const chipTaxChildBenefits: SeedColumn = {
   "slug": "chip-tax-child-benefits-2029",
   "issue": 153,
-  "title": "[노모어택스 논평] 반도체 세수가 꺾인 뒤에도 수당은 돌아온다",
+  "title": "반도체 세수가 꺾인 뒤에도 수당은 돌아온다",
   "subtitle": "2029년 아동수당 4조 8,927억 원. 기금에 새로 쌓일 추가세수는 0원이다.",
   "date": "2026-11-30",
   "author": "작은씨앗",
