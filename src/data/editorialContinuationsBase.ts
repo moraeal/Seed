@@ -10,8 +10,8 @@ export type { EditorialContentKind, EditorialContinuation } from "./editorialCon
 
 const extraContinuations: Record<string, { ko: EditorialContinuation; en: EditorialContinuation }> = {
   "column:shenzhen-summit-koreas-security-2026": {
-    ko: { href: "/columns/peace-talks-north-korea-nuclear-threat-2026", title: "평화를 말하는 동안, 북핵은 커지고 있다", relationship: "한반도와 핵위험", reason: "북한 핵시설의 변화와 한국이 요구할 안전의 조건을 살펴봅니다.", listHref: "/columns", listLabel: "칼럼 전체 보기" },
-    en: { href: "/columns/peace-talks-north-korea-nuclear-threat-2026", title: "As Leaders Talk Peace, North Korea’s Nuclear Program Grows", relationship: "Security on the Korean Peninsula", reason: "Read about changes at North Korea’s nuclear facilities and what they mean for South Korean security.", listHref: "/columns", listLabel: "All columns" },
+    ko: { href: "/briefings/shenzhen-summit-korea-security-2026", title: "미·중·러 선전 선언, 한반도에 무엇을 약속했나", relationship: "선전 선언 원문 읽기", reason: "세 정상이 함께 서명한 문장과 각국의 개별 발표를 대조합니다.", listHref: "/briefings", listLabel: "브리핑 전체 보기" },
+    en: { href: "/briefings/shenzhen-summit-korea-security-2026", title: "What Did the Shenzhen Declaration Promise the Korean Peninsula?", relationship: "Reading the Shenzhen declaration", reason: "Compare the four clauses with the separate accounts of the talks.", listHref: "/briefings", listLabel: "All briefings" },
   },
   "column:why-soldiers-pay-for-politicians-decisions-2026": {
     ko: { href: "/monitoring/military-academy-integration-tracker", title: "사관학교를 합치면 군은 강해지나", relationship: "사관학교 통합 뉴스트래커", reason: "통합안의 변화와 사업비 추산, 생도 설문을 날짜별로 확인합니다.", listHref: "/columns", listLabel: "칼럼 전체 보기" },
@@ -162,6 +162,10 @@ const extraContinuations: Record<string, { ko: EditorialContinuation; en: Editor
     "listLabel": "What Does China Mean to Korea? — All chapters"
   }
 },
+  "briefing:shenzhen-summit-korea-security-2026": {
+    ko: { href: "/columns/shenzhen-summit-koreas-security-2026", title: "세 정상은 자기 나라의 이익을 챙겼다. 한국은 무엇을 지킬 것인가", relationship: "북핵과 한국의 선택", reason: "시험 중단과 비핵화 사이에 한국이 확인해야 할 조건을 살펴봅니다.", listHref: "/briefings", listLabel: "브리핑 전체 보기" },
+    en: { href: "/columns/shenzhen-summit-koreas-security-2026", title: "Three Leaders Looked After Their Countries. What Will South Korea Protect?", relationship: "North Korea and the choices facing Seoul", reason: "Read about the conditions that distinguish a testing pause from denuclearization.", listHref: "/briefings", listLabel: "All briefings" },
+  },
   "briefing:pension-fund-politics-rebalancing-2026": {
     ko: { href: "/briefings/leveraged-etfs-government-signals-citizen-losses-2026", title: "국가는 투자판을 달궜다, 시민은 돈과 믿음을 잃었다", relationship: "대통령의 발언과 투자 판단", reason: "연금 운용에 보낸 정치의 신호가 개인투자자에게는 어떻게 들렸는지 레버리지 ETF 사례를 통해 살펴봅니다.", listHref: "/briefings", listLabel: "브리핑 전체 보기" },
     en: { href: "/briefings/leveraged-etfs-government-signals-citizen-losses-2026", title: "The State Fuelled the Investment Rush. Citizens Lost Money and Trust", relationship: "Political signals and investment choices", reason: "Read how officials’ comments on stocks reached retail investors buying leveraged ETFs.", listHref: "/briefings", listLabel: "All briefings" },
