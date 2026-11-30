@@ -467,24 +467,6 @@ const realEstateCitizenFreedomContinuation: Record<Language, EditorialContinuati
 };
 
 const novemberReadingLinks: Record<string, Record<Language, EditorialContinuation>> = {
-  "column:chip-tax-child-benefits-2029": {
-  "ko": {
-    "href": "/columns/no-more-tax-budget-statement-2026",
-    "title": "[노모어택스 논평] 국민에게 더 걷기 전에, 정부가 쓰는 돈부터 따져보자",
-    "relationship": "이어 읽기",
-    "reason": "경제·재정학자 50명이 기금의 재검토를 요구한 이유를 성명 원문에서 확인할 수 있다.",
-    "listHref": "/tax-watch-movement",
-    "listLabel": "세금감시운동 기사 전체보기"
-  },
-  "en": {
-    "href": "/columns/no-more-tax-budget-statement-2026",
-    "title": "No More Tax | Before Asking Taxpayers for More, Account for What the Government Spends",
-    "relationship": "Further reading",
-    "reason": "Read why fifty economists and public finance specialists asked lawmakers to reconsider the proposed fund.",
-    "listHref": "/tax-watch-movement",
-    "listLabel": "All tax-watch coverage"
-  }
-},
   "column:future-response-fund-debt-reserve-2026": {
   "ko": {
     "href": "/columns/no-more-tax-budget-statement-2026",
