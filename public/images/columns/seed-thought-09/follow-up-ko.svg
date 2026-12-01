@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="530" viewBox="0 0 780 530">
+<rect width="780" height="530" rx="18" fill="#f5f1e8"/>
+<g font-family="Pretendard, Noto Sans KR, Arial, sans-serif">
+<text x="40" y="70" font-size="34" font-weight="700" fill="#193f39">도움을 청한 뒤, 다시 물을 세 가지</text>
+<path d="M40 107H740" stroke="#a3b8ad" stroke-width="2"/>
+<text x="40" y="145" font-size="22" font-weight="600" fill="#39645b">출발 전</text>
+<text x="40" y="192" font-size="32" font-weight="650" fill="#182822">어디까지 혼자 가실 수 있나요?</text>
+<path d="M40 241H740" stroke="#a3b8ad" stroke-width="2"/>
+<text x="40" y="279" font-size="22" font-weight="600" fill="#39645b">창구를 안내한 뒤</text>
+<text x="40" y="326" font-size="32" font-weight="650" fill="#182822">다음 담당자와 연락이 닿았나요?</text>
+<path d="M40 375H740" stroke="#a3b8ad" stroke-width="2"/>
+<text x="40" y="413" font-size="22" font-weight="600" fill="#39645b">진료일 저녁</text>
+<text x="40" y="460" font-size="32" font-weight="650" fill="#182822">어디에서 또 어려우셨나요?</text>
+</g></svg>
