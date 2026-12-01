@@ -3,7 +3,7 @@ import type { SeedColumn } from "../columns";
 export const noMoreTaxBudgetStatement: SeedColumn = {
   "slug": "no-more-tax-budget-statement-2026",
   "issue": 148,
-  "title": "[노모어택스 논평] 국민에게 더 걷기 전에, 정부가 쓰는 돈부터 따져보자",
+  "title": "국민에게 더 걷기 전에, 정부가 쓰는 돈부터 따져보자",
   "subtitle": "경제·재정학자 50명의 성명을 환영하며, 학계와 시민사회에 증세반대 공동행동을 제안한다",
   "date": "2026-11-26",
   "author": "작은씨앗",
