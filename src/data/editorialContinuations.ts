@@ -467,6 +467,24 @@ const realEstateCitizenFreedomContinuation: Record<Language, EditorialContinuati
 };
 
 const novemberReadingLinks: Record<string, Record<Language, EditorialContinuation>> = {
+  "column:seed-thought-09-between-care-services": {
+    "ko": {
+      "href": "/columns/citizens-dilemma-05-recycling-group-chat",
+      "title": "분리수거장에 버린 상자, 송장 사진을 단톡방에 올려도 될까요?",
+      "relationship": "시민의 딜레마",
+      "reason": "이웃의 문제를 단체대화방에서 다룰 때 지켜야 할 사생활의 경계를 살핍니다.",
+      "listHref": "/series/seed-thought",
+      "listLabel": "씨앗을 만든 생각 전체 보기"
+    },
+    "en": {
+      "href": "/columns/citizens-dilemma-05-recycling-group-chat",
+      "title": "Boxes Left at the Recycling Area: Should I Post the Shipping Label in the Group Chat?",
+      "relationship": "A citizen’s dilemma",
+      "reason": "What happens to a neighbor’s privacy when a local concern moves into a group chat?",
+      "listHref": "/series/seed-thought",
+      "listLabel": "The Ideas Behind SEED VOICE"
+    }
+  },
   "column:future-response-fund-debt-reserve-2026": {
   "ko": {
     "href": "/columns/no-more-tax-budget-statement-2026",
