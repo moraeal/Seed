@@ -4,6 +4,7 @@ import { hotIssueColumnTrackerSlugs } from "./columns";
 // articles and tracker routes here when publishing them. Unlisted routes
 // remain their own topics, so broad categories do not hide unrelated work.
 const homeTopicGroups: Record<string, string[]> = {
+  "wages-inflation-and-tax-brackets": ["/columns/paycheck-inflation-tax-brackets-2026", "/monitoring/tax/commentary/wages-flat-tax-rises-faster-2026"],
   "military-academy-integration-tracker": ["/columns/why-soldiers-pay-for-politicians-decisions-2026"],
   "future-response-fund-2027": ["/columns/future-response-fund-debt-reserve-2026", "/columns/no-more-tax-budget-statement-2026", "/columns/jangjado-future-response-fund-no-more-tax-2026"],
   "civic-education-and-dissent": ["/seed-language/partisanship-and-democratic-citizenship-2026", "/columns/teachers-neutrality-and-student-dissent-2026"],

@@ -211,6 +211,7 @@ export default function Home() {
   // chapters are already available in the dedicated Editorial Series section.
   // The shared published-content registry prevents drafts from appearing here.
   const noMoreTaxSidebarPaths = new Set([
+    "/columns/paycheck-inflation-tax-brackets-2026",
     "/columns/no-more-tax-budget-statement-2026",
     "/columns/inheritance-tax-korea-discount",
     "/monitoring/tax/commentary/inheritance-taxpayer-rights-2026",

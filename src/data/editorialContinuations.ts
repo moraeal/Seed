@@ -467,6 +467,24 @@ const realEstateCitizenFreedomContinuation: Record<Language, EditorialContinuati
 };
 
 const novemberReadingLinks: Record<string, Record<Language, EditorialContinuation>> = {
+  "column:paycheck-inflation-tax-brackets-2026": {
+    ko: {
+      href: "/monitoring/tax/commentary/wages-flat-tax-rises-faster-2026",
+      title: "월급은 제자리인데 세금은 더 빨리 늘었다",
+      relationship: "월급과 근로소득세",
+      reason: "앞선 기사에서 실제 연말정산 통계에 나타난 평균 급여와 결정세액의 변화를 살펴봅니다.",
+      listHref: "/tax-watch-movement",
+      listLabel: "노모어택스 기사 전체 보기",
+    },
+    en: {
+      href: "/monitoring/tax/commentary/wages-flat-tax-rises-faster-2026",
+      title: "When Pay Stands Still and Tax Rises Faster",
+      relationship: "WAGES AND TAX",
+      reason: "Our earlier article compares changes in average earnings and final tax liabilities in Korean tax returns.",
+      listHref: "/tax-watch-movement",
+      listLabel: "All No More Tax articles",
+    },
+  },
   "column:kim-beijing-visit-korea-us-alliance-2026": {
   "ko": {
     "href": "/columns/peace-talks-north-korea-nuclear-threat-2026",
