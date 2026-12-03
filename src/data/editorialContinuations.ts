@@ -467,6 +467,24 @@ const realEstateCitizenFreedomContinuation: Record<Language, EditorialContinuati
 };
 
 const novemberReadingLinks: Record<string, Record<Language, EditorialContinuation>> = {
+  "column:kim-beijing-visit-korea-us-alliance-2026": {
+  "ko": {
+    "href": "/columns/peace-talks-north-korea-nuclear-threat-2026",
+    "title": "평화를 말하는 동안, 북핵은 커지고 있다",
+    "relationship": "북핵과 한국의 발언권",
+    "reason": "앞선 칼럼에서 강대국 회담에 담긴 비핵화 약속과 한국의 안보를 짚었습니다.",
+    "listHref": "/columns",
+    "listLabel": "칼럼 전체 보기"
+  },
+  "en": {
+    "href": "/columns/peace-talks-north-korea-nuclear-threat-2026",
+    "title": "As Leaders Talk Peace, North Korea’s Nuclear Program Grows",
+    "relationship": "Nuclear diplomacy and Seoul’s voice",
+    "reason": "Read our earlier column on the place of Korean security in talks between the major powers.",
+    "listHref": "/columns",
+    "listLabel": "All columns"
+  }
+},
   "column:seed-thought-09-between-care-services": {
     "ko": {
       "href": "/columns/citizens-dilemma-05-recycling-group-chat",
