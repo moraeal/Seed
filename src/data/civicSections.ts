@@ -45,6 +45,7 @@ export function getCivicSectionForArticle(path: string) {
 export const civicLifeArticlePaths = [
   "/columns/seed-thought-09-between-care-services",
   "/columns/why-soldiers-pay-for-politicians-decisions-2026",
+  "/seed-language/dependency-theory-korea-2026",
   "/seed-language/ai-and-citizens-2026",
   "/columns/future-response-fund-debt-reserve-2026",
   "/seed-language/partisanship-and-democratic-citizenship-2026",
