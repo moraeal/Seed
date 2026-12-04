@@ -467,6 +467,24 @@ const realEstateCitizenFreedomContinuation: Record<Language, EditorialContinuati
 };
 
 const novemberReadingLinks: Record<string, Record<Language, EditorialContinuation>> = {
+  "column:nexon-inheritance-tax-family-home": {
+  "ko": {
+    "href": "/columns/inheritance-tax-korea-discount",
+    "title": "기업이 성장할수록 상속세가 두려워지는 나라",
+    "relationship": "기업 승계와 상속세",
+    "reason": "기업가치가 오르면 주주와 후계자가 어떤 선택을 하게 되는지 살폈다.",
+    "listHref": "/tax-watch-movement",
+    "listLabel": "노모어택스 기사 전체 보기"
+  },
+  "en": {
+    "href": "/columns/inheritance-tax-korea-discount",
+    "title": "Why Business Growth Can Raise Fears About Inheritance Tax",
+    "relationship": "Business succession",
+    "reason": "How rising share values affect shareholders and the people who will inherit the business.",
+    "listHref": "/tax-watch-movement",
+    "listLabel": "All No More Tax articles"
+  }
+},
   "column:paycheck-inflation-tax-brackets-2026": {
     ko: {
       href: "/monitoring/tax/commentary/wages-flat-tax-rises-faster-2026",

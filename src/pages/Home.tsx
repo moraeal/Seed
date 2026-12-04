@@ -211,6 +211,7 @@ export default function Home() {
   // chapters are already available in the dedicated Editorial Series section.
   // The shared published-content registry prevents drafts from appearing here.
   const noMoreTaxSidebarPaths = new Set([
+    "/columns/nexon-inheritance-tax-family-home",
     "/columns/paycheck-inflation-tax-brackets-2026",
     "/columns/no-more-tax-budget-statement-2026",
     "/columns/inheritance-tax-korea-discount",
