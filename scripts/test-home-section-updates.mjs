@@ -14,6 +14,7 @@ try {
   const timestamp=date=>Date.parse(date.length===10?`${date}T00:00:00+09:00`:date)||0;
   const canonical=path=>path.replace(/^\/en(?=\/)/,'').replace(/\/$/,'');
   const links=html=>[...html.matchAll(/href="([^"]+)"/g)].map(x=>canonical(x[1]));
+  const { bills } = JSON.parse(await readFile('src/data/homeSnapshot.json', 'utf8'));
   const orders=[];
   const old={key:'old',category:'tax',date:'2026-10-26',to:'/news/old',title:'old',summary:'',status:''};
   const newer=Array.from({length:4},(_,i)=>({...old,key:`new-${i}`,to:`/monitoring/new-${i}`,date:'2026-09-01',updatedAt:'2026-10-28'}));
@@ -31,10 +32,10 @@ try {
     const watch = sections.find(x => x.includes('id="recent-civic-watch-title"'));
     assert(watch,'Existing Civic Watch desk must remain');
     const language=route==='/en'?'en':'ko';
-    const feed=getCivicWatchFeed(language);
+    const feed=getCivicWatchFeed(language, bills);
     for(const path of ['/briefings/youth-rent-tax-credit-20-percent-bill-2222071','/news/crypto-tax-fourth-deferral-2026'])
       assert(feed.some(x=>x.to===path),'Published tax content must remain in complete civic candidates');
-    const freshness=new Map(getLatestArticles(language,[],new Set(),Number.MAX_SAFE_INTEGER).map(x=>[x.path,x.latestDate]));
+    const freshness=new Map(getLatestArticles(language,bills,new Set(),Number.MAX_SAFE_INTEGER).map(x=>[x.path,x.latestDate]));
     const before=html.slice(0,html.indexOf('<section'+watch));
     const excluded=new Set([...links(before),...links(briefings||''),...links(columns||''),
       ...legislativeCommentaries.map(x=>`/monitoring/legislation/commentary/${x.slug}`),
