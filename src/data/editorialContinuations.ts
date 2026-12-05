@@ -467,6 +467,10 @@ const realEstateCitizenFreedomContinuation: Record<Language, EditorialContinuati
 };
 
 const novemberReadingLinks: Record<string, Record<Language, EditorialContinuation>> = {
+  "column:honam-chip-cluster-dongbok-dam-pension": {
+    ko: { href: "/columns/no-more-tax-budget-statement-2026", title: "국민에게 더 걷기 전에, 정부가 쓰는 돈부터 따져보자", relationship: "국비 지출과 납세자", reason: "정부 지출을 시민이 어떻게 검증할지 살펴봅니다.", listHref: "/tax-watch-movement", listLabel: "노모어택스 기사 전체 보기" },
+    en: { href: "/columns/no-more-tax-budget-statement-2026", title: "Before Asking Taxpayers for More, Account for What the Government Spends", relationship: "Taxpayers and public spending", reason: "Read how citizens can scrutinize spending before tax increases are proposed.", listHref: "/tax-watch-movement", listLabel: "All No More Tax articles" },
+  },
   "column:nexon-inheritance-tax-family-home": {
   "ko": {
     "href": "/columns/inheritance-tax-korea-discount",
