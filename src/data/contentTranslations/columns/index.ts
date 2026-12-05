@@ -1,3 +1,4 @@
+import { issue160 } from "./issue160";
 import { issue159 } from "./issue159";
 import { issue158 } from "./issue158";
 import { issue157 } from "./issue157";
@@ -159,6 +160,7 @@ import { issue43 } from "./issue43";
 import type { ColumnTranslation } from "../types";
 
 export const columnTranslations: Record<number, ColumnTranslation> = {
+  160: issue160,
   159: issue159,
   158: issue158,
   157: issue157,

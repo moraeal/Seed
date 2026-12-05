@@ -467,6 +467,24 @@ const realEstateCitizenFreedomContinuation: Record<Language, EditorialContinuati
 };
 
 const novemberReadingLinks: Record<string, Record<Language, EditorialContinuation>> = {
+  "column:impeachment-and-the-constitutional-court": {
+  "ko": {
+    "href": "/seed-language/separation-of-powers-civic-liberty-2026",
+    "title": "삼권분립, 권력을 나눈 이유는 시민의 자유를 지키기 위해서다",
+    "relationship": "사법 독립과 시민의 자유",
+    "reason": "대법관 제청과 탄핵 논란을 시민의 재판받을 권리에서 살펴본다.",
+    "listHref": "/columns",
+    "listLabel": "칼럼 전체 보기"
+  },
+  "en": {
+    "href": "/seed-language/separation-of-powers-civic-liberty-2026",
+    "title": "Why the Separation of Powers Protects Civic Freedom",
+    "relationship": "Judicial independence",
+    "reason": "Read how a divided system of appointments and judicial review protects citizens.",
+    "listHref": "/columns",
+    "listLabel": "All columns"
+  }
+},
   "column:honam-chip-cluster-dongbok-dam-pension": {
     ko: { href: "/columns/no-more-tax-budget-statement-2026", title: "국민에게 더 걷기 전에, 정부가 쓰는 돈부터 따져보자", relationship: "국비 지출과 납세자", reason: "정부 지출을 시민이 어떻게 검증할지 살펴봅니다.", listHref: "/tax-watch-movement", listLabel: "노모어택스 기사 전체 보기" },
     en: { href: "/columns/no-more-tax-budget-statement-2026", title: "Before Asking Taxpayers for More, Account for What the Government Spends", relationship: "Taxpayers and public spending", reason: "Read how citizens can scrutinize spending before tax increases are proposed.", listHref: "/tax-watch-movement", listLabel: "All No More Tax articles" },
