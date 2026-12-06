@@ -43,6 +43,7 @@ export function getCivicSectionForArticle(path: string) {
 // Assess every new article under CONTENT_PUBLISHING_RULES.md §14 and add
 // suitable stories here in the same publishing update, regardless of category.
 export const civicLifeArticlePaths = [
+  "/columns/citizens-reclaim-freedom-01-expense-receipts",
   "/columns/have-you-eaten-03-ojirap",
   "/columns/honam-chip-cluster-dongbok-dam-pension",
   "/columns/nexon-inheritance-tax-family-home",

@@ -467,6 +467,18 @@ const realEstateCitizenFreedomContinuation: Record<Language, EditorialContinuati
 };
 
 const novemberReadingLinks: Record<string, Record<Language, EditorialContinuation>> = {
+  "column:citizens-reclaim-freedom-01-expense-receipts": {
+    ko: {
+      href: "/columns/seed-thought-07-public-interest-programs", title: "공익사업이 시민의 질문을 놓칠 때",
+      relationship: "함께 읽기", reason: "공익사업의 성과를 누가 기록하고 시민은 무엇을 물어볼 수 있는지 살펴봅니다.",
+      listHref: "/series/citizens-reclaim-freedom", listLabel: "시민이 되찾은 자유 전체 보기",
+    },
+    en: {
+      href: "/columns/seed-thought-07-public-interest-programs", title: "When Public Programs Miss Citizens’ Questions",
+      relationship: "Related reading", reason: "Who records the results of a public program, and what can citizens ask about it?",
+      listHref: "/series/citizens-reclaim-freedom", listLabel: "Freedoms Citizens Reclaim",
+    },
+  },
   "column:impeachment-and-the-constitutional-court": {
   "ko": {
     "href": "/seed-language/separation-of-powers-civic-liberty-2026",

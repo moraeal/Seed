@@ -15,6 +15,12 @@ type SeriesSpec = {
 
 const seriesSpecs: SeriesSpec[] = [
   {
+    slug: "citizens-reclaim-freedom",
+    title: { ko: "시민이 되찾은 자유", en: "Freedoms Citizens Reclaim" },
+    description: { ko: "시민이 국가의 결정을 되돌린 기록을 읽고, 같은 일을 겪을 때 권리를 행사하는 방법을 살펴봅니다.", en: "How citizens challenged official decisions, what changed, and how others can exercise the same rights." },
+    matches: (item) => item.series?.slug === "citizens-reclaim-freedom",
+  },
+  {
     slug: "have-you-eaten",
     title: { ko: "밥은 드셨습니까", en: "Have You Eaten?" },
     description: { ko: "한국인은 언제 남의 일에 나서는가. 낯선 이의 밥과 안부를 살피는 일에서 시작하는 8부작 에세이.", en: "When do Koreans step in? Eight essays on strangers, shared meals and civic life." },
