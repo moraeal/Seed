@@ -18,15 +18,15 @@ export const citizensReclaimFreedomReceipts: SeedColumn = {
   "readMinutes": 10,
   "summary": "기관이 보관한 카드전표를 시민이 청구했습니다. 이유 없는 거부를 되돌리기까지 215일이 걸렸습니다. 결정 뒤에 남은 질문과 내 동네 업무추진비를 확인하는 방법을 짚습니다.",
   "heroImage": {
-    "src": "images/columns/citizens-reclaim-freedom-01-expense-receipts/receipt.webp",
-    "alt": "짙은 녹색 서류함에서 길게 풀려 나오는 흰 카드전표를 표현한 종이 콜라주",
-    "caption": "기관은 업무추진비 증빙인 카드매출전표를 전자파일로 보관하고 있었습니다.",
+    "src": "images/columns/citizens-reclaim-freedom-01-expense-receipts/receipts-behind-glass.webp",
+    "alt": "잠긴 유리 서류장 안에 쌓인 지출 서류와 그 위로 늘어진 카드전표",
+    "caption": "시민이 청구한 카드전표는 기관에 전자파일로 남아 있었습니다.",
     "credit": "AI 이미지",
     "sourceUrl": ""
   },
   "inlineImage": {
-    "src": "images/columns/citizens-reclaim-freedom-01-expense-receipts/desk.webp",
-    "alt": "식탁 위에서 지출 품의서와 카드전표의 가장자리를 맞추는 시민의 손",
+    "src": "images/columns/citizens-reclaim-freedom-01-expense-receipts/checking-the-record.webp",
+    "alt": "식탁에서 한 손에 영수증을 들고 파란 연필로 지출 서류의 항목을 짚는 시민",
     "caption": "품의서의 지출 목적과 전표에 남은 실제 결제 기록을 나란히 놓아야 설명을 검증할 수 있습니다.",
     "credit": "AI 이미지",
     "sourceUrl": ""
@@ -34,8 +34,8 @@ export const citizensReclaimFreedomReceipts: SeedColumn = {
   "displayInlineImage": false,
   "additionalImages": [
     {
-      "src": "images/columns/citizens-reclaim-freedom-01-expense-receipts/desk.webp",
-      "alt": "식탁 위에서 지출 품의서와 카드전표의 가장자리를 맞추는 시민의 손",
+      "src": "images/columns/citizens-reclaim-freedom-01-expense-receipts/checking-the-record.webp",
+      "alt": "식탁에서 한 손에 영수증을 들고 파란 연필로 지출 서류의 항목을 짚는 시민",
       "caption": "품의서의 지출 목적과 전표에 남은 실제 결제 기록을 나란히 놓아야 설명을 검증할 수 있습니다.",
       "credit": "AI 이미지",
       "sourceUrl": "",
@@ -44,9 +44,9 @@ export const citizensReclaimFreedomReceipts: SeedColumn = {
     {
       "src": "images/columns/citizens-reclaim-freedom-01-expense-receipts/timeline-ko.svg",
       "alt": "5월 8일 청구부터 12월 9일 재결까지 네 날짜를 표시한 연표",
-      "caption": "첫 청구에서 거부처분 취소까지 215일이 걸렸습니다.",
+      "caption": "정보공개 청구부터 재결까지 215일. 자료는 국민권익위원회 재결 2025-08800입니다.",
       "credit": "씨앗의 소리 도표",
-      "sourceUrl": "",
+      "sourceUrl": "https://law.go.kr/LSW/deccInfoP.do?deccSeq=272043",
       "afterSection": 2,
       "contain": true
     }

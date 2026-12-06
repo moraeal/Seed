@@ -6,27 +6,27 @@ export const issue162: ColumnTranslation = {
   "author": "작은씨앗",
   "summary": "It took a citizen 215 days to overturn an unexplained refusal to release spending records. What happened to the receipts, and how can you request the records in your own community?",
   "heroImage": {
-    "alt": "An ivory receipt unrolls from a dark green filing cabinet in a paper collage",
-    "caption": "The agency held electronic copies of its card transaction slips.",
+    "alt": "A card receipt curls over a stack of spending records behind a locked glass cabinet door",
+    "caption": "The agency had electronic copies of the card slips the citizen requested.",
     "credit": "AI image"
   },
   "inlineImage": {
-    "src": "images/columns/citizens-reclaim-freedom-01-expense-receipts/desk.webp",
-    "alt": "Hands line up a spending authorization and receipts on a kitchen table",
+    "src": "images/columns/citizens-reclaim-freedom-01-expense-receipts/checking-the-record.webp",
+    "alt": "At a kitchen table, a citizen holds a receipt and uses a blue pencil to trace a line on an expense form",
     "caption": "An authorization records the planned expense. A card slip records the transaction.",
     "credit": "AI image"
   },
   "additionalImages": [
     {
-      "src": "images/columns/citizens-reclaim-freedom-01-expense-receipts/desk.webp",
-      "alt": "Hands line up a spending authorization and receipts on a kitchen table",
+      "src": "images/columns/citizens-reclaim-freedom-01-expense-receipts/checking-the-record.webp",
+      "alt": "At a kitchen table, a citizen holds a receipt and uses a blue pencil to trace a line on an expense form",
       "caption": "An authorization records the planned expense. A card slip records the transaction.",
       "credit": "AI image"
     },
     {
       "src": "images/columns/citizens-reclaim-freedom-01-expense-receipts/timeline-en.svg",
       "alt": "Four dates in the disclosure case from May 8 to December 9, 2025",
-      "caption": "215 days elapsed between the request and the administrative decision.",
+      "caption": "215 days from the request to the ruling. Source: Anti-Corruption and Civil Rights Commission, decision 2025-08800.",
       "credit": "SEED VOICE"
     }
   ],
