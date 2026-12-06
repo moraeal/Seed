@@ -1,3 +1,4 @@
+import { gadeokAirportTaxpayer2026 } from "./gadeokAirportTaxpayer2026";
 import { waterLevyCommentary2026 } from "./waterLevyCommentary2026";
 import { inheritanceTaxpayerRights2026 } from "./inheritanceTaxpayerRights2026";
 import { wageInflationTax2026 } from "./wageInflationTax2026";
@@ -62,6 +63,7 @@ export type TaxCommentary = {
 };
 
 export const taxCommentaries: TaxCommentary[] = [
+  gadeokAirportTaxpayer2026,
   waterLevyCommentary2026,
   inheritanceTaxpayerRights2026,
   wageInflationTax2026,
