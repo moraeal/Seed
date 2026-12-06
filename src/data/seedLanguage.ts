@@ -1,3 +1,4 @@
+import { relationshipDecember, relationshipDecemberEnglish } from "./relationshipDecember";
 import { dependencyKo, dependencyEn } from "./seedLanguageDependency";
 import { aiCitizensKo, aiCitizensEn } from "./seedLanguageAiCitizens";
 import { partisanshipKo, partisanshipEn } from "./seedLanguagePartisanship";
@@ -34,9 +35,10 @@ export type {
   SeedLanguageImage,
 } from "./seedLanguageBase";
 
-export const seedLanguageArticlesKo = [dependencyKo, aiCitizensKo, partisanshipKo, peaceArticleKo, separationPowersKo, toleranceArticleKo, citizenshipArticleKo, foundingArticleKo, limitedStateArticleKo, basicIncomeArticleKo, augmentedIndividualArticleKo, dialogueArticleKo, historyArticleKo, corporateCitizenshipArticleKo, petitionArticleKo, fairnessArticleKo, stateArticleKo, unificationArticleKo, publicArticleKo, politicsArticleKo, conservatismArticleKo, discourseArticleKo, progressArticleKo, freedomArticleKo, ...baseSeedLanguageArticlesKo];
+export const seedLanguageArticlesKo = [relationshipDecember, dependencyKo, aiCitizensKo, partisanshipKo, peaceArticleKo, separationPowersKo, toleranceArticleKo, citizenshipArticleKo, foundingArticleKo, limitedStateArticleKo, basicIncomeArticleKo, augmentedIndividualArticleKo, dialogueArticleKo, historyArticleKo, corporateCitizenshipArticleKo, petitionArticleKo, fairnessArticleKo, stateArticleKo, unificationArticleKo, publicArticleKo, politicsArticleKo, conservatismArticleKo, discourseArticleKo, progressArticleKo, freedomArticleKo, ...baseSeedLanguageArticlesKo];
 
 export function getSeedLanguageArticle(slug: string, language: Language) {
+  if (slug === relationshipDecember.slug) return language === "en" ? relationshipDecemberEnglish : relationshipDecember;
   if (slug === dependencyKo.slug) return language === "en" ? dependencyEn : dependencyKo;
   if (slug === aiCitizensKo.slug) return language === "en" ? aiCitizensEn : aiCitizensKo;
   if (slug === partisanshipKo.slug) return language === "en" ? partisanshipEn : partisanshipKo;

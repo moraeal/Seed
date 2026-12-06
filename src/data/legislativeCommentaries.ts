@@ -1,3 +1,4 @@
+import { privacyBillDecember } from "./privacyBillDecember";
 import { overseasElectronicVotingNoticeCommentary } from "./overseasElectronicVotingNoticeCommentary";
 import { democracyMeritCommentary } from "./democracyMeritCommentary";
 import { legislativeOmnipotenceCommentary } from "./legislativeOmnipotenceCommentary";
@@ -72,6 +73,7 @@ export const linkedLegislativeColumnCommentaries = [{
 }];
 
 export const legislativeCommentaries: LegislativeCommentary[] = [
+  privacyBillDecember,
   overseasElectronicVotingNoticeCommentary,
   democracyMeritCommentary,
   legislativeOmnipotenceCommentary,

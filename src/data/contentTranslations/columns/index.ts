@@ -1,3 +1,5 @@
+import { wealthDecemberEnglish } from "../../columns/wealthDecember";
+import { petrochemicalDecemberEnglish } from "../../columns/petrochemicalDecember";
 import { issue162 } from "./issue162";
 import { issue161 } from "./issue161";
 import { issue160 } from "./issue160";
@@ -162,6 +164,8 @@ import { issue43 } from "./issue43";
 import type { ColumnTranslation } from "../types";
 
 export const columnTranslations: Record<number, ColumnTranslation> = {
+  163: wealthDecemberEnglish,
+  164: petrochemicalDecemberEnglish,
   162: issue162,
   161: issue161,
   160: issue160,

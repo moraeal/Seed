@@ -1,3 +1,5 @@
+import { foreignPaymentsDecemberEnglish } from "../foreignPaymentsDecember";
+import { sportsDealersDecemberEnglish } from "../sportsDealersDecember";
 import { shenzhenBriefing, shenzhenEnglish } from "../shenzhenBriefing";
 import { pensionRebalancingEnglish } from "../pensionRebalancing";
 import { stormNovemberTranslation } from "../dailyStorm2026";
@@ -40,6 +42,8 @@ import { youthRentCredit2026Translation } from "./youthRentCredit2026";
 import { farmlandRetirementTranslation } from "./briefingFarmlandRetirement";
 
 export const briefingTranslations: Record<string, BriefingTranslation> = {
+  "foreign-exchange-payments-december-2026": foreignPaymentsDecemberEnglish,
+  "sports-goods-dealer-contract-renewal-2026": sportsDealersDecemberEnglish,
   [shenzhenBriefing.slug]: shenzhenEnglish,
   "pension-fund-politics-rebalancing-2026": pensionRebalancingEnglish,
   "card-points-cash-local-currency-2026": pointsNovemberTranslation,

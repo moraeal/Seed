@@ -1,3 +1,5 @@
+import { foreignPaymentsDecember } from "./foreignPaymentsDecember";
+import { sportsDealersDecember } from "./sportsDealersDecember";
 import { shenzhenBriefing } from "./shenzhenBriefing";
 import { pensionRebalancing } from "./pensionRebalancing";
 import { stormNovember } from "./dailyStorm2026";
@@ -42,7 +44,7 @@ import { realEstateSupervisorExplainer } from "./realEstateSupervisorExplainer";
 import { monthlyRentCreditExplainer } from "./monthlyRentCreditExplainer";
 import { farmlandRetirementBriefing } from "./farmlandRetirementBriefing";
 
-const allBriefings: Briefing[] = [erdoganizationBriefing2026, europeProtestsBriefing2026, healthInsuranceFundingBriefing, teenAiUseExplainer, toyDonationBriefing, hotelPlatformBriefing, leverageEtfBriefing, procurementTaxWatchNotice, policyFundRiskBriefing, ktrCampaign, taxWatchCase, civicNotice, pensionReciprocityBriefing, realEstateSupervisorCitizenFreedomBriefing, farmlandRetirementBriefing, realEstateSupervisorExplainer, monthlyRentCreditExplainer, incomeTaxFamilyDeductionBriefing, inheritanceTaxFrozenThresholdBriefing, platformAdvertisingBriefing, northKoreanPowsSouthKoreaBriefing, seojinSchoolNeighborsBriefing, skHynixAiHackathonBriefing, hospitalInheritanceTaxBriefing, activistFundingPressureBriefing, socialSolidarityEconomyLawBriefing, futureResponseFundBriefing, partyDissolutionBriefing, yeosuIslandExpoBriefing, hearingAccountabilityBriefing, socialEconomyFairnessBriefing, socialEconomyBriefing, publicInterestTravelBriefing, publicBroadcastingBriefing, nationalBudgetBriefing, gyeonggiBriefingDisplay, ...briefings];
+const allBriefings: Briefing[] = [foreignPaymentsDecember, sportsDealersDecember, erdoganizationBriefing2026, europeProtestsBriefing2026, healthInsuranceFundingBriefing, teenAiUseExplainer, toyDonationBriefing, hotelPlatformBriefing, leverageEtfBriefing, procurementTaxWatchNotice, policyFundRiskBriefing, ktrCampaign, taxWatchCase, civicNotice, pensionReciprocityBriefing, realEstateSupervisorCitizenFreedomBriefing, farmlandRetirementBriefing, realEstateSupervisorExplainer, monthlyRentCreditExplainer, incomeTaxFamilyDeductionBriefing, inheritanceTaxFrozenThresholdBriefing, platformAdvertisingBriefing, northKoreanPowsSouthKoreaBriefing, seojinSchoolNeighborsBriefing, skHynixAiHackathonBriefing, hospitalInheritanceTaxBriefing, activistFundingPressureBriefing, socialSolidarityEconomyLawBriefing, futureResponseFundBriefing, partyDissolutionBriefing, yeosuIslandExpoBriefing, hearingAccountabilityBriefing, socialEconomyFairnessBriefing, socialEconomyBriefing, publicInterestTravelBriefing, publicBroadcastingBriefing, nationalBudgetBriefing, gyeonggiBriefingDisplay, ...briefings];
 
 allBriefings.unshift(shenzhenBriefing, pensionRebalancing, stormNovember, pointsNovember, retirementReserve2026, youthRentCredit2026, olympicInspectionBriefing);
 
