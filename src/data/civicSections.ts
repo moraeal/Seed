@@ -47,7 +47,6 @@ export const civicLifeArticlePaths = [
   "/briefings/foreign-exchange-payments-december-2026",
   "/columns/household-net-wealth-distribution-2026",
   "/monitoring/tax/commentary/card-sales-vat-credit-extension-2027",
-  "/seed-language/relationship-crime-and-coercive-control-2026",
   "/columns/citizens-reclaim-freedom-01-expense-receipts",
   "/columns/have-you-eaten-03-ojirap",
   "/columns/honam-chip-cluster-dongbok-dam-pension",

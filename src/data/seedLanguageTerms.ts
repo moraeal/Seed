@@ -1,6 +1,5 @@
 /** Display metadata shared by the homepage glossary card and glossary archive. */
 export const seedLanguageTerms: Record<string, { hanja: string; english: string }> = {
-  "관계성 범죄": { hanja: "關係性 犯罪", english: "RELATIONSHIP CRIME" },
   종속이론: { hanja: "從屬理論", english: "DEPENDENCY THEORY" },
   "AI와 시민": { hanja: "人工知能과 市民", english: "AI AND CITIZENS" },
   당파성: { hanja: "黨派性", english: "PARTISANSHIP" },

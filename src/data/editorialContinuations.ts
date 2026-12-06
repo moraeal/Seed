@@ -539,24 +539,6 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
     "listLabel": "More articles"
   }
 },
-  "seed-language:relationship-crime-and-coercive-control-2026": {
-  "ko": {
-    "href": "/monitoring/legislation/commentary/deepfake-victim-identity-bill-2223559",
-    "title": "딥페이크 영상은 지웠는데 이름은 남았다…신상정보 삭제 법안의 빈칸",
-    "relationship": "이어 읽기",
-    "reason": "피해자 이름·연락처까지 삭제·차단 대상으로 넓히는 전기통신사업법 개정안, 신속성만큼 범위와 이의절차가 중요하다",
-    "listHref": "/monitoring",
-    "listLabel": "관련 기사 목록"
-  },
-  "en": {
-    "href": "/monitoring/legislation/commentary/deepfake-victim-identity-bill-2223559",
-    "title": "The deepfake disappeared. The victim’s identifying details stayed online.",
-    "relationship": "Related reading",
-    "reason": "A December 4 bill would extend platform removal duties. Its definition of identifying information and its review process deserve equal attention.",
-    "listHref": "/monitoring",
-    "listLabel": "More articles"
-  }
-},
   "column:petrochemical-transition-jobs-public-support-2026": {
   "ko": {
     "href": "/news/korea-mercosur-talks-resume-2026",
