@@ -764,7 +764,7 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
 export function hasEditorialContinuation(kind: EditorialContentKind, slug: string) {
   if (novemberReadingLinks[`${kind}:${slug}`]) return true;
   if (kind === "column" && slug === "seed-thought-08-independent-civic-judgment") return true;
-  if (kind === "column" && (slug === "have-you-eaten-01-sapaesan" || slug === "have-you-eaten-02-nunchi")) return true;
+  if (kind === "column" && (slug === "have-you-eaten-01-sapaesan" || slug === "have-you-eaten-02-nunchi" || slug === "have-you-eaten-03-ojirap")) return true;
   if (kind === "column" && slug === "education-minister-resignation-accountability-2026") return true;
   if (kind === "column" && slug === "cabinet-appointments-rubber-stamps-2026") return true;
   if (kind === "column" && slug === "seed-thought-07-public-interest-programs") return true;
@@ -851,6 +851,14 @@ export function getEditorialContinuation(kind: EditorialContentKind, slug: strin
     relationship: "THE IDEAS BEHIND SEED VOICE · PART 7",
     reason: "Read where citizens’ questions fall out of the planning and evaluation of public programs.",
     listHref: "/series/seed-thought", listLabel: "All articles in this series",
+  };
+  if (kind === "column" && slug === "have-you-eaten-03-ojirap") return {
+    href: "/columns/have-you-eaten-02-nunchi",
+    title: language === "ko" ? "눈치 빠른 사람은 누구를 먼저 보는가" : "Whom Does a Perceptive Person Notice First?",
+    relationship: language === "ko" ? "연재 에세이 ②" : "Essay series · Part 2",
+    reason: language === "ko" ? "서울의 빗길에서 먼저 말을 건넨 이웃을 만납니다." : "Meet the stranger who stopped on a rainy Seoul street.",
+    listHref: "/series/have-you-eaten",
+    listLabel: language === "ko" ? "연재 전체 보기" : "All essays in the series",
   };
   if (kind === "column" && slug === "have-you-eaten-02-nunchi") return {
     href: "/columns/have-you-eaten-01-sapaesan",
