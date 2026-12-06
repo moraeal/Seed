@@ -467,6 +467,114 @@ const realEstateCitizenFreedomContinuation: Record<Language, EditorialContinuati
 };
 
 const novemberReadingLinks: Record<string, Record<Language, EditorialContinuation>> = {
+  "news:korea-mercosur-talks-resume-2026": {
+  "ko": {
+    "href": "/columns/petrochemical-transition-jobs-public-support-2026",
+    "title": "석유화학을 살린다는 말보다 먼저, 누구의 전환을 지킬지 답하라",
+    "relationship": "이어 읽기",
+    "reason": "2.1조원 이상 지원안 발표 뒤 다시 거론된 위기특별지역…기업의 설비 감축과 노동자·협력업체의 생존을 같은 표에 올려야 한다",
+    "listHref": "/columns",
+    "listLabel": "관련 기사 목록"
+  },
+  "en": {
+    "href": "/columns/petrochemical-transition-jobs-public-support-2026",
+    "title": "When Korea restructures petrochemicals, whose transition does public money buy?",
+    "relationship": "Related reading",
+    "reason": "The first Daesan package exceeds KRW 2.1 trillion. Workers and suppliers need to see where support goes and what they receive in return.",
+    "listHref": "/columns",
+    "listLabel": "More articles"
+  }
+},
+  "briefing:foreign-exchange-payments-december-2026": {
+  "ko": {
+    "href": "/briefings/sports-goods-dealer-contract-renewal-2026",
+    "title": "스포츠용품 대리점주가 계약 만료 60일 전에 확인할 것",
+    "relationship": "이어 읽기",
+    "reason": "공정위가 만든 표준계약서, 갱신 요청과 인테리어 비용·상품대금 지연이자는 어떻게 정했나",
+    "listHref": "/briefings",
+    "listLabel": "관련 기사 목록"
+  },
+  "en": {
+    "href": "/briefings/sports-goods-dealer-contract-renewal-2026",
+    "title": "Sports equipment dealers should check their contracts 60 days before expiry",
+    "relationship": "Related reading",
+    "reason": "Korea’s Fair Trade Commission has issued model terms for manufacturers and importers selling through independent dealers.",
+    "listHref": "/briefings",
+    "listLabel": "More articles"
+  }
+},
+  "column:household-net-wealth-distribution-2026": {
+  "ko": {
+    "href": "/monitoring/tax/commentary/card-sales-vat-credit-extension-2027",
+    "title": "카드매출 세액공제 1년 연장, 자영업자는 왜 해마다 만료일을 기다리나",
+    "relationship": "이어 읽기",
+    "reason": "정부안의 공제 축소 대신 현행 1.3%·연 1천만원 한도를 2027년까지 유지…지원의 효과와 비용을 상시 검증해야 한다",
+    "listHref": "/monitoring",
+    "listLabel": "관련 기사 목록"
+  },
+  "en": {
+    "href": "/monitoring/tax/commentary/card-sales-vat-credit-extension-2027",
+    "title": "Korean shopkeepers gain a year of VAT relief. What happens at the next deadline?",
+    "relationship": "Related reading",
+    "reason": "Parliament retained the preferential 1.3% rate and KRW 10 million cap through 2027. A shorter extension changes what an owner can plan.",
+    "listHref": "/monitoring",
+    "listLabel": "More articles"
+  }
+},
+  "briefing:sports-goods-dealer-contract-renewal-2026": {
+  "ko": {
+    "href": "/monitoring/tax/commentary/card-sales-vat-credit-extension-2027",
+    "title": "카드매출 세액공제 1년 연장, 자영업자는 왜 해마다 만료일을 기다리나",
+    "relationship": "이어 읽기",
+    "reason": "정부안의 공제 축소 대신 현행 1.3%·연 1천만원 한도를 2027년까지 유지…지원의 효과와 비용을 상시 검증해야 한다",
+    "listHref": "/monitoring",
+    "listLabel": "관련 기사 목록"
+  },
+  "en": {
+    "href": "/monitoring/tax/commentary/card-sales-vat-credit-extension-2027",
+    "title": "Korean shopkeepers gain a year of VAT relief. What happens at the next deadline?",
+    "relationship": "Related reading",
+    "reason": "Parliament retained the preferential 1.3% rate and KRW 10 million cap through 2027. A shorter extension changes what an owner can plan.",
+    "listHref": "/monitoring",
+    "listLabel": "More articles"
+  }
+},
+  "seed-language:relationship-crime-and-coercive-control-2026": {
+  "ko": {
+    "href": "/monitoring/legislation/commentary/deepfake-victim-identity-bill-2223559",
+    "title": "딥페이크 영상은 지웠는데 이름은 남았다…신상정보 삭제 법안의 빈칸",
+    "relationship": "이어 읽기",
+    "reason": "피해자 이름·연락처까지 삭제·차단 대상으로 넓히는 전기통신사업법 개정안, 신속성만큼 범위와 이의절차가 중요하다",
+    "listHref": "/monitoring",
+    "listLabel": "관련 기사 목록"
+  },
+  "en": {
+    "href": "/monitoring/legislation/commentary/deepfake-victim-identity-bill-2223559",
+    "title": "The deepfake disappeared. The victim’s identifying details stayed online.",
+    "relationship": "Related reading",
+    "reason": "A December 4 bill would extend platform removal duties. Its definition of identifying information and its review process deserve equal attention.",
+    "listHref": "/monitoring",
+    "listLabel": "More articles"
+  }
+},
+  "column:petrochemical-transition-jobs-public-support-2026": {
+  "ko": {
+    "href": "/news/korea-mercosur-talks-resume-2026",
+    "title": "5년 만에 다시 열린 남미 협상, ‘시장’보다 먼저 물어야 할 것",
+    "relationship": "이어 읽기",
+    "reason": "한–메르코수르 무역협정 협상 재개…자동차 관세만큼 농축산물 개방과 시민의 선택 비용도 공개해야 한다",
+    "listHref": "/news",
+    "listLabel": "관련 기사 목록"
+  },
+  "en": {
+    "href": "/news/korea-mercosur-talks-resume-2026",
+    "title": "South Korea and Mercosur return to the negotiating table. Who gains when a tariff falls?",
+    "relationship": "Related reading",
+    "reason": "Five years after the last formal round, market access for manufacturers and adjustment costs for farmers belong in the same assessment.",
+    "listHref": "/news",
+    "listLabel": "More articles"
+  }
+},
   "column:citizens-reclaim-freedom-01-expense-receipts": {
     ko: {
       href: "/columns/seed-thought-07-public-interest-programs", title: "공익사업이 시민의 질문을 놓칠 때",

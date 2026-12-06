@@ -1,3 +1,4 @@
+import { mercosurDecemberEnglish } from "../news/mercosurDecember";
 import { exportsNovemberTranslation } from "../news/exportNovember2026";
 import { privacySecurityCommentaryTranslation } from "./news/privacySecurityCommentary";
 import { businessGrowthThresholdsTranslation } from "./news/businessGrowthThresholds";
@@ -13,6 +14,7 @@ import { olympicParkProtest115DaysTranslation } from "./news/olympicParkProtest1
 import { cryptoTaxDeferral2026Translation } from "./news/cryptoTaxDeferral2026";
 
 export const newsTranslations: Record<string, NewsTranslation> = {
+  "korea-mercosur-talks-resume-2026": mercosurDecemberEnglish,
   "november-exports-semiconductor-share-2026": exportsNovemberTranslation,
   "crypto-tax-fourth-deferral-2026": cryptoTaxDeferral2026Translation,
   "privacy-leaks-ai-security-accountability-2026": privacySecurityCommentaryTranslation,
