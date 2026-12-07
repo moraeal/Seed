@@ -13,6 +13,10 @@ const extraContinuations: Record<string, { ko: EditorialContinuation; en: Editor
     ko: { href: "/monitoring/military-academy-integration-tracker", title: "사관학교를 합치면 군은 강해지나", relationship: "사관학교 통합 뉴스트래커", reason: "통합안의 변화와 사업비 추산, 생도 설문을 날짜별로 확인합니다.", listHref: "/columns", listLabel: "칼럼 전체 보기" },
     en: { href: "/monitoring/military-academy-integration-tracker", title: "Will Merging the Service Academies Make the Military Stronger?", relationship: "Service academy tracker", reason: "Follow revisions to the integration plan, cost estimates and the cadet survey.", listHref: "/columns", listLabel: "All columns" },
   },
+  "column:have-you-eaten-04-empty-chair": {
+    ko: { href: "/columns/have-you-eaten-03-ojirap", title: "고마운 오지랖, 대답하고 싶지 않은 질문", relationship: "밥은 드셨습니까 · ③편", reason: "식사 도중 먼저 일어나는 이웃에게 어떻게 인사를 건넬지 생각한 지난 편입니다.", listHref: "/series/have-you-eaten", listLabel: "연재 전체 보기" },
+    en: { href: "/columns/have-you-eaten-03-ojirap", title: "When a Helping Hand Comes with a Question You’d Rather Not Answer", relationship: "Have You Eaten? · Part 3", reason: "What can we say to a neighbor who leaves the table early?", listHref: "/series/have-you-eaten", listLabel: "All essays in the series" },
+  },
   "column:china-dream-part10-2026": {
     ko: { href: "/columns/china-stolen-technology-part9-2026", title: "빼앗긴 기술은 돌아오지 않는다", relationship: "우리에게 중국은 무엇인가 · ⑨편", reason: "앞선 글은 중국 고객의 요구를 거절할 자유를 한국 기업이 어떻게 지킬 수 있는지 묻는다.", listHref: "/series/china", listLabel: "전체 연재" },
     en: { href: "/columns/china-stolen-technology-part9-2026", title: "Once a Trade Secret Is Out, You Cannot Take It Back", relationship: "What Does China Mean to Korea? · Part 9", reason: "The previous chapter asks what gives Korean businesses the freedom to turn down a Chinese customer’s demand.", listHref: "/series/china", listLabel: "All chapters" },
