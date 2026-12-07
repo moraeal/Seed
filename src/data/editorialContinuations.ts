@@ -503,6 +503,24 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
     "listLabel": "More articles"
   }
 },
+  "column:han-jun-ho-resume-youth-fairness": {
+  "ko": {
+    "href": "/columns/equality-rhetoric-and-two-seats-yong-hye-in",
+    "title": "평등을 외치며 특혜의 사다리를 오른 용혜인",
+    "relationship": "이어 읽기",
+    "reason": "지난 9월 용혜인 의원의 장관·의원 겸직 입장을 다룬 칼럼입니다.",
+    "listHref": "/columns",
+    "listLabel": "칼럼 더 보기"
+  },
+  "en": {
+    "href": "/columns/equality-rhetoric-and-two-seats-yong-hye-in",
+    "title": "Yong Hye-in Climbed the Ladder of Privilege While Preaching Equality",
+    "relationship": "Related reading",
+    "reason": "Our September column on Yong’s plan to retain her Assembly seat as a minister.",
+    "listHref": "/columns",
+    "listLabel": "More columns"
+  }
+},
   "column:household-net-wealth-distribution-2026": {
   "ko": {
     "href": "/monitoring/tax/commentary/card-sales-vat-credit-extension-2027",
