@@ -1,3 +1,4 @@
+import { chinaDreamEnglish } from "../../columns/chinaDream";
 import { hanYouthFairnessEnglish } from "../../columns/hanYouthFairness";
 import { wealthDecemberEnglish } from "../../columns/wealthDecember";
 import { petrochemicalDecemberEnglish } from "../../columns/petrochemicalDecember";
@@ -165,6 +166,7 @@ import { issue43 } from "./issue43";
 import type { ColumnTranslation } from "../types";
 
 export const columnTranslations: Record<number, ColumnTranslation> = {
+  166: chinaDreamEnglish,
   165: hanYouthFairnessEnglish,
   163: wealthDecemberEnglish,
   164: petrochemicalDecemberEnglish,
@@ -330,4 +332,3 @@ export const columnTranslations: Record<number, ColumnTranslation> = {
   45: issue45,
   46: issue46,
 };
-
