@@ -53,11 +53,11 @@ export const hanYouthFairness: SeedColumn = {
     }
   ],
   "heroImage": {
-    "src": "images/columns/han-jun-ho-resume-youth-fairness/hero.webp",
-    "alt": "국회가 보이는 창 아래에서 지원서를 쓰는 손",
-    "caption": "청년은 지원서에 자기 이력을 쓰고, 의원은 국회에서 자기 이력을 설명한다.",
-    "credit": "AI 이미지",
-    "sourceUrl": ""
+    "src": "images/columns/han-jun-ho-resume-youth-fairness/han-jun-ho-address.webp",
+    "alt": "왼쪽은 연단에서 발언하는 한준호 후보자, 오른쪽은 이력서를 작성하는 손을 담은 상징 이미지.",
+    "caption": "왼쪽은 2026년 4월 4일 경기도지사 경선 합동연설회에서 발언하는 한준호 후보자. 오른쪽은 청년의 구직을 표현한 AI 이미지다.",
+    "credit": "민주당티비(더불어민주당) · CC BY 4.0 · 영상 갈무리·편집",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Han_Jun-ho%27s_Portrait_(2026.4).jpg"
   },
   "inlineImage": {
     "src": "images/columns/han-jun-ho-resume-youth-fairness/body.webp",
@@ -179,9 +179,9 @@ export const hanYouthFairnessEnglish: ColumnTranslation = {
     }
   ],
   "heroImage": {
-    "alt": "A hand fills in an application at a desk overlooking the National Assembly.",
-    "caption": "An applicant answers for a CV. A cabinet nominee answers to the Assembly for his.",
-    "credit": "AI image"
+    "alt": "Han Jun-ho speaks at a lectern on the left. A hand fills in a job application on the right.",
+    "caption": "Left: Han Jun-ho addresses the Gyeonggi gubernatorial primary on April 4, 2026. Right: an AI image illustrating a job application.",
+    "credit": "Democratic Party of Korea TV · CC BY 4.0 · video still, cropped and juxtaposed"
   },
   "inlineImage": {
     "src": "images/columns/han-jun-ho-resume-youth-fairness/body.webp",
