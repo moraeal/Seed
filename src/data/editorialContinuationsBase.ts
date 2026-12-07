@@ -13,6 +13,10 @@ const extraContinuations: Record<string, { ko: EditorialContinuation; en: Editor
     ko: { href: "/monitoring/military-academy-integration-tracker", title: "사관학교를 합치면 군은 강해지나", relationship: "사관학교 통합 뉴스트래커", reason: "통합안의 변화와 사업비 추산, 생도 설문을 날짜별로 확인합니다.", listHref: "/columns", listLabel: "칼럼 전체 보기" },
     en: { href: "/monitoring/military-academy-integration-tracker", title: "Will Merging the Service Academies Make the Military Stronger?", relationship: "Service academy tracker", reason: "Follow revisions to the integration plan, cost estimates and the cadet survey.", listHref: "/columns", listLabel: "All columns" },
   },
+  "column:china-dream-part10-2026": {
+    ko: { href: "/columns/china-stolen-technology-part9-2026", title: "빼앗긴 기술은 돌아오지 않는다", relationship: "우리에게 중국은 무엇인가 · ⑨편", reason: "앞선 글은 중국 고객의 요구를 거절할 자유를 한국 기업이 어떻게 지킬 수 있는지 묻는다.", listHref: "/series/china", listLabel: "전체 연재" },
+    en: { href: "/columns/china-stolen-technology-part9-2026", title: "Once a Trade Secret Is Out, You Cannot Take It Back", relationship: "What Does China Mean to Korea? · Part 9", reason: "The previous chapter asks what gives Korean businesses the freedom to turn down a Chinese customer’s demand.", listHref: "/series/china", listLabel: "All chapters" },
+  },
   "column:china-stolen-technology-part9-2026": {
     ko: { href: "/columns/china-taiwan-invasion-part8-2026", title: "중국은 대만을 침공할 수 있는가", relationship: "우리에게 중국은 무엇인가 · ⑧편", reason: "대만해협의 위기와 한국의 선택을 살펴본 앞선 글.", listHref: "/series/china", listLabel: "우리에게 중국은 무엇인가 · 전체 연재" },
     en: { href: "/columns/china-taiwan-invasion-part8-2026", title: "Could China Invade Taiwan?", relationship: "WHAT DOES CHINA MEAN TO KOREA? · PART 8", reason: "The preceding chapter examines a crisis in the Taiwan Strait and Korea’s choices.", listHref: "/series/china", listLabel: "What Does China Mean to Korea? — All chapters" },
