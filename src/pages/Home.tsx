@@ -552,17 +552,22 @@ export default function Home() {
           <StoryCarousel key={editorialSeries.map((item) => item.slug).join("|")} count={editorialSeries.length} ko={ko} label={ko ? "기획연재 목록" : "Editorial series"}>
             {(index, visible) => {
               const item = editorialSeries[index];
+              const chapter = placedPaths.has(canonicalHomePath(item.latest.path))
+                ? [...item.chapters].reverse().find((entry) => !placedPaths.has(canonicalHomePath(entry.path)))
+                : item.latest;
               return (
               <Link key={item.slug} to={"/series/" + item.slug} tabIndex={visible ? 0 : -1} className="group flex h-full min-w-0 flex-col overflow-hidden border border-green-deep/15 bg-white transition-colors hover:border-green-deep/35">
-                <div className="overflow-hidden bg-green-pale">
-                  <SafeImage src={item.latest.image.src} alt={item.latest.image.alt} loading="lazy" className="aspect-video w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" />
-                </div>
+                {chapter && (
+                  <div className="overflow-hidden bg-green-pale">
+                    <SafeImage src={chapter.image.src} alt={chapter.image.alt} loading="lazy" className="aspect-video w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" />
+                  </div>
+                )}
                 <div className="p-4">
                   <div className="flex items-start gap-2">
                     <h3 className="editorial-title min-w-0 break-keep text-[1.06rem] font-extrabold leading-snug text-navy transition-colors group-hover:text-green-mid sm:text-lg">{item.title}</h3>
                     <span aria-label={ko ? `${item.chapters.length}편 연재` : `${item.chapters.length} published chapters`} className="inline-flex size-6 shrink-0 items-center justify-center rounded-full bg-green-deep text-xs font-extrabold text-white">{item.chapters.length}</span>
                   </div>
-                  <p className="mt-2 line-clamp-2 break-keep text-[13px] font-bold leading-5 text-navy sm:text-sm">{item.latest.title}</p>
+                  {chapter && <p className="mt-2 line-clamp-2 break-keep text-[13px] font-bold leading-5 text-navy sm:text-sm">{chapter.title}</p>}
                   <p className="mt-2 line-clamp-2 text-xs leading-5 text-charcoal/60 sm:text-sm">{item.description}</p>
                 </div>
               </Link>
