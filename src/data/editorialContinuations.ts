@@ -467,6 +467,24 @@ const realEstateCitizenFreedomContinuation: Record<Language, EditorialContinuati
 };
 
 const novemberReadingLinks: Record<string, Record<Language, EditorialContinuation>> = {
+  "column:resident-councils-and-party-politics": {
+  "ko": {
+    "href": "/columns/minhoe-new-peoples-committee-civic-society-part2-2026",
+    "title": "민회, 새로운 인민위원회인가?",
+    "relationship": "주민 대표성과 의제 선정",
+    "reason": "영등포구 민회에서 구민 200명의 토론 의제와 참가자를 정한 과정을 짚습니다.",
+    "listHref": "/columns",
+    "listLabel": "칼럼 전체 보기"
+  },
+  "en": {
+    "href": "/columns/minhoe-new-peoples-committee-civic-society-part2-2026",
+    "title": "Is the Residents’ Assembly a New People’s Committee?",
+    "relationship": "Representation and the agenda",
+    "reason": "Read how participants and questions were chosen for a 200-resident assembly in Seoul’s Yeongdeungpo district.",
+    "listHref": "/columns",
+    "listLabel": "All columns"
+  }
+},
   "news:korea-mercosur-talks-resume-2026": {
   "ko": {
     "href": "/columns/petrochemical-transition-jobs-public-support-2026",
