@@ -521,6 +521,24 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
     "listLabel": "More articles"
   }
 },
+  "briefing:judicial-independence-and-impeachment": {
+  "ko": {
+    "href": "/columns/chief-justice-impeachment-and-limits-on-power",
+    "title": "국회는 대법원장을 멈춰 세웠다. 누가 권력을 멈춰 세울 것인가",
+    "relationship": "관련 사설",
+    "reason": "조희대 대법원장 탄핵소추안을 다룬 사설입니다.",
+    "listHref": "/briefings",
+    "listLabel": "브리핑 전체 보기"
+  },
+  "en": {
+    "href": "/columns/chief-justice-impeachment-and-limits-on-power",
+    "title": "Parliament Has Stopped the Chief Justice. Who Will Stop Those in Power?",
+    "relationship": "Related editorial",
+    "reason": "Read the editorial on the National Assembly’s vote.",
+    "listHref": "/briefings",
+    "listLabel": "All briefings"
+  }
+},
   "briefing:foreign-exchange-payments-december-2026": {
   "ko": {
     "href": "/briefings/sports-goods-dealer-contract-renewal-2026",

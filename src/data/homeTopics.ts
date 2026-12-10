@@ -4,7 +4,7 @@ import { hotIssueColumnTrackerSlugs } from "./columns";
 // articles and tracker routes here when publishing them. Unlisted routes
 // remain their own topics, so broad categories do not hide unrelated work.
 const homeTopicGroups: Record<string, string[]> = {
-  "chief-justice-impeachment": ["/columns/chief-justice-impeachment-and-limits-on-power", "/columns/impeachment-and-the-constitutional-court"],
+  "chief-justice-impeachment": ["/briefings/judicial-independence-and-impeachment", "/columns/chief-justice-impeachment-and-limits-on-power", "/columns/impeachment-and-the-constitutional-court"],
   "inheritance-tax-and-private-shares": ["/columns/nexon-inheritance-tax-family-home", "/columns/inheritance-tax-korea-discount"],
   "wages-inflation-and-tax-brackets": ["/columns/paycheck-inflation-tax-brackets-2026", "/monitoring/tax/commentary/wages-flat-tax-rises-faster-2026"],
   "military-academy-integration-tracker": ["/columns/why-soldiers-pay-for-politicians-decisions-2026"],
@@ -174,4 +174,3 @@ export function claimHomeStory<T>(
 ): T | undefined {
   return claimHomeStories(items, pathOf, claimedTopics, 1)[0];
 }
-
