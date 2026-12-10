@@ -1,3 +1,4 @@
+import { judicialIndependenceEnglish } from "../judicialIndependence";
 import { foreignPaymentsDecemberEnglish } from "../foreignPaymentsDecember";
 import { sportsDealersDecemberEnglish } from "../sportsDealersDecember";
 import { shenzhenBriefing, shenzhenEnglish } from "../shenzhenBriefing";
@@ -42,6 +43,7 @@ import { youthRentCredit2026Translation } from "./youthRentCredit2026";
 import { farmlandRetirementTranslation } from "./briefingFarmlandRetirement";
 
 export const briefingTranslations: Record<string, BriefingTranslation> = {
+  "judicial-independence-and-impeachment": judicialIndependenceEnglish,
   "foreign-exchange-payments-december-2026": foreignPaymentsDecemberEnglish,
   "sports-goods-dealer-contract-renewal-2026": sportsDealersDecemberEnglish,
   [shenzhenBriefing.slug]: shenzhenEnglish,
