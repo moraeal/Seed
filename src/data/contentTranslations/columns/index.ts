@@ -1,3 +1,4 @@
+import { chiefJusticeVoteEnglish } from "../../columns/chiefJusticeVote";
 import { residentCouncilsEnglish } from "../../columns/residentCouncils";
 import { haveYouEatenEmptyChairEnglish } from "../../columns/haveYouEatenEmptyChair";
 import { chinaDreamEnglish } from "../../columns/chinaDream";
@@ -168,6 +169,7 @@ import { issue43 } from "./issue43";
 import type { ColumnTranslation } from "../types";
 
 export const columnTranslations: Record<number, ColumnTranslation> = {
+  169: chiefJusticeVoteEnglish,
   168: residentCouncilsEnglish,
   167: haveYouEatenEmptyChairEnglish,
   166: chinaDreamEnglish,

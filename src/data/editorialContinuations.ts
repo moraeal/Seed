@@ -467,6 +467,24 @@ const realEstateCitizenFreedomContinuation: Record<Language, EditorialContinuati
 };
 
 const novemberReadingLinks: Record<string, Record<Language, EditorialContinuation>> = {
+  "column:chief-justice-impeachment-and-limits-on-power": {
+  "ko": {
+    "href": "/columns/impeachment-and-the-constitutional-court",
+    "title": "이젠 헌재까지 탄핵할 건가",
+    "relationship": "탄핵소추안 발의 전",
+    "reason": "12월 4일 여당 최고위원이 헌재에 한 발언과 헌재의 기각 권한을 살펴본다.",
+    "listHref": "/columns",
+    "listLabel": "칼럼 전체 보기"
+  },
+  "en": {
+    "href": "/columns/impeachment-and-the-constitutional-court",
+    "title": "Will They Impeach the Constitutional Court Next?",
+    "relationship": "Before the motion",
+    "reason": "Read the December 5 editorial on the court’s freedom to dismiss an impeachment case.",
+    "listHref": "/columns",
+    "listLabel": "All columns"
+  }
+},
   "column:resident-councils-and-party-politics": {
   "ko": {
     "href": "/columns/minhoe-new-peoples-committee-civic-society-part2-2026",
