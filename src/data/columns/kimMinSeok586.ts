@@ -15,10 +15,10 @@ export const kimMinSeok586: SeedColumn = {
   "summary": "사법권 독립을 외치던 학생들이 법정에서 쫓겨난 지 41년이 지났다. 그때의 학생운동 지도자가 집권당 대표가 된 오늘, 대학생들은 그 집권당에 사법부 독립을 보장하라고 대자보를 붙인다.",
   "author": "작은씨앗",
   "heroImage": {
-    "src": "images/columns/kim-min-seok-586-and-judicial-independence/kim-1985-2026.webp",
-    "alt": "김민석의 실제 사진 옆에 1985년 법정에서 학생들이 외친 ‘사법권 독립 보장하라’와 2026년 김 대표가 쓴 ‘당론은 당론입니다’를 나란히 실었다.",
-    "caption": "사진은 2026년 4월 27일 라트비아 국회의장을 만난 김민석 당시 국무총리. 1985년 구호는 당시 법정에 있던 학생들의 외침이다.",
-    "credit": "사진 Ieva Ābele / Saeima · 인용문 구성 씨앗의 소리 · CC BY-SA 4.0",
+    "src": "images/columns/kim-min-seok-586-and-judicial-independence/courtroom-and-kim-ai.webp",
+    "alt": "법정 피고인석에 포승줄로 묶인 채 고개를 든 대학생 세 명과 고개를 숙인 김민석 대표의 얼굴을 대비한 삽화",
+    "caption": "1985년 법정에서 사법권 독립을 외친 학생들과 오늘의 김민석 대표. 법정 장면과 김 대표의 고개 숙인 모습은 상징적으로 재구성했다. · AI 이미지",
+    "credit": "원사진 Ieva Ābele / Saeima · CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kim_Min-seok_in_April_2026.jpg"
   },
   "inlineImage": {
@@ -238,7 +238,7 @@ export const kimMinSeok586: SeedColumn = {
       "url": "https://commons.wikimedia.org/wiki/File:Kim_Min-seok_in_April_2026.jpg"
     },
     {
-      "label": "사진과 인용문을 배치한 그래픽 이용 조건 · CC BY-SA 4.0",
+      "label": "사진을 바탕으로 재구성한 삽화 이용 조건 · CC BY-SA 4.0",
       "url": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
   ]
@@ -250,9 +250,9 @@ export const kimMinSeok586English: ColumnTranslation = {
   "summary": "Forty-one years ago, students demanded judicial independence in a Seoul courtroom. Today one of their leaders heads the ruling party. A new generation of students is asking his party to honor that demand.",
   "author": "Little Seed",
   "heroImage": {
-    "alt": "A photograph of Kim Min-seok beside the students’ 1985 demand for judicial independence and his 2026 statement on party discipline.",
-    "caption": "Kim, then prime minister, met the speaker of Latvia’s parliament on April 27, 2026. Students in court, 1985: “Guarantee the independence of the judiciary!” Kim, 2026: “The party line is the party line.”",
-    "credit": "Photo by Ieva Ābele / Saeima · Layout by Seed Voice · CC BY-SA 4.0"
+    "alt": "Three students bound with rope sit with their heads held high in a courtroom. Beside them, Kim Min-seok bows his head.",
+    "caption": "Students in a Seoul courtroom called for judicial independence in 1985. This symbolic illustration reimagines both the courtroom and Kim Min-seok’s bowed pose. · AI image",
+    "credit": "Source photo by Ieva Ābele / Saeima · CC BY-SA 4.0"
   },
   "inlineImage": {
     "src": "images/columns/kim-min-seok-586-and-judicial-independence/body.webp",
@@ -386,6 +386,6 @@ export const kimMinSeok586English: ColumnTranslation = {
     "Yonhap · Kim Min-seok’s remarks, December 9",
     "Yonhap · Former Korea University student president Kim Seo-young’s campus poster",
     "Photo · Ieva Ābele / Saeima, April 27, 2026, cropped version via Wikimedia Commons",
-    "Photo and quotation graphic · CC BY-SA 4.0"
+    "Illustration adapted from the photograph · CC BY-SA 4.0"
   ]
 };
