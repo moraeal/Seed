@@ -178,11 +178,11 @@ export default function Home() {
   const featuredCandidates = getFeaturedContentCandidates(language, legislativeBills);
   const configuredLead = featuredCandidates.find((item) => item.path === featuredPath);
   const defaultFeaturedPath = leadColumn ? `/columns/${leadColumn.slug}` : featuredCandidates[0]?.path;
-  const featuredLead = featuredReady
-    ? configuredLead
-      ?? featuredCandidates.find((item) => item.path === defaultFeaturedPath)
-      ?? featuredCandidates[0]
-    : undefined;
+  // Render the build snapshot in the initial HTML and on mount. The live
+  // selection updates featuredPath in the background, without hiding the lead.
+  const featuredLead = configuredLead
+    ?? featuredCandidates.find((item) => item.path === defaultFeaturedPath)
+    ?? featuredCandidates[0];
   const activeFeaturedPath = featuredLead?.path;
   // Watch records include dated developments. Article desks use their publication order.
   const freshness = new Map(getLatestArticles(language, legislativeBills, new Set(), featuredCandidates.length)
