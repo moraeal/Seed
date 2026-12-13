@@ -467,6 +467,22 @@ const realEstateCitizenFreedomContinuation: Record<Language, EditorialContinuati
 };
 
 const novemberReadingLinks: Record<string, Record<Language, EditorialContinuation>> = {
+  "column:kim-min-seok-586-and-judicial-independence": {
+    ko: {
+      href: "/columns/chief-justice-impeachment-and-limits-on-power",
+      title: "국회는 대법원장을 멈춰 세웠다. 누가 권력을 멈춰 세울 것인가",
+      relationship: "12월 10일 표결 당일 칼럼",
+      reason: "국가를 상대로 법정에 선 시민에게 사법부 독립이 어떤 의미인지 짚는다.",
+      listHref: "/columns", listLabel: "칼럼 전체 보기",
+    },
+    en: {
+      href: "/columns/chief-justice-impeachment-and-limits-on-power",
+      title: "Parliament Has Stopped the Chief Justice. Who Will Stop Those in Power?",
+      relationship: "On the day of the vote",
+      reason: "Why an independent court matters to a citizen taking the state to court.",
+      listHref: "/columns", listLabel: "All columns",
+    },
+  },
   "column:chief-justice-impeachment-and-limits-on-power": {
   "ko": {
     "href": "/columns/impeachment-and-the-constitutional-court",
