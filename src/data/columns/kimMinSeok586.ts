@@ -12,14 +12,14 @@ export const kimMinSeok586: SeedColumn = {
   "displayInlineImage": false,
   "title": "탄핵 찬성한 586 운동권들, 부끄러운 줄 알라",
   "subtitle": "1985년 9월 25일 오전 11시 8분, 법정 밖으로 쫓겨나던 스물한 살 김민석에게 묻는다.",
-  "summary": "사법권 독립을 외치던 학생들이 법정에서 쫓겨난 지 41년이 지났다. 이제는 우리 자식뻘 되는 대학생들이 우리더러 사법부 독립을 보장하라고 대자보를 붙인다.",
+  "summary": "사법권 독립을 외치던 학생들이 법정에서 쫓겨난 지 41년이 지났다. 그때의 학생운동 지도자가 집권당 대표가 된 오늘, 대학생들은 그 집권당에 사법부 독립을 보장하라고 대자보를 붙인다.",
   "author": "작은씨앗",
   "heroImage": {
-    "src": "images/columns/kim-min-seok-586-and-judicial-independence/hero.webp",
-    "alt": "김민석의 학생운동 시절과 더불어민주당 대표 시절을 기울어진 저울 양편에 그린 그림",
-    "caption": "1985년 서울대 총학생회장 김민석과 2026년 더불어민주당 대표 김민석을 마주 세웠다.",
-    "credit": "AI 이미지",
-    "sourceUrl": ""
+    "src": "images/columns/kim-min-seok-586-and-judicial-independence/kim-1985-2026.webp",
+    "alt": "김민석의 실제 사진 옆에 1985년 법정에서 학생들이 외친 ‘사법권 독립 보장하라’와 2026년 김 대표가 쓴 ‘당론은 당론입니다’를 나란히 실었다.",
+    "caption": "사진은 2026년 4월 27일 라트비아 국회의장을 만난 김민석 당시 국무총리. 1985년 구호는 당시 법정에 있던 학생들의 외침이다.",
+    "credit": "사진 Ieva Ābele / Saeima · 인용문 구성 씨앗의 소리 · CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kim_Min-seok_in_April_2026.jpg"
   },
   "inlineImage": {
     "src": "images/columns/kim-min-seok-586-and-judicial-independence/body.webp",
@@ -67,9 +67,9 @@ export const kimMinSeok586: SeedColumn = {
         "김민석이 법정에서 쫓겨나던 그해 가을에도 국회에 대법원장 탄핵소추안이 올라왔다. 당시 야당이던 신한민주당이 유태흥 대법원장을 탄핵하겠다고 나섰다. 그 사연을 좀 들여다보자.",
         "인천지법 박시환 판사가 시위를 하다 붙잡혀 즉결심판에 넘겨진 대학생 11명에게 무죄를 선고했다. 학생들이 외친 구호를 유언비어로 볼 수 없다고 했다. 얼마 뒤 박 판사는 강원도 영월지원으로 발령이 났다. [8]",
         "법률신문에 「인사유감」을 기고해 이 인사를 비판한 서태영 판사는 서울민사지법에 발령 난 지 하루 만에 다시 울산지원으로 가게 됐다. 소신껏 판결한 판사에게 보복 인사를 했다는 게 야당이 대법원장의 책임을 물은 이유였다. 탄핵안은 부결됐다. [9] [10]",
-        "그 시절 우리에게 박시환 같은 판사가 한 사람이라도 더 있다는 게 얼마나 고마운 일이었는지, 학생운동을 했다는 당신들이 더 잘 알 것이다.",
+        "그 시절 시위하다 붙들려 간 학생들에게 박시환 같은 판사가 한 사람이라도 더 있다는 게 얼마나 고마운 일이었는지, 학생운동을 했다는 당신들이 더 잘 알 것이다.",
         "박 판사가 영월로 간 뒤 인천에서 똑같은 구호를 외친 학생 열한 명이 또 붙들려 왔다고 가정해 보자. 이번에는 다른 판사가 재판을 맡았다. 그 판사가 무죄를 선고하려다가 문득 전임자가 발령받아 간 영월을 떠올렸다면 어찌 되겠는가.",
-        "우리가 그토록 분개했던 까닭이 거기 있었다. 박 판사야 영월에 가서도 판사를 한다. **그다음에 잡혀 온 학생은 누구를 믿고 재판을 받으란 말인가.**",
+        "보복 인사가 그토록 무서운 까닭이 거기 있다. 박 판사야 영월에 가서도 판사를 한다. **그다음에 잡혀 온 학생은 누구를 믿고 재판을 받으란 말인가.**",
         "1971년 1차 사법파동 때 판사들이 줄줄이 사표를 냈다. 국회에서는 무죄판결에 불만을 품은 검찰이 판사들을 잡아넣으려 한 게 아니냐는 추궁이 이어졌다. 1988년 2차 사법파동 때는 여야가 대법원장 유임에 합의하자 젊은 판사들이 들고일어났다. 여야가 합의하면 사법부까지 마음대로 주물러도 되느냐는 것이었다. [11]",
         "그런 세월을 다 겪고도 우리는 기어이 여기까지 왔다. 집권당이 대통령의 후보 시절 형사재판 절차를 문제 삼아 대법원장 탄핵소추를 주도했고, 국회가 헌정사상 처음으로 대법원장의 직무를 정지시켰다. 파면 여부는 이제 헌법재판소가 결정한다. [5] [12] [13]",
         "**1985년 야당은 판사가 권력 눈치를 보게 만들었다고 대법원장을 탄핵하자고 했다. 2026년 여당은 대법원장을 탄핵소추해 판사들이 권력 눈치를 살피게 만들었다.**",
@@ -97,7 +97,7 @@ export const kimMinSeok586: SeedColumn = {
         "헌재가 탄핵을 기각하면 조희대는 돌아올 수 있다. 그런데 다음 대통령 후보의 재판을 맡을 판사의 머릿속에서 2026년 12월 10일 국회 본회의 장면을 누가 지워줄 수 있나.",
         "법왜곡죄도 만들어 놓았다. 형사재판에서 남에게 부당한 이익을 주거나 권익을 해칠 목적 등 법이 정한 요건이 있어야 처벌한다. 법령 해석의 합리적 범위 안에서 내린 재량적 판단은 제외한다는 단서도 달았다. [20]",
         "그런데 법 시행 반년 만인 지난 9월 12일까지 경찰에 법왜곡죄로 고소·고발된 법관이 734명이다. 그중 507명에 대한 사건은 이미 종결됐다. 10월 국정감사에서 서울고등법원장도 고소·고발을 당하면 판사들이 신경 쓰일 수밖에 없다는 취지로 답했다. [21]",
-        "설마 죄가 없으면 조사 한번 받고 나오면 될 것 아니냐고 하지는 않겠지. 그 말이 우리 귀에 얼마나 익숙한가.",
+        "설마 죄가 없으면 조사 한번 받고 나오면 될 것 아니냐고 하지는 않겠지. 그 시절 당신들이 가장 듣기 싫어했던 소리가 바로 그 소리 아닌가.",
         "가령 대통령을 비판하는 유인물을 돌린 대학생이 허위사실로 남의 명예를 훼손했다며 형사재판에 넘겨졌다고 하자. 집권당 의원들은 벌써부터 엄벌하라고 아우성이다. 담당 판사가 기록을 아무리 뒤져도 유죄를 인정할 증거가 부족하다.",
         "그런데 판사의 머리에 ‘무죄를 선고하면 내 이름 석 자가 여당 회의에서 거론되겠지. 누가 나를 법왜곡죄로 고발할지도 몰라’ 하는 생각이 잠깐 스쳤다고 하자.",
         "그 학생의 부모에게 가서 그렇게 한번 얘기해 보라. 판사야 나중에 무혐의 처분을 받으면 되니 댁의 아들은 안심하고 재판을 받아도 된다고.",
@@ -111,14 +111,20 @@ export const kimMinSeok586: SeedColumn = {
         "곽상언은 반대표를 던졌다고 했다. 정성호 전 법무부 장관도 일이 어떻게 될지 우려된다고 했다. 그런데 대법원장을 향해 ‘K민주주의의 치욕’이라고 했던 김민석 대표가 이번에는 당 안을 향해 지켜야 할 선을 얘기한다. [24] [6] [7]",
         "참으로 기가 막힌다.",
         "국회의원의 양심 앞에는 당 대표가 선을 긋고, 판사의 양심 앞에는 국회 다수당이 선을 긋겠다는 건가. 도대체 당신들이 지켜야 할 선은 어디에 있나.",
-        "나도 1980년대에 민주화운동을 했다. 여러 차례 끌려가 유치장 신세도 졌고 1987년 6월 10일에는 시위 도중 다쳐 병원에서 치료를 받았다. 오늘만큼은 그 시절을 함께 살았던 사람으로서 묻지 않을 수가 없다.",
+        "이재명 대통령을 감싸는 일이라면 무슨 짓이든 마다하지 않는 친명계 꼭두각시 정치인들이야 원래 그렇다 치자.",
+        "**그래도 당신들은 그러면 안 되지 않는가.**",
+        "김민석 대표, 그날 법정에서 검사가 당신에게 징역 10년을 구형했을 때, 판사가 전두환 정권의 눈치를 살펴 가며 형량을 정해도 좋다고 생각했는가.",
+        "그날 피고인석에 앉은 당신에게 얼마나 절실했겠는가. 권력의 눈치를 보지 않는 판사 한 사람이. 그런데 어쩌자고 당신이 권력을 쥐고 나니 판사가 당신들 눈치를 보게 만드나.",
+        "친명계가 이재명 대통령을 지키자고 나섰을 때, 적어도 당신들 입에서만큼은 이런 호통이 나왔어야 했다.",
+        "**“이 사람들아, 우리가 언제 이재명 한 사람 지키자고 민주화운동을 했나. 대법원장 탄핵이라니, 제정신들인가.”**",
+        "그런데 정작 누가 누구를 나무라고 있나. 탄핵에 반대표를 던졌다고 떳떳이 밝힌 의원이 나오자 당 대표가 나서서 선을 지키라니.",
         "**당신들, 지금 무슨 일을 벌여 놓은 줄이나 아는가.**",
         "독재정권 앞에서 그토록 당당하던 사람들이 어쩌다 자기 당 대표 앞에서는 “이건 아니오” 하는 그 짧은 말 한마디를 이토록 아끼게 됐나. 그때 당신들이 목이 터져라 외쳤던 정의는 어디로 갔나. 세상을 바꾸겠다던 사람들이 그 세상의 기득권자가 되고 나니 이젠 부끄러움마저 잊어버렸나.",
         "2년 전 비상계엄을 규탄하는 학생총회를 이끌었던 김서영 전 고려대 총학생회장이 이번에는 대법원장 탄핵소추에 반대하는 대자보를 붙였다. 다른 당이 다수당이 돼 똑같은 일을 해도 이 대자보를 붙이겠느냐고 스스로 묻고는 “망설이지 않고 붙이겠다”고 했다. [25]",
         "이 젊은이의 글이 참 고맙다. 그리고 낯을 들 수가 없다.",
-        "**마흔한 해 전 법정에서 우리 또래의 대학생들이 외쳤던 사법부 독립을, 우리 자식뻘 되는 대학생들이 우리더러 보장하라고 대자보를 써 붙이는 세상이 됐다.**",
+        "**마흔한 해 전 법정에서 대학생들이 외쳤던 사법부 독립을, 이제 그 자식뻘 되는 대학생들이 그때의 학생운동 지도자더러 보장하라고 대자보를 써 붙이는 세상이 됐다.**",
         "나는 이게 너무나 슬프다.",
-        "우리가 젊은 날 그토록 바꾸고 싶었던 독재 세상을, 우리가 늙어서 우리 손으로 다시 만들고 있다니. 이 무슨 비참하고도 한심한 꼴인가.",
+        "젊은 날 독재 세상을 바꾸겠다던 사람들이 나이 들어 권력을 쥐더니 제 손으로 그 독재 세상을 다시 만들고 있다니. 이 무슨 비참하고도 한심한 꼴인가.",
         "김민석 대표, 1985년 9월 25일 오전 11시 8분, 법정 밖으로 쫓겨나던 그 스물한 살 청년을 한번 만나 보시라.",
         "그 청년 앞에서도 당당할 수 있는가.",
         "**탄핵에 찬성한 586 운동권들, 부끄러운 줄 알라.**"
@@ -226,6 +232,14 @@ export const kimMinSeok586: SeedColumn = {
     {
       "label": "김서영 전 고려대 총학생회장의 대자보를 다룬 연합뉴스 기사",
       "url": "https://www.yna.co.kr/view/AKR20261212024751004"
+    },
+    {
+      "label": "사진 원본 · 라트비아 의회, Ieva Ābele 촬영, 2026년 4월 27일 (위키미디어 공용 발췌본)",
+      "url": "https://commons.wikimedia.org/wiki/File:Kim_Min-seok_in_April_2026.jpg"
+    },
+    {
+      "label": "사진과 인용문을 배치한 그래픽 이용 조건 · CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
   ]
 };
@@ -233,12 +247,12 @@ export const kimMinSeok586: SeedColumn = {
 export const kimMinSeok586English: ColumnTranslation = {
   "title": "Shame on the Veterans of Korea’s Democracy Movement Who Backed Impeachment",
   "subtitle": "A question for the 21-year-old Kim Min-seok, ordered out of a Seoul courtroom at 11:08 a.m. on September 25, 1985.",
-  "summary": "Forty-one years ago, students were expelled from court for demanding judicial independence. Now students young enough to be our children are putting up posters asking us to protect it.",
+  "summary": "Forty-one years ago, students demanded judicial independence in a Seoul courtroom. Today one of their leaders heads the ruling party. A new generation of students is asking his party to honor that demand.",
   "author": "Little Seed",
   "heroImage": {
-    "alt": "The young student activist Kim Min-seok faces his older self across tilted scales of justice.",
-    "caption": "Kim Min-seok as student body president at Seoul National University in 1985 and as Democratic Party leader in 2026.",
-    "credit": "AI image"
+    "alt": "A photograph of Kim Min-seok beside the students’ 1985 demand for judicial independence and his 2026 statement on party discipline.",
+    "caption": "Kim, then prime minister, met the speaker of Latvia’s parliament on April 27, 2026. Students in court, 1985: “Guarantee the independence of the judiciary!” Kim, 2026: “The party line is the party line.”",
+    "credit": "Photo by Ieva Ābele / Saeima · Layout by Seed Voice · CC BY-SA 4.0"
   },
   "inlineImage": {
     "src": "images/columns/kim-min-seok-586-and-judicial-independence/body.webp",
@@ -280,9 +294,9 @@ export const kimMinSeok586English: ColumnTranslation = {
         "That same autumn in 1985, an impeachment motion against a chief justice came before the National Assembly. The opposition New Korea Democratic Party wanted Chief Justice Yoo Tae-heung removed. It is worth remembering why.",
         "In Incheon, Judge Park Si-hwan had acquitted eleven university students brought before him in summary proceedings after a demonstration. The slogans they chanted, he found, could hardly count as spreading false rumors. Before long, Park was transferred to the Yeongwol branch court in the mountains of Gangwon Province. [8]",
         "Judge Seo Tae-young criticized the transfers in an essay for the Law Times. Just a day after being assigned to the Seoul Civil District Court, he was reassigned to Ulsan. Opposition lawmakers accused the chief justice of punishing judges for ruling as their consciences dictated. The motion failed. [9] [10]",
-        "Those of you in the so-called 586 generation, born in the 1960s and active on campus in the 1980s, know better than most how grateful we were in those days for every judge like Park Si-hwan.",
+        "Those of you in the so-called 586 generation, born in the 1960s and active on campus in the 1980s, know better than most what it meant to students arrested at demonstrations to have even one more judge like Park Si-hwan.",
         "Suppose eleven more students had been picked up in Incheon for chanting the very same slogans after Park left. A different judge takes the case. What if, just as he is about to acquit them, the name of the town his predecessor was sent to crosses his mind? Yeongwol.",
-        "That was what made us so angry. Park would still be a judge in Yeongwol. **Who could the next student hauled into court count on for a fair hearing?**",
+        "That is what makes a retaliatory transfer so chilling. Park would still be a judge in Yeongwol. **Who could the next student hauled into court count on for a fair hearing?**",
         "In 1971, in the first of Korea’s great judicial protests, judges tendered their resignations one after another. In the Assembly, lawmakers asked whether prosecutors were trying to jail judges out of anger over acquittals. In 1988, junior judges rebelled when the governing and opposition parties agreed to keep the incumbent chief justice in office. Since when did agreement between political parties entitle them to do as they pleased with the courts? [11]",
         "After all that, here we are. The governing party cited the handling of a criminal case against its presidential candidate, now president, as one ground for impeaching the chief justice. For the first time in our constitutional history, the Assembly has suspended a sitting chief justice from duty. The Constitutional Court will decide whether to remove him. [5] [12] [13]",
         "**In 1985 the opposition sought to impeach a chief justice for giving judges reason to fear those in power. In 2026 the ruling party has given judges reason to fear those in power by impeaching a chief justice.**",
@@ -310,7 +324,7 @@ export const kimMinSeok586English: ColumnTranslation = {
         "If the Constitutional Court dismisses the case, Cho can return to work. Who can erase the scene in the Assembly on December 10, 2026, from the mind of the judge assigned to try the next presidential candidate?",
         "Lawmakers have also created the crime of distorting the law. For a criminal trial judge to be convicted, prosecutors must establish the statutory elements, including a purpose such as conferring an improper benefit or harming someone’s rights. The law expressly protects discretionary judgments within the bounds of reasonable legal interpretation. [20]",
         "Yet by September 12, just six months after the law took effect, police had received complaints under it naming 734 judges. Cases involving 507 had already been closed. At a parliamentary audit in October, the chief judge of the Seoul High Court acknowledged that judges could hardly put such complaints out of mind. [21]",
-        "Surely you won’t tell us that if we’ve done nothing wrong, we can just go in for questioning and come home. How familiar those words sound to our generation.",
+        "Surely you won’t say that anyone with a clear conscience can simply go in for questioning and come home. Wasn’t that precisely what you hated hearing in those days?",
         "Imagine a student on trial for allegedly defaming someone with false claims in a leaflet criticizing the president. Governing party lawmakers are already clamoring for stiff punishment. Try as he might, the judge cannot find sufficient evidence to convict.",
         "And suppose, just for a moment, he thinks, “If I acquit this student, they’ll be saying my name at the ruling party’s next meeting. Someone might file a criminal complaint against me for distorting the law.”",
         "Go and tell that student’s parents they can rest easy about their son’s trial because the judge can always be cleared of wrongdoing later.",
@@ -324,14 +338,20 @@ export const kimMinSeok586English: ColumnTranslation = {
         "Kwak said he voted no. Former Justice Minister Chung Sung-ho voiced concern about what might follow. Kim Min-seok, who called the chief justice “a disgrace to K-democracy,” is now telling members of his own party about the line they must observe. [24] [6] [7]",
         "It takes my breath away.",
         "Is the party leader to draw the boundary of a legislator’s conscience and the parliamentary majority the boundary of a judge’s? Where, for heaven’s sake, is the line you yourselves must observe?",
-        "I too was active in the democracy movement of the 1980s. I was hauled off to police cells several times. On June 10, 1987, I was injured at a demonstration and treated in hospital. Today I have to ask you this as someone who lived through those years alongside you.",
+        "Take the puppets in the pro-Lee faction who will do anything to shield President Lee Jae Myung. Perhaps that is all anyone ever expected of them.",
+        "**But you, of all people, should have known better.**",
+        "Mr. Kim, when the prosecutor asked for ten years in prison for you that day, would you have been content for the judge to consult the wishes of Chun Doo-hwan’s regime before deciding your sentence?",
+        "Think how desperately you needed one independent judge when you sat in the dock that day. Now that you hold power, how dare you give judges reason to fear you?",
+        "When the president’s loyalists rallied to his defense, you veterans of the democracy movement should have been the ones to give them a dressing-down. You should have told them outright,",
+        "**“For heaven’s sake, did we fight for democracy to protect one man, Lee Jae Myung? Impeach the chief justice? Have you lost your minds?”**",
+        "And who gets a dressing-down instead? A lawmaker openly declares that he voted against impeachment, and his party leader sees fit to issue a warning about crossing a line.",
         "**Do you have any idea what you have done?**",
         "You stood so proudly before a dictatorship. How did it become so difficult to say three little words to your own party leader? “This is wrong.” Where is the justice you once shouted yourselves hoarse demanding? Now that you are the establishment in the very world you set out to change, have you forgotten how to feel shame?",
         "Two years ago, Kim Seo-young, then student body president at Korea University, led a student assembly denouncing martial law. This time she put up a campus poster opposing the impeachment of the chief justice. She asked herself whether she would put up the same poster if another party held a majority and did exactly the same thing. “Without hesitation,” she answered. [25]",
         "I am grateful to this young woman. And I can hardly look her in the eye.",
-        "**Forty-one years ago, students our age stood in court demanding an independent judiciary. Now students young enough to be our children are putting up posters demanding that we guarantee it.**",
+        "**Forty-one years ago, university students stood in court demanding judicial independence. Now students young enough to be their children are putting up posters asking a leader of that very movement to guarantee it.**",
         "That breaks my heart.",
-        "In our youth we wanted so desperately to rid this country of dictatorship. Now, in our old age, here we are rebuilding it with our own hands. What a miserable, shameful sight.",
+        "In their youth they vowed to rid this country of dictatorship. Now that they hold power, they are rebuilding it with their own hands. What a miserable, shameful sight.",
         "Mr. Kim, go and meet that 21-year-old being led out of court at 11:08 on the morning of September 25, 1985.",
         "Could you stand tall before him?",
         "**To those veterans of Korea’s “586 generation” who voted for impeachment, shame on you.**"
@@ -364,6 +384,8 @@ export const kimMinSeok586English: ColumnTranslation = {
     "Constitution of the Republic of Korea · Articles 46, 65 and 103",
     "National Assembly Act · Article 114-2",
     "Yonhap · Kim Min-seok’s remarks, December 9",
-    "Yonhap · Former Korea University student president Kim Seo-young’s campus poster"
+    "Yonhap · Former Korea University student president Kim Seo-young’s campus poster",
+    "Photo · Ieva Ābele / Saeima, April 27, 2026, cropped version via Wikimedia Commons",
+    "Photo and quotation graphic · CC BY-SA 4.0"
   ]
 };
