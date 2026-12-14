@@ -785,6 +785,18 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
     "listLabel": "All tax-watch coverage"
   }
 },
+  "seed-language:impeachment-and-the-national-assembly": {
+    ko: {
+      href: "/seed-language/separation-of-powers-civic-liberty-2026", title: "삼권분립, 권력을 나눈 이유는 시민의 자유를 지키기 위해서다",
+      relationship: "함께 읽을 시민언어", reason: "재판의 독립을 지키는 일이 시민의 자유와 어떻게 이어지는지 살펴봅니다.",
+      listHref: "/seed-language", listLabel: "시민언어 전체 보기",
+    },
+    en: {
+      href: "/seed-language/separation-of-powers-civic-liberty-2026", title: "The separation of powers protects citizens’ freedom",
+      relationship: "Related civic language", reason: "How an independent judiciary safeguards individual freedom.",
+      listHref: "/seed-language", listLabel: "All civic language articles",
+    },
+  },
   "seed-language:dependency-theory-korea-2026": {
     ko: {
       href: "/seed-language/partisanship-and-democratic-citizenship-2026", title: "당파성, 누가 ‘민주시민’을 정하는가",
