@@ -194,11 +194,14 @@ export default function Home() {
   // The lead is excluded from Hot Issues, but the editor's previous lead
   // selections take priority over automatically populated homepage desks.
   const topStoryTopics = new Set(activeFeaturedPath ? [getHomeTopic(activeFeaturedPath)] : []);
-  // Editorial placement: keep the pine forest column in its own desk, while retaining its homepage history.
-  const columnDeskOnlyPath = "/columns/dying-pines-cannot-read-press-releases-2026";
+  // Keep desk-only stories out of both carousel sources without erasing their homepage history.
+  const deskOnlyPaths = new Set([
+    "/columns/dying-pines-cannot-read-press-releases-2026",
+    "/seed-language/impeachment-and-the-national-assembly",
+  ]);
   const selectedHotIssueCards = featuredReady ? selectHotIssueCards(
     getHotIssueCards(language, legislativeBills, featuredHistory).filter((card) =>
-      card.to !== activeFeaturedPath && card.to !== columnDeskOnlyPath
+      card.to !== activeFeaturedPath && !deskOnlyPaths.has(canonicalHomePath(card.to))
     ),
     new Set(),
     8,
@@ -258,7 +261,7 @@ export default function Home() {
   const voiceListColumns = journalColumns.slice(1);
   const archiveHotIssueCards = featuredReady ? selectHotIssueCards(
     getHomepageArchiveCards(language, legislativeBills, featuredHistory).filter((card) =>
-      card.to !== columnDeskOnlyPath && !placedPaths.has(canonicalHomePath(card.to)),
+      !deskOnlyPaths.has(canonicalHomePath(card.to)) && !placedPaths.has(canonicalHomePath(card.to)),
     ),
     new Set(selectedHotIssueCards.map((card) => getHomeTopic(card.to))),
     8 - selectedHotIssueCards.length,

@@ -5,8 +5,9 @@ export const impeachmentKo: SeedLanguageArticle = {
   "date": "2026-12-15",
   "readMinutes": 10,
   "newsletterEligible": false,
+  "homeHeroEligible": false,
   "term": "탄핵",
-  "title": "국회의 심기를 거스르면 다 탄핵인가",
+  "title": "탄핵은 국회의 분풀이가 아니라 헌법을 지키는 최후의 수단이다",
   "subtitle": "‘징계성 탄핵’이라는 말에 가려진 국회의 힘과 시민의 재판받을 권리",
   "summary": "탄핵소추안이 통과되면 헌재가 기각해도 돌려줄 수 없는 것이 있다. 그 사람이 일하지 못한 시간이다. 국회가 ‘탄핵’ 두 글자를 아껴 써야 할 이유다.",
   "keyPoints": [
@@ -249,8 +250,9 @@ export const impeachmentEn: SeedLanguageArticle = {
   "date": "2026-12-15",
   "readMinutes": 10,
   "newsletterEligible": false,
+  "homeHeroEligible": false,
   "term": "Impeachment",
-  "title": "Is displeasing the National Assembly an impeachable offense?",
+  "title": "Impeachment is a last resort to defend the Constitution, not a way for lawmakers to vent their anger",
   "subtitle": "How a vote to suspend a judge can affect an ordinary citizen’s day in court",
   "summary": "Even when the Constitutional Court rejects a petition for removal, there is one thing it cannot return to the official who was suspended. The time lost. That alone should make lawmakers weigh the word impeachment carefully.",
   "keyPoints": [
