@@ -12,7 +12,8 @@ try {
   const picks = [
     candidates.find((item) => item.path === "/columns/citizenization-kimchi-jar-freedom-2026"),
     candidates.find((item) => item.category === "briefing"),
-    candidates.find((item) => item.category === "language"),
+    // The latest glossary and briefing can cover the same event. This fixture needs a distinct topic.
+    candidates.find((item) => item.path === "/seed-language/dependency-theory-korea-2026"),
     candidates.find((item) => item.path.startsWith("/monitoring/tax/")),
     candidates.find((item) => item.path === "/columns/dmz-mine-response-accountability-2026"),
     candidates.find((item) => item.path === "/monitoring/dmz-mine-blast-2026"),
