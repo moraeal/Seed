@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 710" width="1120" height="710" font-family="Pretendard, Noto Sans KR, Noto Sans CJK KR, Arial, sans-serif">
+<rect width="1120" height="710" fill="#f7f6f1"/>
+<text x="52" y="68" text-anchor="start" font-size="49" font-weight="800" fill="#183538">국가시민참여위원은 누가 정하나</text>
+<text x="54" y="120" text-anchor="start" font-size="32" font-weight="500" fill="#546a69">시민참여기본법안 원안  ·  제15조, 제17조</text>
+<rect x="52" y="160" width="1016" height="105" fill="#115246" rx="5"/>
+<text x="560" y="228" text-anchor="middle" font-size="41" font-weight="700" fill="white">행정안전부 장관</text>
+<path d="M300 265V528M820 265V363M820 443V528" stroke="#3d7566" stroke-width="5"/>
+<path d="M286 520h28l-14 20z M806 355h28l-14 20z M806 520h28l-14 20z" fill="#3d7566"/>
+<rect x="134" y="375" width="332" height="54" fill="#f7f6f1"/><text x="300" y="413" text-anchor="middle" font-size="34" font-weight="600" fill="#965021">임명 또는 위촉</text><rect x="654" y="283" width="332" height="54" fill="#f7f6f1"/><text x="820" y="321" text-anchor="middle" font-size="34" font-weight="600" fill="#965021">제청</text><rect x="654" y="461" width="332" height="54" fill="#f7f6f1"/><text x="820" y="499" text-anchor="middle" font-size="34" font-weight="600" fill="#965021">임명</text>
+<rect x="625" y="375" width="390" height="68" fill="#e5e7df" rx="4"/>
+<text x="820" y="420" text-anchor="middle" font-size="35" font-weight="700" fill="#152e38">대통령</text>
+<rect x="55" y="540" width="490" height="108" fill="#dcece5" rx="4"/><text x="300" y="608" text-anchor="middle" font-size="41" font-weight="700" fill="#11483b">위원</text><rect x="575" y="540" width="490" height="108" fill="#dcece5" rx="4"/><text x="820" y="608" text-anchor="middle" font-size="41" font-weight="700" fill="#11483b">위원장</text>
+</svg>
