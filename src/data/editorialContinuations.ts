@@ -467,6 +467,22 @@ const realEstateCitizenFreedomContinuation: Record<Language, EditorialContinuati
 };
 
 const novemberReadingLinks: Record<string, Record<Language, EditorialContinuation>> = {
+  "column:all-citizens-are-equal-democratic-citizens": {
+    ko: {
+      href: "/seed-language/citizenship-beyond-democratic-label-2026",
+      title: "시민이면 충분하다 — 왜 굳이 시민 앞에 ‘민주’를 붙이는가",
+      relationship: "시민언어와 시민의 자유",
+      reason: "누가 ‘민주시민’의 기준을 정하는지, 시민이 스스로 성장하려면 무엇이 필요한지 짚습니다.",
+      listHref: "/seed-language", listLabel: "시민언어 전체 보기",
+    },
+    en: {
+      href: "/seed-language/citizenship-beyond-democratic-label-2026",
+      title: "Why Add ‘Democratic’ When Citizen Is Enough?",
+      relationship: "Language and civic freedom",
+      reason: "Who sets the standard for democratic citizenship, and what gives people the freedom to develop their own judgment?",
+      listHref: "/seed-language", listLabel: "All Glossary articles",
+    },
+  },
   "column:kim-min-seok-586-and-judicial-independence": {
     ko: {
       href: "/columns/chief-justice-impeachment-and-limits-on-power",
