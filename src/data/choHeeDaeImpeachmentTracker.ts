@@ -1415,5 +1415,109 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
       },
       "date": "2026-12-10"
     }
-  ]
+  ],
+  "narrativeOverview": {
+    "title": {
+      "ko": "한눈에 읽는 사건의 흐름",
+      "en": "The story from the beginning"
+    },
+    "sections": [
+      {
+        "heading": {
+          "ko": "① 대선 앞둔 판결에서 시작된 탄핵론",
+          "en": "1. A judgment before the presidential election"
+        },
+        "paragraphs": [
+          {
+            "ko": "2025년 5월 1일 대법원은 이재명 당시 민주당 대선 후보의 공직선거법 사건에서 무죄를 선고한 2심 판결을 깨고 사건을 서울고법으로 돌려보냈습니다. 대선이 한 달여 앞으로 다가온 시점이었습니다. 전원합의체 회부 당일 첫 합의가 열리고 아흐레 뒤 선고가 나왔다는 점도 논란이 됐습니다. [15] [19]",
+            "en": "On May 1, 2025, the Supreme Court set aside a lower court’s acquittal of Democratic presidential candidate Lee Jae-myung in an election-law case and returned it to the Seoul High Court. The election was roughly a month away. The full bench had first conferred on the day the case was assigned to it, and judgment followed nine days later. [15] [19]"
+          },
+          {
+            "ko": "민주당은 대법원이 선거에 개입했다며 거세게 반발했습니다. 이튿날 당내에서 대법관 탄핵 주장이 나왔고, 5월 3일에는 민주당 초선 의원 모임이 조희대 대법원장을 지목했습니다. 다만 민주당은 다음 날 당 차원의 탄핵 추진 결정을 보류했습니다. [55] [17] [18]",
+            "en": "The Democratic Party accused the court of intervening in the election. Some lawmakers called for justices to be impeached the next day, and a group of first-term Democrats identified Chief Justice Cho Hee-dae on May 3. The party deferred a decision on pursuing impeachment the following day. [55] [17] [18]"
+          }
+        ]
+      },
+      {
+        "heading": {
+          "ko": "② 재판 연기 요구와 첫 번째 탄핵 압박",
+          "en": "2. A demand to postpone the trial"
+        },
+        "paragraphs": [
+          {
+            "ko": "5월 7일 박지원 민주당 공동선대위원장은 법원이 이 후보의 재판을 대선 이후로 미루겠다는 뜻을 밝히지 않으면 탄핵으로 가야 한다고 말했습니다. 같은 날 서울고법은 첫 공판을 5월 15일에서 대선 이후인 6월 18일로 옮겼습니다. 공판 날짜를 정한 곳은 서울고법이었지만 탄핵 대상으로 거론된 사람은 대법원장이었습니다. [1] [3]",
+            "en": "On May 7, Democratic election official Park Jie-won said impeachment should follow if the court did not indicate it would postpone Lee’s trial until after the election. That day the Seoul High Court moved the hearing from May 15 to June 18. It was the high court that set the hearing date; the official identified as a target of impeachment was the chief justice. [1] [3]"
+          },
+          {
+            "ko": "이재명 후보가 대통령에 취임한 뒤 서울고법은 헌법 제84조를 근거로 6월 공판도 열지 않기로 했습니다. 조국혁신당은 2025년 5월 대법관 10명을 대상으로 한 탄핵안 초안을, 10월에는 조 대법원장 개인을 대상으로 한 초안을 공개했습니다. 민주당은 당시 혁신당과 입장이 다르다고 밝혔습니다. [43] [44] [38] [39]",
+            "en": "After Lee became president, the high court postponed the June hearing, citing Article 84 of the Constitution. The Rebuilding Korea Party published a draft impeachment motion targeting ten justices in May 2025, followed in October by one targeting Cho individually. The Democratic Party said its position differed. [43] [44] [38] [39]"
+          }
+        ]
+      },
+      {
+        "heading": {
+          "ko": "③ 사퇴 요구에서 국정조사 추진까지",
+          "en": "3. From calls to resign to an investigation proposal"
+        },
+        "paragraphs": [
+          {
+            "ko": "2026년에도 갈등은 이어졌습니다. 3월 범여권 의원들이 탄핵소추안 발의를 추진하겠다고 밝혔지만, 곧바로 국회에 정식 제출되지는 않았습니다. 같은 해 대법관 제청을 놓고 청와대가 다른 후보를 다시 제청해 달라고 요구하자 조 대법원장은 헌법적 근거가 불분명하다며 거부했습니다. [36] [19]",
+            "en": "The dispute continued in 2026. In March, governing-bloc lawmakers announced an effort to introduce a motion, but did not immediately file it. Later, the presidential office asked Cho to nominate a different Supreme Court candidate. He refused, saying the constitutional basis for the request was unclear. [36] [19]"
+          },
+          {
+            "ko": "10월에는 조 대법원장의 국정감사 증인 선서 거부 등을 둘러싸고 탄핵 논의가 다시 커졌습니다. 민주당은 국정조사를 추진하기로 했지만, 11월 초에는 당내 의견을 더 듣겠다며 국회 본회의 보고를 보류했습니다. 이때까지도 탄핵안이 정식 발의된 것은 아니었습니다. [19] [33] [32]",
+            "en": "In October, debate intensified over matters including Cho’s refusal to take the witness oath at a parliamentary audit. Democrats agreed to seek a parliamentary investigation, then deferred reporting the request to the plenary session in early November to hear more views. No impeachment motion had yet been formally introduced. [19] [33] [32]"
+          }
+        ]
+      },
+      {
+        "heading": {
+          "ko": "④ 한덕수 판결 뒤 민주당은 탄핵을 당론으로",
+          "en": "4. The Han judgment and a party decision"
+        },
+        "paragraphs": [
+          {
+            "ko": "전환점은 2026년 11월 19일이었습니다. 대법원이 한덕수 전 국무총리 사건을 일부 무죄 취지로 파기환송하자 민주당은 그날 의원총회에서 탄핵을 추진하기로 했고, 이튿날 당론으로 채택했습니다. 추진단장은 당시 판결을 보고 임계점을 넘었다고 말했습니다. [22] [4] [5]",
+            "en": "A turning point came on November 19, 2026. After the Supreme Court partially reversed the judgment against former Prime Minister Han Duck-soo, Democrats decided at a lawmakers’ meeting to pursue impeachment and made it party policy the next day. The task-force leader said the judgment had brought matters to a tipping point. [22] [4] [5]"
+          },
+          {
+            "ko": "국회는 두 재판의 진행 속도도 소추 사유로 삼았습니다. 이재명 사건은 전원합의체 회부 당일, 한덕수 사건은 회부 55일 뒤에 첫 합의가 열렸습니다. 조 대법원장은 법에 따른 절차였다고 반박했습니다. 기간의 차이는 설명을 요구할 대목이지만, 날짜만으로 위법 여부가 증명되는 것은 아닙니다. [10] [19] [21]",
+            "en": "The Assembly also cited the pace of the two cases. The full bench first conferred on Lee’s case on the day it was assigned; in Han’s case, the first conference was 55 days after referral. Cho says the procedures followed the law. The difference merits explanation, but dates alone do not establish a violation. [10] [19] [21]"
+          }
+        ]
+      },
+      {
+        "heading": {
+          "ko": "⑤ 발의 하루 만에 가결, 대법원장 직무 정지",
+          "en": "5. Impeachment and suspension"
+        },
+        "paragraphs": [
+          {
+            "ko": "민주당 등 범여권 의원 180명은 12월 9일 탄핵소추안을 발의했습니다. 국회는 이튿날 표결해 찬성 169표, 반대 4표, 기권 3표, 무효 4표로 가결했습니다. 국민의힘은 표결에 참여하지 않았습니다. 법사위 조사 없이 본회의에서 곧바로 표결한 과정도 논란이 됐습니다. [10] [30] [6]",
+            "en": "On December 9, 180 governing-bloc lawmakers introduced the motion. The Assembly passed it the next day by 169 votes in favor, four against, three abstentions and four invalid ballots; the People Power Party did not participate. The decision to proceed directly to a floor vote without a Judiciary Committee investigation was also disputed. [10] [30] [6]"
+          },
+          {
+            "ko": "국회가 제시한 사유는 계엄 대응, 이재명 사건, 대법관 제청, 내란 사건 재판, 국회 출석과 증언, 격려금과 업무추진비 등 여섯 범주였습니다. 조 대법원장은 담화에서 재판 절차 등에 위법이 없었다고 반박했습니다. 의결서가 송달된 12월 10일 저녁부터 직무는 정지됐고 천대엽 대법관이 권한을 대행합니다. [10] [21] [8]",
+            "en": "The motion covered six areas: the martial-law response, Lee’s case, justice nominations, insurrection-related proceedings, parliamentary attendance and testimony, and payments and official expenses. Cho disputed the allegations in a public statement. Service of the resolution suspended his duties on the evening of December 10; Justice Cheon Dae-yeop became acting chief justice. [10] [21] [8]"
+          }
+        ]
+      },
+      {
+        "heading": {
+          "ko": "⑥ 이제 판단할 곳은 헌법재판소",
+          "en": "6. The Constitutional Court decides what comes next"
+        },
+        "paragraphs": [
+          {
+            "ko": "탄핵소추안 가결이 곧 파면은 아닙니다. 헌법재판소는 직무상 헌법이나 법률을 위반했는지, 그 위반이 파면을 정당화할 만큼 중대한지 심리합니다. 파면 결정에는 재판관 6명 이상의 찬성이 필요합니다. [53]",
+            "en": "Impeachment is not removal. The Constitutional Court must determine whether Cho violated the Constitution or law in office and whether any violation was serious enough to justify removal. At least six justices must agree to remove him. [53]"
+          },
+          {
+            "ko": "12월 15일 오전 기준 조 대법원장 측 답변서 제출 기한은 12월 21일, 첫 변론준비기일은 12월 29일 오후 3시로 알려졌습니다. 앞으로 국회가 위법 사유를 어떤 증거로 입증하는지, 조 대법원장이 어떻게 반박하는지, 헌재가 어떤 판단을 내리는지 계속 살펴보겠습니다. [12] [13]",
+            "en": "As of the morning of December 15, Cho’s response was due December 21 and the first preparatory hearing was set for 3 p.m. December 29. SEED Voice will follow the Assembly’s evidence, Cho’s response and the court’s decision. [12] [13]"
+          }
+        ]
+      }
+    ]
+  }
 };
