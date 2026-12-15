@@ -980,6 +980,7 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
 };
 
 export function hasEditorialContinuation(kind: EditorialContentKind, slug: string) {
+  if (kind === "column" && slug === "citizens-dilemma-06-escalator-queues") return true;
   if (novemberReadingLinks[`${kind}:${slug}`]) return true;
   if (kind === "column" && slug === "seed-thought-08-independent-civic-judgment") return true;
   if (kind === "column" && (slug === "have-you-eaten-01-sapaesan" || slug === "have-you-eaten-02-nunchi" || slug === "have-you-eaten-03-ojirap")) return true;
@@ -1055,6 +1056,12 @@ export function hasEditorialContinuation(kind: EditorialContentKind, slug: strin
 }
 
 export function getEditorialContinuation(kind: EditorialContentKind, slug: string, language: Language): EditorialContinuation | undefined {
+  if (kind === "column" && slug === "citizens-dilemma-06-escalator-queues") return language === "ko" ? {
+    href: "/columns/citizens-dilemma-03-escalator-etiquette", title: "길을 비워주는 배려, 가만히 서 있는 사람의 안전", relationship: "시민의 딜레마 ③", reason: "에스컬레이터에서 길을 내어주는 배려와 안전하게 서 있을 권리를 함께 살펴봅니다.", listHref: "/series/citizens-dilemma", listLabel: "시민의 딜레마 전체 보기",
+  } : {
+    href: "/columns/citizens-dilemma-03-escalator-etiquette", title: "Making Way for Others—and Keeping Those Who Stand Still Safe", relationship: "EVERYDAY CIVIC DILEMMAS · PART 3", reason: "Continue with the earlier essay on escalator courtesy and safety.", listHref: "/series/citizens-dilemma", listLabel: "All Everyday Civic Dilemmas",
+  };
+
   const novemberLink = novemberReadingLinks[`${kind}:${slug}`];
   if (novemberLink) return novemberLink[language];
   if (kind === "column" && slug === "seed-thought-08-independent-civic-judgment") return language === "ko" ? {

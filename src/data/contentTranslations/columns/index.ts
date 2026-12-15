@@ -1,3 +1,4 @@
+import { issue172 } from "./issue172";
 import { equalCitizensEnglish } from "../../columns/equalCitizens";
 import { kimMinSeok586English } from "../../columns/kimMinSeok586";
 import { chiefJusticeVoteEnglish } from "../../columns/chiefJusticeVote";
@@ -204,6 +205,7 @@ export const columnTranslations: Record<number, ColumnTranslation> = {
   140: issue140,
   139: issue139,
   137: issue137,
+  172: issue172,
   136: issue136,
   135: issue135,
   133: issue133,
