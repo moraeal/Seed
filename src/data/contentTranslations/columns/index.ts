@@ -1,3 +1,4 @@
+import { pressFreedomAdsEnglish } from "../../columns/pressFreedomAds";
 import { issue173 } from "./issue173";
 import { issue172 } from "./issue172";
 import { equalCitizensEnglish } from "../../columns/equalCitizens";
@@ -206,6 +207,7 @@ export const columnTranslations: Record<number, ColumnTranslation> = {
   140: issue140,
   139: issue139,
   137: issue137,
+  174: pressFreedomAdsEnglish,
   173: issue173,
   172: issue172,
   136: issue136,

@@ -467,6 +467,18 @@ const realEstateCitizenFreedomContinuation: Record<Language, EditorialContinuati
 };
 
 const novemberReadingLinks: Record<string, Record<Language, EditorialContinuation>> = {
+  "column:press-freedom-and-government-advertising": {
+    ko: {
+      href: "/columns/all-citizens-are-equal-democratic-citizens", title: "모든 시민은 평등하다. ‘민주시민’은 더 평등하다",
+      relationship: "함께 읽기", reason: "대법원장 탄핵을 놓고 대학생들이 서로 다른 의견을 어떻게 들었는지 살펴봅니다.",
+      listHref: "/columns", listLabel: "칼럼 전체 보기",
+    },
+    en: {
+      href: "/columns/all-citizens-are-equal-democratic-citizens", title: "All Citizens Are Equal. “Democratic Citizens” Are More Equal.",
+      relationship: "Related reading", reason: "How university students heard dissenting views on the impeachment of the chief justice.",
+      listHref: "/columns", listLabel: "All columns",
+    },
+  },
   "column:all-citizens-are-equal-democratic-citizens": {
     ko: {
       href: "/seed-language/citizenship-beyond-democratic-label-2026",
