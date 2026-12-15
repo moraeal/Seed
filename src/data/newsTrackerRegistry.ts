@@ -1,3 +1,4 @@
+import { choHeeDaeImpeachmentTracker } from "./choHeeDaeImpeachmentTracker";
 import { citizenParticipationBillTracker } from "./citizenParticipationBillTracker";
 import { democracyMeritBillTracker } from "./democracyMeritBillTracker";
 import { socialEconomyFrameworkLawTracker } from "./socialEconomyFrameworkLawTracker";
@@ -16,6 +17,7 @@ import { dmzMineBlastTracker } from "./dmzMineBlastTracker";
 import { franceProtestsTracker } from "./franceProtestsTracker";
 
 export const publicInterestWatchCases = [
+  choHeeDaeImpeachmentTracker,
   democracyMeritBillTracker,
   citizenParticipationBillTracker,
   socialEconomyFrameworkLawTracker,
@@ -31,6 +33,7 @@ export const publicInterestWatchCases = [
 ];
 
 export const newsTrackerCases = [
+  choHeeDaeImpeachmentTracker,
   democracyMeritBillTracker,
   citizenParticipationBillTracker,
   socialEconomyFrameworkLawTracker,
@@ -46,6 +49,7 @@ export const newsTrackerCases = [
 ];
 
 export function getPublicInterestWatchCase(slug: string) {
+  if (slug === choHeeDaeImpeachmentTracker.slug) return choHeeDaeImpeachmentTracker;
   if (slug === democracyMeritBillTracker.slug) return democracyMeritBillTracker;
   if (slug === citizenParticipationBillTracker.slug) return citizenParticipationBillTracker;
   if (slug === socialEconomyFrameworkLawTracker.slug) return socialEconomyFrameworkLawTracker;
