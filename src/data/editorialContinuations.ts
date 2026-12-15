@@ -661,6 +661,18 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
     "listLabel": "More articles"
   }
 },
+  "column:ulju-council-restaurant-120-payments": {
+    ko: {
+      href: "/columns/citizens-reclaim-freedom-01-expense-receipts", title: "업무추진비 11억 원, 시민은 카드전표를 볼 수 있습니까",
+      relationship: "함께 읽기", reason: "한 시민이 카드전표를 청구하고 이유 없는 공개 거부를 뒤집기까지 215일이 걸린 과정을 따라갑니다.",
+      listHref: "/monitoring/public-interest", listLabel: "공익감시 전체 보기",
+    },
+    en: {
+      href: "/columns/citizens-reclaim-freedom-01-expense-receipts", title: "A Public Agency Spent 1.13 Billion Won. Can a Citizen See the Receipts?",
+      relationship: "Related reading", reason: "Follow the 215 days it took one resident to overturn an unexplained refusal to release card receipts.",
+      listHref: "/monitoring/public-interest", listLabel: "All Public Interest Watch articles",
+    },
+  },
   "column:citizens-reclaim-freedom-01-expense-receipts": {
     ko: {
       href: "/columns/seed-thought-07-public-interest-programs", title: "공익사업이 시민의 질문을 놓칠 때",
