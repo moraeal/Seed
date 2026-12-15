@@ -1,3 +1,4 @@
+import { assemblyBillReview } from "./assemblyBillReview";
 import { democracyMeritCommentary } from "./democracyMeritCommentary";
 import { farmlandSpecialActCommentary } from "./farmlandSpecialActCommentary";
 import { canonicalHomePath } from "./homeTopics";
@@ -96,6 +97,7 @@ export function getIssueWatchRows(language: Language) {
 export function getCivicWatchFeed(language: Language, bills: LegislativeBill[] = []): CivicWatchItem[] {
   const ko = language === "ko";
   const items: CivicWatchItem[] = [
+    { key: `legislation-${assemblyBillReview.slug}`, category: "legislation", date: assemblyBillReview.date, to: `/monitoring/legislation/commentary/${assemblyBillReview.slug}`, title: assemblyBillReview.editions[language].title, summary: assemblyBillReview.editions[language].summary, status: ko ? "입법논평" : "Legislative commentary" },
     { key: `legislation-${democracyMeritCommentary.slug}`, category: "legislation", date: democracyMeritCommentary.date, to: `/monitoring/legislation/commentary/${democracyMeritCommentary.slug}`, title: democracyMeritCommentary.editions[language].title, summary: democracyMeritCommentary.editions[language].summary, status: ko ? "입법논평" : "Legislative commentary" },
     { key: `legislation-${farmlandSpecialActCommentary.slug}`, category: "legislation", date: farmlandSpecialActCommentary.date, to: `/monitoring/legislation/commentary/${farmlandSpecialActCommentary.slug}`, title: farmlandSpecialActCommentary.editions[language].title, summary: farmlandSpecialActCommentary.editions[language].summary, status: ko ? "입법논평" : "Legislative commentary" },
     { key: `legislation-${retirementReserve2026.slug}`, category: "legislation", date: retirementReserve2026.date, to: `/briefings/${retirementReserve2026.slug}`, title: ko ? retirementReserve2026.title : retirementReserveTranslation.title, summary: ko ? retirementReserve2026.summary : retirementReserveTranslation.summary, status: ko ? "퇴직연금 추진안 해설" : "Retirement policy proposal explained" },
