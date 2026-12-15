@@ -100,6 +100,7 @@ export const pressFreedomAds: SeedColumn = {
       ]
     }
   ],
+  "sourceNote": "2026년 12월 16일 기준. 현행 정보통신망법과 국회 심사 중인 정부광고법 개정안을 구분했다. 수해 주민과 선거에 관한 예시는 가상 상황이다.",
   "sources": [
     {
       "label": "연합뉴스 2026.12.10 〈조희대 탄핵안 국회 통과〉",
@@ -295,6 +296,7 @@ export const pressFreedomAdsEnglish: ColumnTranslation = {
       ]
     }
   ],
+  "sourceNote": "As of December 16, 2026. The advertising bill is pending, while the amended Network Act is in force. The flood victim and election examples are hypothetical.",
   "sourceLabels": [
     "Yonhap · Assembly votes to impeach Chief Justice Cho, Dec 10, 2026",
     "Democratic Party · Lee’s meeting with journalists, Oct 13, 2022",
