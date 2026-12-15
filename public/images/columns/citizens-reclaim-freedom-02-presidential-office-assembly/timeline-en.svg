@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="650" viewBox="0 0 1120 650" font-family="'Noto Sans CJK KR','Noto Sans KR',Pretendard,Arial,sans-serif">
+<rect width="1120" height="650" fill="#f7f6ef"/><path stroke="#17584b" stroke-width="10" d="M0 5H1120"/>
+<text x="52" y="94" font-size="50" font-weight="700" fill="#163c36">685 days from march to final ruling</text>
+<path stroke="#b4bfb6" stroke-width="3" d="M54 138H1066M324 208V550"/>
+<path stroke="#ae5416" stroke-width="7" d="M324 322V436"/>
+<g transform="translate(0 208)"><circle cx="324" cy="0" r="14" fill="#17584b"/><text x="52" y="12" font-size="35" font-weight="700" fill="#17584b">27 May 2022</text><text x="364" y="12" font-size="35" font-weight="500" fill="#142d2b">Court puts the police ban on hold</text></g>
+<g transform="translate(0 322)"><circle cx="324" cy="0" r="14" fill="#ae5416"/><text x="52" y="12" font-size="35" font-weight="700" fill="#17584b">28 May 2022</text><text x="364" y="12" font-size="35" font-weight="500" fill="#142d2b">Yongsan march goes ahead</text></g>
+<g transform="translate(0 436)"><circle cx="324" cy="0" r="14" fill="#ae5416"/><text x="52" y="12" font-size="35" font-weight="700" fill="#17584b">12 Apr 2024</text><text x="364" y="12" font-size="35" font-weight="500" fill="#142d2b">Ruling against the ban becomes final</text></g>
+<g transform="translate(0 550)"><circle cx="324" cy="0" r="14" fill="#17584b"/><text x="52" y="12" font-size="35" font-weight="700" fill="#17584b">27 Feb 2026</text><text x="364" y="12" font-size="35" font-weight="500" fill="#142d2b">New law lists the office and exceptions</text></g></svg>

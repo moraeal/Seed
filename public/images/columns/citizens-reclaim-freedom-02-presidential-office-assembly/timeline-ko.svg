@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="650" viewBox="0 0 1120 650" font-family="'Noto Sans CJK KR','Noto Sans KR',Pretendard,Arial,sans-serif">
+<rect width="1120" height="650" fill="#f7f6ef"/><path stroke="#17584b" stroke-width="10" d="M0 5H1120"/>
+<text x="52" y="94" font-size="50" font-weight="700" fill="#163c36">행진에서 판결 확정까지 685일</text>
+<path stroke="#b4bfb6" stroke-width="3" d="M54 138H1066M324 208V550"/>
+<path stroke="#ae5416" stroke-width="7" d="M324 322V436"/>
+<g transform="translate(0 208)"><circle cx="324" cy="0" r="14" fill="#17584b"/><text x="52" y="12" font-size="35" font-weight="700" fill="#17584b">2022. 5. 27.</text><text x="364" y="12" font-size="38" font-weight="500" fill="#142d2b">집회 전날, 법원이 금지통고 효력 정지</text></g>
+<g transform="translate(0 322)"><circle cx="324" cy="0" r="14" fill="#ae5416"/><text x="52" y="12" font-size="35" font-weight="700" fill="#17584b">2022. 5. 28.</text><text x="364" y="12" font-size="38" font-weight="500" fill="#142d2b">용산 행진, 예정대로 진행</text></g>
+<g transform="translate(0 436)"><circle cx="324" cy="0" r="14" fill="#ae5416"/><text x="52" y="12" font-size="35" font-weight="700" fill="#17584b">2024. 4. 12.</text><text x="364" y="12" font-size="38" font-weight="500" fill="#142d2b">금지통고 취소 판결 확정</text></g>
+<g transform="translate(0 550)"><circle cx="324" cy="0" r="14" fill="#17584b"/><text x="52" y="12" font-size="35" font-weight="700" fill="#17584b">2026. 2. 27.</text><text x="364" y="12" font-size="38" font-weight="500" fill="#142d2b">집무실과 예외를 명시한 개정법 시행</text></g></svg>
