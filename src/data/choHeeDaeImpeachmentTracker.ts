@@ -536,385 +536,385 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "label": {
         "ko": "민주당 회의 발언록",
-        "en": "민주당 회의 발언록"
+        "en": "Democratic Party · Meeting remarks"
       },
       "url": "https://theminjoo.kr/main/sub/news/view.php?brd=230&post=1211091&search=&sno=40"
     },
     {
       "label": {
         "ko": "뉴시스",
-        "en": "뉴시스"
+        "en": "Newsis · Impeachment remarks"
       },
       "url": "https://www.newsis.com/view/NISX20250507_0003165719"
     },
     {
       "label": {
         "ko": "연합뉴스",
-        "en": "연합뉴스"
+        "en": "Yonhap · Hearing rescheduled"
       },
       "url": "https://www.yna.co.kr/view/AKR20250507085451001"
     },
     {
       "label": {
         "ko": "연합뉴스",
-        "en": "연합뉴스"
+        "en": "Yonhap · Party decision"
       },
       "url": "https://www.yna.co.kr/view/AKR20261119174352001"
     },
     {
       "label": {
         "ko": "MBC",
-        "en": "MBC"
+        "en": "MBC · Task-force position"
       },
       "url": "https://imnews.imbc.com/news/2026/politics/article/6867284_36911.html"
     },
     {
       "label": {
         "ko": "국회 표결 보도",
-        "en": "국회 표결 보도"
+        "en": "Yonhap · Assembly vote"
       },
       "url": "https://www.yna.co.kr/view/AKR20261210177200001"
     },
     {
       "label": {
         "ko": "1985년 전례",
-        "en": "1985년 전례"
+        "en": "Yonhap · Motion and historical precedent"
       },
       "url": "https://www.yna.co.kr/view/AKR20261209081851001"
     },
     {
       "label": {
         "ko": "직무정지 경과",
-        "en": "직무정지 경과"
+        "en": "Newsis · Suspension of duties"
       },
       "url": "https://www.newsis.com/view/NISX20261210_0003904442"
     },
     {
       "label": {
         "ko": "국회 의안 제2223781호",
-        "en": "국회 의안 제2223781호"
+        "en": "National Assembly · Bill 2223781"
       },
       "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_ADB4D5A011E64ABD97922FD2700F9B"
     },
     {
       "label": {
         "ko": "탄핵소추안 사본",
-        "en": "탄핵소추안 사본"
+        "en": "National Assembly · Impeachment motion"
       },
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/2223781_%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%28%EC%A1%B0%ED%9D%AC%EB%8C%80%29_%ED%83%84%ED%95%B5%EC%86%8C%EC%B6%94%EC%95%88.pdf#page=1"
     },
     {
       "label": {
         "ko": "헌재 2026헌나1",
-        "en": "헌재 2026헌나1"
+        "en": "Yonhap · Constitutional Court docket"
       },
       "url": "https://www.yna.co.kr/view/AKR20261210147051004"
     },
     {
       "label": {
         "ko": "뉴스1",
-        "en": "뉴스1"
+        "en": "News1 · Response and legal team"
       },
       "url": "https://www.news1.kr/society/court-prosecution/6386168"
     },
     {
       "label": {
         "ko": "헌재 브리핑 보도",
-        "en": "헌재 브리핑 보도"
+        "en": "Newspim · Preparatory hearing"
       },
       "url": "https://www.newspim.com/news/view/20261214001296"
     },
     {
       "label": {
         "ko": "연합뉴스",
-        "en": "연합뉴스"
+        "en": "Yonhap · Complaint against Cho"
       },
       "url": "https://www.yna.co.kr/amp/view/AKR20250430117500004"
     },
     {
       "label": {
         "ko": "대법원 판결 자료",
-        "en": "대법원 판결 자료"
+        "en": "Supreme Court · 2025 election-law judgment"
       },
       "url": "https://sc.scourt.go.kr/portal/news/NewsViewAction.work?gubun=6&seqnum=2803"
     },
     {
       "label": {
         "ko": "경향신문",
-        "en": "경향신문"
+        "en": "Kyunghyang · Calls for impeachment"
       },
       "url": "https://www.khan.co.kr/article/202505021424001"
     },
     {
       "label": {
         "ko": "연합뉴스 5월 3일",
-        "en": "연합뉴스 5월 3일"
+        "en": "Yonhap · First-term lawmakers’ proposal"
       },
       "url": "https://www.yna.co.kr/view/AKR20250503030751001"
     },
     {
       "label": {
         "ko": "5월 4일",
-        "en": "5월 4일"
+        "en": "Yonhap · Party defers decision"
       },
       "url": "https://www.yna.co.kr/view/AKR20250504034852001"
     },
     {
       "label": {
         "ko": "뉴시스",
-        "en": "뉴시스"
+        "en": "Newsis · Chronology"
       },
       "url": "https://www.newsis.com/view/NISX20261210_0003903349"
     },
     {
       "label": {
         "ko": "주간경향",
-        "en": "주간경향"
+        "en": "Weekly Kyunghyang · Motion analysis"
       },
       "url": "https://weekly.khan.co.kr/article/202612091113001"
     },
     {
       "label": {
         "ko": "조 원장 담화 전문",
-        "en": "조 원장 담화 전문"
+        "en": "Yonhap · Cho’s statement"
       },
       "url": "https://www.yna.co.kr/view/AKR20261210189500004"
     },
     {
       "label": {
         "ko": "대법원 2026도7341 보도자료",
-        "en": "대법원 2026도7341 보도자료"
+        "en": "Supreme Court · 2026 Han Duck-soo judgment"
       },
       "url": "https://scourt.go.kr/portal/news/NewsViewAction.work?gubun=6&pageIndex=1&searchOption=&searchWord=&seqnum=3083"
     },
     {
       "label": {
         "ko": "한국일보",
-        "en": "한국일보"
+        "en": "Hankook Ilbo · Proceedings"
       },
       "url": "https://www.hankookilbo.com/news/article/A2026121413290004532"
     },
     {
       "label": {
         "ko": "YTN",
-        "en": "YTN"
+        "en": "YTN · Possible recusal"
       },
       "url": "https://www.ytn.co.kr/_ln/0103_202612142247569075"
     },
     {
       "label": {
         "ko": "대구",
-        "en": "대구"
+        "en": "Yonhap · Daegu judges’ position"
       },
       "url": "https://www.yna.co.kr/view/AKR20261214161000053"
     },
     {
       "label": {
         "ko": "서울",
-        "en": "서울"
+        "en": "Yonhap · Seoul judges’ meeting"
       },
       "url": "https://www.yna.co.kr/view/AKR20261214090051004?section=society%2Fall"
     },
     {
       "label": {
         "ko": "연합뉴스",
-        "en": "연합뉴스"
+        "en": "Yonhap · Demonstrations"
       },
       "url": "https://www.yna.co.kr/amp/view/AKR20261213037500004"
     },
     {
       "label": {
         "ko": "경향신문",
-        "en": "경향신문"
+        "en": "Kyunghyang · Case notification"
       },
       "url": "https://www.khan.co.kr/article/202612111704001"
     },
     {
       "label": {
         "ko": "12월 2일",
-        "en": "12월 2일"
+        "en": "Yonhap · Task-force report"
       },
       "url": "https://www.yna.co.kr/view/AKR20261202097100001"
     },
     {
       "label": {
         "ko": "12월 8일",
-        "en": "12월 8일"
+        "en": "Yonhap · Floor vote procedure"
       },
       "url": "https://www.yna.co.kr/view/AKR20261208169951001"
     },
     {
       "label": {
         "ko": "연합뉴스",
-        "en": "연합뉴스"
+        "en": "Yonhap · Judges’ representatives meeting"
       },
       "url": "https://www.yna.co.kr/view/AKR20261130170052004"
     },
     {
       "label": {
         "ko": "법률신문",
-        "en": "법률신문"
+        "en": "Law Times · Investigation deferred"
       },
       "url": "https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=228827"
     },
     {
       "label": {
         "ko": "뉴스1",
-        "en": "뉴스1"
+        "en": "News1 · Parliamentary investigation"
       },
       "url": "https://www.news1.kr/politics/assembly/6333585"
     },
     {
       "label": {
         "ko": "국회도서관 의원실 자료",
-        "en": "국회도서관 의원실 자료"
+        "en": "National Assembly Library · Lawmaker statement"
       },
       "url": "https://lnp.nanet.go.kr/policy/assemblyBodo/detail.do?controlNo=193241"
     },
     {
       "label": {
         "ko": "연합뉴스",
-        "en": "연합뉴스"
+        "en": "Yonhap · Party leaders’ position"
       },
       "url": "https://www.yna.co.kr/amp/view/AKR20260820082300001"
     },
     {
       "label": {
         "ko": "동아일보",
-        "en": "동아일보"
+        "en": "Dong-A Ilbo · Impeachment proposal"
       },
       "url": "https://www.donga.com/news/article/all/20260312/133518944/2"
     },
     {
       "label": {
         "ko": "연합뉴스",
-        "en": "연합뉴스"
+        "en": "Yonhap · Judicial reform dispute"
       },
       "url": "https://www.yna.co.kr/view/AKR20260304064400001"
     },
     {
       "label": {
         "ko": "뉴스핌",
-        "en": "뉴스핌"
+        "en": "Newspim · Draft motion"
       },
       "url": "https://mobile2.newspim.com/news/view/20251017000772"
     },
     {
       "label": {
         "ko": "YTN",
-        "en": "YTN"
+        "en": "YTN · Party response"
       },
       "url": "https://www.ytn.co.kr/_ln/0101_202510171118234867"
     },
     {
       "label": {
         "ko": "연합뉴스",
-        "en": "연합뉴스"
+        "en": "Yonhap · Cho denies allegation"
       },
       "url": "https://www.yna.co.kr/amp/view/AKR20250917156451004"
     },
     {
       "label": {
         "ko": "청원 보도",
-        "en": "청원 보도"
+        "en": "Petition report"
       },
       "url": "https://v.daum.net/v/20250926102047648"
     },
     {
       "label": {
         "ko": "뉴스1",
-        "en": "뉴스1"
+        "en": "News1 · Parliamentary hearing"
       },
       "url": "https://www.news1.kr/society/court-prosecution/5929721"
     },
     {
       "label": {
         "ko": "연합뉴스",
-        "en": "연합뉴스"
+        "en": "Yonhap · Hearing postponed"
       },
       "url": "https://www.yna.co.kr/view/AKR20250609067351004"
     },
     {
       "label": {
         "ko": "초안 공개",
-        "en": "초안 공개"
+        "en": "Yonhap · Draft motion"
       },
       "url": "https://www.yna.co.kr/view/AKR20250511030400001"
     },
     {
       "label": {
         "ko": "불출석 사유",
-        "en": "불출석 사유"
+        "en": "Yonhap · Hearing absence"
       },
       "url": "https://www.yna.co.kr/view/AKR20250514064800001"
     },
     {
       "label": {
         "ko": "청원",
-        "en": "청원"
+        "en": "Public petition report"
       },
       "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1144554"
     },
     {
       "label": {
         "ko": "연합뉴스",
-        "en": "연합뉴스"
+        "en": "Yonhap · Party discussions"
       },
       "url": "https://www.yna.co.kr/view/AKR20250508102052001"
     },
     {
       "label": {
         "ko": "시민언론 민들레",
-        "en": "시민언론 민들레"
+        "en": "Mindlenews · Rally"
       },
       "url": "https://www.mindlenews.com/news/articleViewAmp.html?idxno=13297"
     },
     {
       "label": {
         "ko": "한국일보",
-        "en": "한국일보"
+        "en": "Hankook Ilbo · Lawmaker statements"
       },
       "url": "https://www.hankookilbo.com/news/article/A2025050210290004128"
     },
     {
       "label": {
         "ko": "연합뉴스",
-        "en": "연합뉴스"
+        "en": "Yonhap · Supreme Court vote"
       },
       "url": "https://www.yna.co.kr/amp/view/AKR20250501106851004"
     },
     {
       "label": {
         "ko": "폴리뉴스",
-        "en": "폴리뉴스"
+        "en": "PoliNews · Cho’s response"
       },
       "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750474"
     },
     {
       "label": {
         "ko": "한겨레",
-        "en": "한겨레"
+        "en": "Hankyoreh · Audit of payments"
       },
       "url": "https://www.hani.co.kr/arti/politics/assembly/1281872.html"
     },
     {
       "label": {
         "ko": "헌법재판소 탄핵심판 안내",
-        "en": "헌법재판소 탄핵심판 안내"
+        "en": "Constitutional Court · Impeachment procedure"
       },
       "url": "https://www.ccourt.go.kr/site/kor/03/10302030000002020100508.jsp"
     },
     {
       "label": {
         "ko": "법관대표회의",
-        "en": "법관대표회의"
+        "en": "Yonhap · Judges’ meeting"
       },
       "url": "https://www.yna.co.kr/view/AKR20261211165800004"
     },
     {
       "label": {
         "ko": "연합뉴스",
-        "en": "연합뉴스"
+        "en": "Yonhap · Early impeachment calls"
       },
       "url": "https://www.yna.co.kr/view/AKR20250502066051001"
     }
