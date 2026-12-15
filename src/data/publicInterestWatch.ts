@@ -89,6 +89,7 @@ export type PublicInterestWatchCase = {
   status: LocalizedText;
   updatedAt: string;
   sourceBasis: LocalizedText;
+  narrativeOverview?: { title: LocalizedText; sections: { heading: LocalizedText; paragraphs: LocalizedText[] }[] };
   confirmedFacts: LocalizedText[];
   questions: LocalizedText[];
   proposals: LocalizedText[];

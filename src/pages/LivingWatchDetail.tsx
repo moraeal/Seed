@@ -121,6 +121,23 @@ export default function LivingWatchDetail({ item, language, readingPath }: Props
       </header>
 
       <div className="article-content-frame py-8 sm:py-12">
+        {item.narrativeOverview && (
+          <section aria-labelledby="narrative-overview-title" className="reading-column">
+            <div className="border-b-2 border-navy pb-4">
+              <span className="section-kicker">{ko ? "사건을 처음부터 읽기" : "THE STORY SO FAR"}</span>
+              <h2 id="narrative-overview-title" className="mt-1.5 text-2xl font-extrabold text-navy sm:text-3xl">{t(item.narrativeOverview.title)}</h2>
+            </div>
+            {item.narrativeOverview.sections.map((section, index) => (
+              <div key={index} className="mt-9">
+                <h3 className="text-xl font-extrabold leading-snug text-navy">{t(section.heading)}</h3>
+                {section.paragraphs.map((paragraph, paragraphIndex) => (
+                  <p key={paragraphIndex} className="mt-4 text-base leading-8 text-charcoal/80"><ArticleText text={t(paragraph)} citations={citations}/></p>
+                ))}
+              </div>
+            ))}
+          </section>
+        )}
+
         {!!item.keyChanges?.length && (
           <section className="mt-10" aria-labelledby="changes-title">
             <div className="flex items-center gap-3 border-b-2 border-navy pb-4">
