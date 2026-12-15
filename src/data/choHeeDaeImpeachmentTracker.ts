@@ -84,8 +84,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2026-12-14",
       "title": {
-        "ko": "2026.12.14 주요 경과",
-        "en": "2026-12-14 · Developments"
+        "ko": "헌재 첫 변론준비기일 지정",
+        "en": "First preparatory hearing scheduled"
       },
       "description": {
         "ko": "헌재가 첫 변론준비기일을 29일로 정했다. 정형식·정계선 재판관이 양측의 주장과 증거를 정리한다. 주심은 정계선 재판관으로 보도됐다. 조 원장은 이종석 전 헌재소장, 이은애 전 재판관 등 4명을 대리인으로 선임했다. [13] [23] [12]",
@@ -96,8 +96,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2026-12-14",
       "title": {
-        "ko": "12.14 주요 경과",
-        "en": "2026-12-14 · Developments"
+        "ko": "헌재소장 회피 여부와 법관들의 반응",
+        "en": "Recusal question and judges’ response"
       },
       "description": {
         "ko": "친형이 소추안 발의에 참여한 김상환 헌재소장이 심판을 회피할지는 결론이 나지 않았다. 대구고법·지법 판사들은 탄핵소추에 유감을 표했고 서울중앙지법 부장판사회의는 정족수 미달로 입장을 내지 못했다. [24] [25] [26]",
@@ -108,8 +108,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2026-12-13",
       "title": {
-        "ko": "12.13 주요 경과",
-        "en": "2026-12-13 · Developments"
+        "ko": "탄핵 규탄 집회",
+        "en": "Protest against impeachment"
       },
       "description": {
         "ko": "사법파괴저지국민행동 등 시민단체들이 서울 안국역 인근 등에서 국회의 탄핵소추를 규탄하는 집회를 열었다. [27]",
@@ -120,8 +120,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2026-12-11",
       "title": {
-        "ko": "12.11 주요 경과",
-        "en": "2026-12-11 · Developments"
+        "ko": "헌재, 소추 접수와 답변 요청",
+        "en": "Constitutional Court requests response"
       },
       "description": {
         "ko": "헌재가 주심을 정하고 조 원장 측에 탄핵심판 접수 사실을 알렸다. 국회가 제시한 소추 사유에 대한 답변서를 요구했다. [28]",
@@ -132,8 +132,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2026-12-10",
       "title": {
-        "ko": "12.10 저녁 주요 경과",
-        "en": "2026-12-10 · Developments"
+        "ko": "조 원장 담화와 직무 정지",
+        "en": "Cho’s statement and suspension"
       },
       "description": {
         "ko": "조 원장이 대국민 담화로 소추 사유를 반박했다. 오후 7시 9분께 공관에 의결서가 송달돼 직무가 정지됐다. 오후 7시 30분께 헌재가 의결서 정본을 접수했다. [21] [8] [28]",
@@ -144,8 +144,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2026-12-10",
       "title": {
-        "ko": "12.10 본회의 주요 경과",
-        "en": "2026-12-10 · Developments"
+        "ko": "국회 탄핵소추안 가결",
+        "en": "Assembly votes to impeach"
       },
       "description": {
         "ko": "국민의힘이 표결에 불참한 가운데 180명이 투표했다. 찬성 169표, 반대 4표, 기권 3표, 무효 4표로 가결됐다. [6]",
@@ -156,8 +156,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2026-12-09",
       "title": {
-        "ko": "12.09 주요 경과",
-        "en": "2026-12-09 · Developments"
+        "ko": "범여권 의원 180명 탄핵안 발의",
+        "en": "Motion introduced by 180 lawmakers"
       },
       "description": {
         "ko": "민주당·조국혁신당·진보당·기본소득당·사회민주당과 무소속 최혁진 의원 등 180명이 공동 발의했다. 같은 날 본회의에 보고됐다. [10] [7]",
@@ -168,8 +168,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2026-12-08",
       "title": {
-        "ko": "12.02~08 주요 경과",
-        "en": "2026-12-08 · Developments"
+        "ko": "추진단 소추안 보고와 본회의 직행 결정",
+        "en": "Task force reports draft; floor vote planned"
       },
       "description": {
         "ko": "민주당 탄핵소추 추진단이 2일 지도부에, 8일 의원총회에 소추안을 보고했다. 당 지도부는 법사위에 조사를 맡기지 않고 본회의에서 바로 표결하는 쪽으로 정했다. [29] [30]",
@@ -180,8 +180,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2026-12-04",
       "title": {
-        "ko": "11.30~12.04 주요 경과",
-        "en": "2026-12-04 · Developments"
+        "ko": "법관대표회의·법원장회의 반대",
+        "en": "Judges and court presidents oppose impeachment"
       },
       "description": {
         "ko": "전국법관대표회의가 재판의 독립을 해치는 부당한 탄핵 시도에 반대하는 입장을 찬성 91명, 반대 14명, 기권 5명으로 채택했다. 12월 4일 전국법원장회의도 반대 입장을 냈다. [31] [19]",
@@ -192,8 +192,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2026-11-20",
       "title": {
-        "ko": "11.19~20 주요 경과",
-        "en": "2026-11-20 · Developments"
+        "ko": "한덕수 판결 후 민주당 탄핵 당론",
+        "en": "Democrats adopt impeachment after Han judgment"
       },
       "description": {
         "ko": "대법원이 한덕수 전 총리 사건을 파기환송했다. 민주당은 선고 당일 비공개 의원총회에서 탄핵 추진 방침을 정하고 20일 당론으로 채택했다. [22] [4] [5]",
@@ -204,8 +204,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2026-11-03",
       "title": {
-        "ko": "2026.11.03 주요 경과",
-        "en": "2026-11-03 · Developments"
+        "ko": "국정조사 요구서 보고 보류",
+        "en": "Parliamentary investigation plan deferred"
       },
       "description": {
         "ko": "민주당이 11월 5일 본회의에 국정조사 요구서를 보고하려던 계획을 보류했다. 당내 의견을 더 듣겠다고 했다. [32]",
@@ -216,8 +216,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2026-10-27",
       "title": {
-        "ko": "10.27 주요 경과",
-        "en": "2026-10-27 · Developments"
+        "ko": "민주당, 국정조사 추진 합의",
+        "en": "Democrats agree to seek investigation"
       },
       "description": {
         "ko": "민주당 의원총회가 조 원장에 대한 국정조사 추진에 합의했다. [33]",
@@ -228,8 +228,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2026-10-16",
       "title": {
-        "ko": "10.06~16 주요 경과",
-        "en": "2026-10-16 · Developments"
+        "ko": "국감 증인 선서 거부와 탄핵 논의",
+        "en": "Witness oath refused as impeachment debate begins"
       },
       "description": {
         "ko": "조 원장이 국정감사에 출석해 증인 선서를 거부했다. 16일 김민석 민주당 대표가 당내 탄핵 논의가 시작됐다고 밝혔다. [19]",
@@ -240,8 +240,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2026-09-22",
       "title": {
-        "ko": "08.18~09.22 주요 경과",
-        "en": "2026-09-22 · Developments"
+        "ko": "대법관 재제청 요구와 거부",
+        "en": "Dispute over justice nominations"
       },
       "description": {
         "ko": "조 원장이 손봉기·김성수 두 대법관 후보를 서면으로 제청했다. 이재명 대통령은 손 후보 대신 다른 후보를 제청해 달라고 요청했다. 조 원장은 9월 22일 헌법적 근거가 불분명하다며 거부했다. [19]",
@@ -252,8 +252,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2026-08-20",
       "title": {
-        "ko": "08.07~20 주요 경과",
-        "en": "2026-08-20 · Developments"
+        "ko": "탄핵 발의 촉구와 지도부의 신중론",
+        "en": "Motion urged; party leadership cautious"
       },
       "description": {
         "ko": "최혁진 의원이 104명의 서명을 확보했다며 8월 발의를 촉구했다. 20일 민주당 지도부는 사퇴를 요구하면서도 탄핵에는 신중했다. [34] [35]",
@@ -264,8 +264,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2026-03-12",
       "title": {
-        "ko": "03.12 주요 경과",
-        "en": "2026-03-12 · Developments"
+        "ko": "범여권 의원 13명 발의 추진",
+        "en": "Thirteen lawmakers pursue motion"
       },
       "description": {
         "ko": "민형배 의원 등 범여권 의원 13명이 탄핵소추안 발의를 추진하겠다고 발표했다. 범여권 의원들이 서명을 모으기 시작했지만 국회에 정식으로 안을 낸 것은 12월이었다. [36] [10]",
@@ -276,8 +276,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2026-03-04",
       "title": {
-        "ko": "03.04 주요 경과",
-        "en": "2026-03-04 · Developments"
+        "ko": "사법개혁법 검토 요청과 사퇴 촉구",
+        "en": "Judicial reform dispute and resignation call"
       },
       "description": {
         "ko": "조 원장이 사법개혁 3법에 신중한 검토를 요청하자 정청래 민주당 대표가 사퇴를 촉구했다. [37]",
@@ -288,8 +288,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2025-10-17",
       "title": {
-        "ko": "2025.10.17 주요 경과",
-        "en": "2025-10-17 · Developments"
+        "ko": "조국혁신당, 조희대 개인 탄핵안 초안",
+        "en": "Rebuilding Korea Party releases draft"
       },
       "description": {
         "ko": "조국혁신당이 조 원장 개인을 대상으로 한 탄핵소추안 초안을 공개했다. 5월 초안은 대법관 10명이 대상이었다. 민주당 박수현 수석대변인은 혁신당과 입장이 다르다고 밝혔다. [38] [39]",
@@ -300,8 +300,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2025-09-30",
       "title": {
-        "ko": "09.17~30 주요 경과",
-        "en": "2025-09-30 · Developments"
+        "ko": "회동 의혹 부인과 국민동의청원",
+        "en": "Allegation denied and public petition"
       },
       "description": {
         "ko": "조 원장은 대선 전 한덕수 전 총리 등과 이재명 사건을 논의했다는 의혹을 부인했다. 23일 공개된 탄핵 청원은 26일 동의 5만 명을 넘겼다. 조 원장은 30일 국회 법사위 청문회에 불출석했다. [40] [41] [42]",
@@ -312,8 +312,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2025-06-09",
       "title": {
-        "ko": "06.09 주요 경과",
-        "en": "2025-06-09 · Developments"
+        "ko": "대통령 취임 뒤 공판 연기",
+        "en": "Hearing postponed after presidential inauguration"
       },
       "description": {
         "ko": "이재명 대통령 취임 뒤 서울고법은 헌법 제84조를 근거로 6월 18일 공판을 열지 않고 다음 날짜를 추후 정하기로 했다. [43]",
@@ -324,8 +324,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2025-05-14",
       "title": {
-        "ko": "05.11~14 주요 경과",
-        "en": "2025-05-14 · Developments"
+        "ko": "대법관 탄핵안 초안과 청문회 불출석",
+        "en": "Draft against justices and hearing absence"
       },
       "description": {
         "ko": "조국혁신당이 조 원장 등 10명의 탄핵소추안 초안을 공개했다. 14일 조 원장은 사법부 독립과 재판 합의 비공개 원칙 등을 들어 법사위 청문회에 출석하지 않았다. [44] [45]",
@@ -336,8 +336,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2025-05-08",
       "title": {
-        "ko": "05.07~08 주요 경과",
-        "en": "2025-05-08 · Developments"
+        "ko": "박지원 탄핵 발언과 재판 연기",
+        "en": "Impeachment remarks and rescheduled trial"
       },
       "description": {
         "ko": "박지원 위원장이 재판 연기와 탄핵을 연결한 날 서울고법이 첫 공판을 5월 15일에서 6월 18일로 옮겼다. 국회에는 탄핵소추를 요청하는 국민동의청원이 공개됐다. 이튿날 민주당 안에서 탄핵 추진의 속도를 조절하자는 의견이 나왔다. [1] [3] [46] [47]",
@@ -348,8 +348,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2025-05-04",
       "title": {
-        "ko": "05.04 주요 경과",
-        "en": "2025-05-04 · Developments"
+        "ko": "민주당, 탄핵 결정 보류",
+        "en": "Democrats defer impeachment decision"
       },
       "description": {
         "ko": "민주당은 탄핵 추진 결정을 보류하고 서울고법에 첫 공판 날짜 변경을 요구하기로 했다. [18]",
@@ -360,8 +360,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2025-05-03",
       "title": {
-        "ko": "05.03 주요 경과",
-        "en": "2025-05-03 · Developments"
+        "ko": "초선 모임, 조 원장 탄핵 추진",
+        "en": "First-term lawmakers seek impeachment"
       },
       "description": {
         "ko": "‘더민초’가 국회 기자회견에서 조 원장 탄핵 절차에 들어가겠다고 밝혔다. 대법원 앞 촛불집회에서도 탄핵 요구가 나왔다. [17] [48]",
@@ -372,8 +372,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2025-05-02",
       "title": {
-        "ko": "05.02 주요 경과",
-        "en": "2025-05-02 · Developments"
+        "ko": "민주당 내부 대법관 탄핵 요구",
+        "en": "Democratic lawmakers call to impeach justices"
       },
       "description": {
         "ko": "민주당 진성준 정책위의장은 대법원 앞에서 탄핵을 외치고 싶다고 했고, 정진욱 의원은 대법관 10명의 탄핵을 요구했다. [49]",
@@ -384,8 +384,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2025-05-01",
       "title": {
-        "ko": "05.01 주요 경과",
-        "en": "2025-05-01 · Developments"
+        "ko": "이재명 선거법 사건 파기환송",
+        "en": "Lee’s election-law case returned to lower court"
       },
       "description": {
         "ko": "대법원 전원합의체가 10대 2 의견으로 이재명 후보의 공직선거법 사건을 유죄 취지로 서울고법에 돌려보냈다. 김문기 씨와의 골프 관련 발언과 백현동 관련 발언을 허위사실 공표로 판단했다. [15] [50]",
@@ -396,8 +396,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     {
       "date": "2025-04-30",
       "title": {
-        "ko": "04.22~30 주요 경과",
-        "en": "2025-04-30 · Developments"
+        "ko": "전원합의체 회부와 공수처 고발",
+        "en": "Full-bench referral and complaint"
       },
       "description": {
         "ko": "대법원이 22일 사건을 전원합의체에 회부해 첫 합의를 열었다. 24일 두 번째 합의를 거쳤다. 30일 촛불행동이 대선 개입을 주장하며 조 원장을 공수처에 고발했다. [19] [14]",
