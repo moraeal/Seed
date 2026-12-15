@@ -685,6 +685,18 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
       listHref: "/monitoring/public-interest", listLabel: "All Public Interest Watch articles",
     },
   },
+  "column:citizens-reclaim-freedom-02-presidential-office-assembly": {
+    ko: {
+      href: "/columns/citizens-reclaim-freedom-01-expense-receipts", title: "업무추진비 11억 원, 시민은 카드전표를 볼 수 있습니까",
+      relationship: "시민이 되찾은 자유 ①", reason: "공공기관이 자료를 내주지 않은 이유를 묻는 데 215일이 걸렸습니다. 시민은 그 뒤 카드전표를 받았을까요.",
+      listHref: "/series/citizens-reclaim-freedom", listLabel: "시민이 되찾은 자유 전체 보기",
+    },
+    en: {
+      href: "/columns/citizens-reclaim-freedom-01-expense-receipts", title: "A Public Agency Spent 1.13 Billion Won. Can a Citizen See the Receipts?",
+      relationship: "Freedoms Citizens Reclaim ①", reason: "It took 215 days to overturn an unexplained refusal to release spending records. Did the citizen get the receipts?",
+      listHref: "/series/citizens-reclaim-freedom", listLabel: "Freedoms Citizens Reclaim",
+    },
+  },
   "column:citizens-reclaim-freedom-01-expense-receipts": {
     ko: {
       href: "/columns/seed-thought-07-public-interest-programs", title: "공익사업이 시민의 질문을 놓칠 때",
