@@ -91,7 +91,22 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "헌재가 첫 변론준비기일을 29일로 정했다. 정형식·정계선 재판관이 양측의 주장과 증거를 정리한다. 주심은 정계선 재판관으로 보도됐다. 조 원장은 이종석 전 헌재소장, 이은애 전 재판관 등 4명을 대리인으로 선임했다. [13] [23] [12]",
         "en": "On December 14 the Constitutional Court scheduled its first preparatory hearing for December 29. Justices Jeong Hyeong-sik and Jeong Gye-seon will organize the evidence and arguments; Jeong Gye-seon was reported to be the reporting justice. Cho appointed four lawyers, including former court president Lee Jong-seok and former justice Lee Eun-ae. [13] [23] [12]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "뉴스핌",
+            "en": "NewsPim"
+          },
+          "title": {
+            "ko": "헌재, 조희대 탄핵심판 첫 준비기일 29일",
+            "en": "Court sets first preparatory hearing for December 29"
+          },
+          "url": "https://www.newspim.com/news/view/20261214001296",
+          "publishedAt": "2026-12-14",
+          "kind": "article"
+        }
+      ]
     },
     {
       "date": "2026-12-14",
@@ -103,7 +118,22 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "친형이 소추안 발의에 참여한 김상환 헌재소장이 심판을 회피할지는 결론이 나지 않았다. 대구고법·지법 판사들은 탄핵소추에 유감을 표했고 서울중앙지법 부장판사회의는 정족수 미달로 입장을 내지 못했다. [24] [25] [26]",
         "en": "The court had not decided whether its president Kim Sang-hwan would recuse himself because his elder brother participated in introducing the motion. Judges in Daegu expressed regret over impeachment; a Seoul Central District Court meeting failed to reach a quorum. [24] [25] [26]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "YTN",
+            "en": "YTN"
+          },
+          "title": {
+            "ko": "김상환 헌재소장 재판 회피 여부 보류",
+            "en": "Court defers decision on president’s possible recusal"
+          },
+          "url": "https://www.ytn.co.kr/_ln/0103_202612142247569075",
+          "publishedAt": "2026-12-14",
+          "kind": "article"
+        }
+      ]
     },
     {
       "date": "2026-12-13",
@@ -115,7 +145,22 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "사법파괴저지국민행동 등 시민단체들이 서울 안국역 인근 등에서 국회의 탄핵소추를 규탄하는 집회를 열었다. [27]",
         "en": "Civic groups demonstrated near Anguk Station in Seoul against the Assembly’s impeachment. [27]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "연합뉴스",
+            "en": "Yonhap"
+          },
+          "title": {
+            "ko": "조희대 대법원장 탄핵 추진 규탄 집회",
+            "en": "Rally condemns impeachment of Chief Justice Cho"
+          },
+          "url": "https://www.yna.co.kr/amp/view/AKR20261213037500004",
+          "publishedAt": "2026-12-13",
+          "kind": "article"
+        }
+      ]
     },
     {
       "date": "2026-12-11",
@@ -127,7 +172,31 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "헌재가 주심을 정하고 조 원장 측에 탄핵심판 접수 사실을 알렸다. 국회가 제시한 소추 사유에 대한 답변서를 요구했다. [28]",
         "en": "The Constitutional Court designated a reporting justice, notified Cho of the proceedings and requested his response to the Assembly’s allegations. [28]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "경향신문",
+            "en": "Kyunghyang Shinmun"
+          },
+          "title": {
+            "ko": "‘2026헌나1’ 조희대 탄핵심판 개시",
+            "en": "Constitutional Court begins impeachment proceedings"
+          },
+          "url": "https://www.khan.co.kr/article/202612111704001",
+          "publishedAt": "2026-12-11",
+          "kind": "article",
+          "thumbnailSrc": "/images/monitoring/supreme-court-renomination-tracker-2026-v2.webp",
+          "thumbnailAlt": {
+            "ko": "사법부를 상징하는 빈 의자와 법원 복도",
+            "en": "Empty chairs and a courthouse corridor symbolizing the judiciary"
+          },
+          "thumbnailCredit": {
+            "ko": "관련 이미지 · AI 이미지",
+            "en": "Related image · AI image"
+          }
+        }
+      ]
     },
     {
       "date": "2026-12-10",
@@ -139,7 +208,22 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "조 원장이 대국민 담화로 소추 사유를 반박했다. 오후 7시 9분께 공관에 의결서가 송달돼 직무가 정지됐다. 오후 7시 30분께 헌재가 의결서 정본을 접수했다. [21] [8] [28]",
         "en": "Cho rebutted the motion in a public statement. Service at his residence at about 7:09 p.m. suspended his duties; the Constitutional Court received the resolution at about 7:30 p.m. [21] [8] [28]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "연합뉴스",
+            "en": "Yonhap"
+          },
+          "title": {
+            "ko": "조희대 대법원장 대국민 담화문 전문",
+            "en": "Full text of Cho’s public statement"
+          },
+          "url": "https://www.yna.co.kr/view/AKR20261210189500004",
+          "publishedAt": "2026-12-10",
+          "kind": "article"
+        }
+      ]
     },
     {
       "date": "2026-12-10",
@@ -151,7 +235,22 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "국민의힘이 표결에 불참한 가운데 180명이 투표했다. 찬성 169표, 반대 4표, 기권 3표, 무효 4표로 가결됐다. [6]",
         "en": "With the People Power Party absent, 180 lawmakers voted: 169 in favor, four against, three abstaining and four invalid ballots. The motion passed. [6]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "연합뉴스",
+            "en": "Yonhap"
+          },
+          "title": {
+            "ko": "조희대 탄핵안 국회 통과",
+            "en": "Assembly passes motion to impeach Cho"
+          },
+          "url": "https://www.yna.co.kr/view/AKR20261210177200001",
+          "publishedAt": "2026-12-10",
+          "kind": "article"
+        }
+      ]
     },
     {
       "date": "2026-12-09",
@@ -163,7 +262,22 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "민주당·조국혁신당·진보당·기본소득당·사회민주당과 무소속 최혁진 의원 등 180명이 공동 발의했다. 같은 날 본회의에 보고됐다. [10] [7]",
         "en": "A total of 180 lawmakers from the Democratic Party, Rebuilding Korea Party, Progressive Party, Basic Income Party and Social Democratic Party, and independent Choi Hyuk-jin jointly introduced the motion. It was reported to the plenary session that day. [10] [7]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "대한민국 국회",
+            "en": "National Assembly"
+          },
+          "title": {
+            "ko": "대법원장 조희대 탄핵소추안",
+            "en": "Motion to impeach Chief Justice Cho Hee-dae"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/2223781_%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%28%EC%A1%B0%ED%9D%AC%EB%8C%80%29_%ED%83%84%ED%95%B5%EC%86%8C%EC%B6%94%EC%95%88.pdf#page=1",
+          "publishedAt": "2026-12-09",
+          "kind": "document"
+        }
+      ]
     },
     {
       "date": "2026-12-08",
@@ -175,7 +289,22 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "민주당 탄핵소추 추진단이 2일 지도부에, 8일 의원총회에 소추안을 보고했다. 당 지도부는 법사위에 조사를 맡기지 않고 본회의에서 바로 표결하는 쪽으로 정했다. [29] [30]",
         "en": "The Democratic Party task force reported its draft to party leaders on December 2 and to lawmakers on December 8. Leaders decided to seek a floor vote without a separate Judiciary Committee investigation. [29] [30]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "연합뉴스",
+            "en": "Yonhap"
+          },
+          "title": {
+            "ko": "탄핵 추진단, 소추안 지도부 보고",
+            "en": "Impeachment task force reports its draft"
+          },
+          "url": "https://www.yna.co.kr/view/AKR20261202097100001",
+          "publishedAt": "2026-12-02",
+          "kind": "article"
+        }
+      ]
     },
     {
       "date": "2026-12-04",
@@ -187,7 +316,22 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "전국법관대표회의가 재판의 독립을 해치는 부당한 탄핵 시도에 반대하는 입장을 찬성 91명, 반대 14명, 기권 5명으로 채택했다. 12월 4일 전국법원장회의도 반대 입장을 냈다. [31] [19]",
         "en": "The national judges’ representative meeting opposed improper impeachment efforts threatening judicial independence by 91 votes to 14, with five abstentions. Court presidents also expressed opposition on December 4. [31] [19]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "연합뉴스",
+            "en": "Yonhap"
+          },
+          "title": {
+            "ko": "법관대표들 “재판독립 흔드는 부당한 탄핵 반대”",
+            "en": "Judges’ representatives oppose impeachment threatening independence"
+          },
+          "url": "https://www.yna.co.kr/view/AKR20261130170052004",
+          "publishedAt": "2026-11-30",
+          "kind": "article"
+        }
+      ]
     },
     {
       "date": "2026-11-20",
@@ -199,7 +343,22 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "대법원이 한덕수 전 총리 사건을 파기환송했다. 민주당은 선고 당일 비공개 의원총회에서 탄핵 추진 방침을 정하고 20일 당론으로 채택했다. [22] [4] [5]",
         "en": "The Supreme Court partially reversed the judgment against former Prime Minister Han Duck-soo. Democrats decided that day to pursue impeachment and made it party policy on November 20. [22] [4] [5]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "대법원",
+            "en": "Supreme Court of Korea"
+          },
+          "title": {
+            "ko": "대법원 2026도7341 판결 보도자료",
+            "en": "Supreme Court release on case 2026Do7341"
+          },
+          "url": "https://scourt.go.kr/portal/news/NewsViewAction.work?gubun=6&pageIndex=1&searchOption=&searchWord=&seqnum=3083",
+          "publishedAt": "2026-11-19",
+          "kind": "document"
+        }
+      ]
     },
     {
       "date": "2026-11-03",
@@ -211,7 +370,21 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "민주당이 11월 5일 본회의에 국정조사 요구서를 보고하려던 계획을 보류했다. 당내 의견을 더 듣겠다고 했다. [32]",
         "en": "Democrats postponed plans to report a request for a parliamentary investigation to the plenary session on November 5, saying they would hear more views within the party. [32]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "법률신문",
+            "en": "Law Times"
+          },
+          "title": {
+            "ko": "조희대 대법원장 국정조사 요구서 보고 보류",
+            "en": "Democrats defer reporting demand for investigation"
+          },
+          "url": "https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=228827",
+          "kind": "article"
+        }
+      ]
     },
     {
       "date": "2026-10-27",
@@ -223,7 +396,31 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "민주당 의원총회가 조 원장에 대한 국정조사 추진에 합의했다. [33]",
         "en": "Democratic Party lawmakers agreed to seek a parliamentary investigation into Cho. [33]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "뉴스1",
+            "en": "News1"
+          },
+          "title": {
+            "ko": "민주당, 조희대 국정조사 추진 결론",
+            "en": "Democrats decide to seek parliamentary investigation"
+          },
+          "url": "https://www.news1.kr/politics/assembly/6333585",
+          "publishedAt": "2026-10-27",
+          "kind": "article",
+          "thumbnailSrc": "/images/columns/chief-justice-impeachment-and-limits-on-power/hero.webp",
+          "thumbnailAlt": {
+            "ko": "국회의사당 앞에서 기울어진 법의 저울",
+            "en": "A tilted scale of justice before the National Assembly"
+          },
+          "thumbnailCredit": {
+            "ko": "관련 이미지 · AI 이미지",
+            "en": "Related image · AI image"
+          }
+        }
+      ]
     },
     {
       "date": "2026-10-16",
@@ -235,7 +432,22 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "조 원장이 국정감사에 출석해 증인 선서를 거부했다. 16일 김민석 민주당 대표가 당내 탄핵 논의가 시작됐다고 밝혔다. [19]",
         "en": "Cho attended the parliamentary audit and declined to take the witness oath. On October 16 Democratic Party leader Kim Min-seok said impeachment discussions had begun within the party. [19]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "뉴시스",
+            "en": "Newsis"
+          },
+          "title": {
+            "ko": "이재명 사건 파기환송부터 조희대 탄핵안 가결까지",
+            "en": "Chronology from Lee’s case to Cho’s impeachment"
+          },
+          "url": "https://www.newsis.com/view/NISX20261210_0003903349",
+          "publishedAt": "2026-12-10",
+          "kind": "article"
+        }
+      ]
     },
     {
       "date": "2026-09-22",
@@ -247,7 +459,22 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "조 원장이 손봉기·김성수 두 대법관 후보를 서면으로 제청했다. 이재명 대통령은 손 후보 대신 다른 후보를 제청해 달라고 요청했다. 조 원장은 9월 22일 헌법적 근거가 불분명하다며 거부했다. [19]",
         "en": "Cho submitted nominations for Son Bong-ki and Kim Seong-su in writing. President Lee asked for another candidate instead of Son. On September 22 Cho refused, citing the absence of a clear constitutional basis. [19]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "뉴시스",
+            "en": "Newsis"
+          },
+          "title": {
+            "ko": "이재명 사건 파기환송부터 조희대 탄핵안 가결까지",
+            "en": "Chronology from Lee’s case to Cho’s impeachment"
+          },
+          "url": "https://www.newsis.com/view/NISX20261210_0003903349",
+          "publishedAt": "2026-12-10",
+          "kind": "article"
+        }
+      ]
     },
     {
       "date": "2026-08-20",
@@ -259,7 +486,21 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "최혁진 의원이 104명의 서명을 확보했다며 8월 발의를 촉구했다. 20일 민주당 지도부는 사퇴를 요구하면서도 탄핵에는 신중했다. [34] [35]",
         "en": "Independent lawmaker Choi Hyuk-jin said he had secured 104 signatures and called for an August motion. On August 20 Democratic leaders called for Cho’s resignation but remained cautious about impeachment. [34] [35]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "국회도서관·의원실",
+            "en": "National Assembly Library · Lawmaker’s office"
+          },
+          "title": {
+            "ko": "조희대 대법원장 탄핵소추안 8월 발의 촉구",
+            "en": "Lawmaker urges introduction of impeachment motion"
+          },
+          "url": "https://lnp.nanet.go.kr/policy/assemblyBodo/detail.do?controlNo=193241",
+          "kind": "document"
+        }
+      ]
     },
     {
       "date": "2026-03-12",
@@ -271,7 +512,22 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "민형배 의원 등 범여권 의원 13명이 탄핵소추안 발의를 추진하겠다고 발표했다. 범여권 의원들이 서명을 모으기 시작했지만 국회에 정식으로 안을 낸 것은 12월이었다. [36] [10]",
         "en": "Thirteen governing-bloc lawmakers, including Min Hyung-bae, announced an effort to introduce an impeachment motion. Signatures were collected, but the motion was not formally introduced until December. [36] [10]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "동아일보",
+            "en": "Dong-A Ilbo"
+          },
+          "title": {
+            "ko": "범여권 의원 13명 “조희대 대법원장 탄핵 추진”",
+            "en": "Thirteen governing-bloc lawmakers seek impeachment"
+          },
+          "url": "https://www.donga.com/news/article/all/20260312/133518944/2",
+          "publishedAt": "2026-03-12",
+          "kind": "article"
+        }
+      ]
     },
     {
       "date": "2026-03-04",
@@ -283,7 +539,22 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "조 원장이 사법개혁 3법에 신중한 검토를 요청하자 정청래 민주당 대표가 사퇴를 촉구했다. [37]",
         "en": "After Cho urged careful consideration of three judicial-reform bills, Democratic Party leader Jung Chung-rae called for his resignation. [37]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "연합뉴스",
+            "en": "Yonhap"
+          },
+          "title": {
+            "ko": "정청래, 조희대 대법원장 사퇴 촉구",
+            "en": "Democratic leader urges Cho to resign"
+          },
+          "url": "https://www.yna.co.kr/view/AKR20260304064400001",
+          "publishedAt": "2026-03-04",
+          "kind": "article"
+        }
+      ]
     },
     {
       "date": "2025-10-17",
@@ -295,7 +566,22 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "조국혁신당이 조 원장 개인을 대상으로 한 탄핵소추안 초안을 공개했다. 5월 초안은 대법관 10명이 대상이었다. 민주당 박수현 수석대변인은 혁신당과 입장이 다르다고 밝혔다. [38] [39]",
         "en": "The Rebuilding Korea Party published a draft motion against Cho individually; its May draft had targeted ten justices. Democratic spokesperson Park Soo-hyun said the parties differed. [38] [39]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "뉴스핌",
+            "en": "NewsPim"
+          },
+          "title": {
+            "ko": "조국혁신당, 조희대 탄핵소추안 공개",
+            "en": "Rebuilding Korea Party releases draft impeachment motion"
+          },
+          "url": "https://mobile2.newspim.com/news/view/20251017000772",
+          "publishedAt": "2025-10-17",
+          "kind": "article"
+        }
+      ]
     },
     {
       "date": "2025-09-30",
@@ -307,7 +593,22 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "조 원장은 대선 전 한덕수 전 총리 등과 이재명 사건을 논의했다는 의혹을 부인했다. 23일 공개된 탄핵 청원은 26일 동의 5만 명을 넘겼다. 조 원장은 30일 국회 법사위 청문회에 불출석했다. [40] [41] [42]",
         "en": "Cho denied allegations that he discussed Lee’s case with Han and others before the presidential election. A petition made public on September 23 passed 50,000 signatures on September 26. Cho did not attend a parliamentary hearing on September 30. [40] [41] [42]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "연합뉴스",
+            "en": "Yonhap"
+          },
+          "title": {
+            "ko": "조희대, 이재명 사건 관련 회동 의혹 반박",
+            "en": "Cho denies allegation about discussing Lee’s case"
+          },
+          "url": "https://www.yna.co.kr/amp/view/AKR20250917156451004",
+          "publishedAt": "2025-09-17",
+          "kind": "article"
+        }
+      ]
     },
     {
       "date": "2025-06-09",
@@ -319,7 +620,22 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "이재명 대통령 취임 뒤 서울고법은 헌법 제84조를 근거로 6월 18일 공판을 열지 않고 다음 날짜를 추후 정하기로 했다. [43]",
         "en": "After Lee became president, the Seoul High Court decided not to hold the June 18 hearing, citing Article 84 of the Constitution, and said a new date would be set later. [43]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "연합뉴스",
+            "en": "Yonhap"
+          },
+          "title": {
+            "ko": "고법, 이재명 대통령 선거법 파기환송심 연기",
+            "en": "High court postpones Lee’s election-law hearing"
+          },
+          "url": "https://www.yna.co.kr/view/AKR20250609067351004",
+          "publishedAt": "2025-06-09",
+          "kind": "article"
+        }
+      ]
     },
     {
       "date": "2025-05-14",
@@ -331,7 +647,22 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "조국혁신당이 조 원장 등 10명의 탄핵소추안 초안을 공개했다. 14일 조 원장은 사법부 독립과 재판 합의 비공개 원칙 등을 들어 법사위 청문회에 출석하지 않았다. [44] [45]",
         "en": "The Rebuilding Korea Party released a draft motion against Cho and nine other justices. On May 14 Cho did not attend a parliamentary hearing, citing judicial independence and confidentiality of court deliberations. [44] [45]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "연합뉴스",
+            "en": "Yonhap"
+          },
+          "title": {
+            "ko": "조국혁신당, 조희대 탄핵안 공개",
+            "en": "Rebuilding Korea Party makes draft motion public"
+          },
+          "url": "https://www.yna.co.kr/view/AKR20250511030400001",
+          "publishedAt": "2025-05-11",
+          "kind": "article"
+        }
+      ]
     },
     {
       "date": "2025-05-08",
@@ -343,7 +674,22 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "박지원 위원장이 재판 연기와 탄핵을 연결한 날 서울고법이 첫 공판을 5월 15일에서 6월 18일로 옮겼다. 국회에는 탄핵소추를 요청하는 국민동의청원이 공개됐다. 이튿날 민주당 안에서 탄핵 추진의 속도를 조절하자는 의견이 나왔다. [1] [3] [46] [47]",
         "en": "On the day Park Jie-won linked delay of Lee’s trial to impeachment, the Seoul High Court moved the hearing from May 15 to June 18. A public impeachment petition was posted, and some Democrats called for slowing the effort the next day. [1] [3] [46] [47]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "더불어민주당",
+            "en": "Democratic Party of Korea"
+          },
+          "title": {
+            "ko": "당시 회의 모두발언",
+            "en": "Contemporaneous party meeting remarks"
+          },
+          "url": "https://theminjoo.kr/main/sub/news/view.php?brd=230&post=1211091&search=&sno=40",
+          "publishedAt": "2025-05-07",
+          "kind": "document"
+        }
+      ]
     },
     {
       "date": "2025-05-04",
@@ -355,7 +701,22 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "민주당은 탄핵 추진 결정을 보류하고 서울고법에 첫 공판 날짜 변경을 요구하기로 했다. [18]",
         "en": "Democrats deferred their impeachment decision and decided to ask the Seoul High Court to change the hearing date. [18]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "연합뉴스",
+            "en": "Yonhap"
+          },
+          "title": {
+            "ko": "민주당, 대법원장 탄핵 결정 보류",
+            "en": "Democrats defer decision on chief justice’s impeachment"
+          },
+          "url": "https://www.yna.co.kr/view/AKR20250504034852001",
+          "publishedAt": "2025-05-04",
+          "kind": "article"
+        }
+      ]
     },
     {
       "date": "2025-05-03",
@@ -367,7 +728,22 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "‘더민초’가 국회 기자회견에서 조 원장 탄핵 절차에 들어가겠다고 밝혔다. 대법원 앞 촛불집회에서도 탄핵 요구가 나왔다. [17] [48]",
         "en": "A group of first-term Democrats announced at the Assembly that it would begin impeachment proceedings against Cho. Demonstrators outside the Supreme Court also called for impeachment. [17] [48]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "연합뉴스",
+            "en": "Yonhap"
+          },
+          "title": {
+            "ko": "민주당 초선모임 “조희대 탄핵 돌입”",
+            "en": "First-term Democrats call for Cho’s impeachment"
+          },
+          "url": "https://www.yna.co.kr/view/AKR20250503030751001",
+          "publishedAt": "2025-05-03",
+          "kind": "article"
+        }
+      ]
     },
     {
       "date": "2025-05-02",
@@ -379,7 +755,22 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "민주당 진성준 정책위의장은 대법원 앞에서 탄핵을 외치고 싶다고 했고, 정진욱 의원은 대법관 10명의 탄핵을 요구했다. [49]",
         "en": "Democratic policy chief Jin Sung-joon said he wanted to call for impeachment outside the court, while lawmaker Jeong Jin-wook called for impeaching ten justices. [49]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "한국일보",
+            "en": "Hankook Ilbo"
+          },
+          "title": {
+            "ko": "민주당 내부 조희대 탄핵 거론",
+            "en": "Democrats discuss impeachment after Supreme Court ruling"
+          },
+          "url": "https://www.hankookilbo.com/news/article/A2025050210290004128",
+          "publishedAt": "2025-05-02",
+          "kind": "article"
+        }
+      ]
     },
     {
       "date": "2025-05-01",
@@ -391,7 +782,22 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "대법원 전원합의체가 10대 2 의견으로 이재명 후보의 공직선거법 사건을 유죄 취지로 서울고법에 돌려보냈다. 김문기 씨와의 골프 관련 발언과 백현동 관련 발언을 허위사실 공표로 판단했다. [15] [50]",
         "en": "The full bench voted 10–2 to return Lee’s election-law case to the Seoul High Court, finding that statements concerning Kim Moon-ki and Baekhyeon-dong constituted publication of false information. [15] [50]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "대법원",
+            "en": "Supreme Court of Korea"
+          },
+          "title": {
+            "ko": "대법원 2025도4697 판결 보도자료",
+            "en": "Supreme Court release on case 2025Do4697"
+          },
+          "url": "https://sc.scourt.go.kr/portal/news/NewsViewAction.work?gubun=6&seqnum=2803",
+          "publishedAt": "2025-05-01",
+          "kind": "document"
+        }
+      ]
     },
     {
       "date": "2025-04-30",
@@ -403,7 +809,22 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "ko": "대법원이 22일 사건을 전원합의체에 회부해 첫 합의를 열었다. 24일 두 번째 합의를 거쳤다. 30일 촛불행동이 대선 개입을 주장하며 조 원장을 공수처에 고발했다. [19] [14]",
         "en": "The Supreme Court referred the case to the full bench and held its first conference on April 22, followed by another on April 24. On April 30 the Candlelight Action group filed a complaint against Cho alleging election interference. [19] [14]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "뉴시스",
+            "en": "Newsis"
+          },
+          "title": {
+            "ko": "이재명 사건 파기환송부터 조희대 탄핵안 가결까지",
+            "en": "Chronology from Lee’s case to Cho’s impeachment"
+          },
+          "url": "https://www.newsis.com/view/NISX20261210_0003903349",
+          "publishedAt": "2026-12-10",
+          "kind": "article"
+        }
+      ]
     }
   ],
   "sectionHeadings": {
@@ -917,6 +1338,82 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "en": "Yonhap · Early impeachment calls"
       },
       "url": "https://www.yna.co.kr/view/AKR20250502066051001"
+    }
+  ],
+  "displayMode": "layered",
+  "snapshot": {
+    "conclusion": {
+      "ko": "국회 탄핵소추로 조희대 대법원장의 직무가 정지됐습니다. 파면 여부는 헌법재판소가 심리하고 있으며, 국회의 소추와 헌재의 최종 결정은 별개입니다.",
+      "en": "The Assembly’s impeachment suspended Chief Justice Cho’s duties. The Constitutional Court is considering whether to remove him; impeachment and the court’s final decision are separate steps."
+    },
+    "keyFacts": [
+      {
+        "ko": "2026년 12월 10일 국회가 찬성 169표로 탄핵소추안을 가결했습니다.",
+        "en": "The Assembly impeached Cho on December 10, 2026, with 169 votes in favor."
+      },
+      {
+        "ko": "의결서 송달로 직무가 정지됐고 천대엽 대법관이 권한을 대행합니다.",
+        "en": "Service of the resolution suspended his duties; Justice Cheon Dae-yeop is acting chief justice."
+      },
+      {
+        "ko": "12월 21일 답변서 제출 기한과 29일 첫 변론준비기일이 예정돼 있습니다.",
+        "en": "A response was due December 21, with the first preparatory hearing set for December 29."
+      }
+    ],
+    "tracking": [
+      {
+        "ko": "국회가 여섯 가지 소추 사유의 위법과 중대성을 어떤 증거로 입증하는가",
+        "en": "What evidence the Assembly presents for illegality and seriousness across its six grounds"
+      },
+      {
+        "ko": "조 대법원장이 재판 일정과 소추 사유에 대해 어떻게 답변하는가",
+        "en": "How Cho answers the allegations and explains the trial schedules"
+      },
+      {
+        "ko": "헌재가 절차를 어떻게 진행하고 사법부 독립과 국회의 탄핵소추권을 어떻게 판단하는가",
+        "en": "How the Constitutional Court handles the case and weighs judicial independence and impeachment powers"
+      }
+    ]
+  },
+  "keyChanges": [
+    {
+      "date": "2026-12-14",
+      "text": {
+        "ko": "헌재가 첫 변론준비기일을 12월 29일로 정했고 조 대법원장 측은 대리인단을 선임했습니다.",
+        "en": "The court set December 29 for the first preparatory hearing, and Cho appointed his legal team."
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "text": {
+        "ko": "국회가 탄핵소추안을 가결했고, 의결서 송달로 대법원장의 직무가 정지됐습니다.",
+        "en": "The Assembly passed impeachment; service of the resolution suspended the chief justice’s duties."
+      }
+    },
+    {
+      "date": "2026-11-20",
+      "text": {
+        "ko": "민주당이 한덕수 전 총리 판결 다음 날 대법원장 탄핵을 당론으로 채택했습니다.",
+        "en": "Democrats adopted impeachment as party policy the day after the Supreme Court’s judgment in Han Duck-soo’s case."
+      }
+    }
+  ],
+  "relatedContents": [
+    {
+      "href": "/briefings/judicial-independence-and-impeachment",
+      "label": {
+        "ko": "관련 브리핑",
+        "en": "Related briefing"
+      },
+      "title": {
+        "ko": "대법원장도 국회 눈치를 보면, 시민은 누구에게 재판받나",
+        "en": "If the chief justice looks to Parliament, who will hear a citizen’s case?"
+      },
+      "summary": {
+        "ko": "양승태 전 대법원장 사건부터 조희대 탄핵까지 사법부 독립의 의미를 시민의 자리에서 살폈습니다.",
+        "en": "From the Yang Sung-tae case to Cho’s impeachment, the briefing examines judicial independence from a citizen’s perspective."
+      },
+      "date": "2026-12-10"
     }
   ]
 };
