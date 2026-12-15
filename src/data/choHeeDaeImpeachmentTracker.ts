@@ -185,7 +185,16 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
           },
           "url": "https://www.khan.co.kr/article/202612111704001",
           "publishedAt": "2026-12-11",
-          "kind": "article"
+          "kind": "article",
+          "thumbnailSrc": "/images/monitoring/supreme-court-renomination-tracker-2026-v2.webp",
+          "thumbnailAlt": {
+            "ko": "사법부를 상징하는 빈 의자와 법원 복도",
+            "en": "Empty chairs and a courthouse corridor symbolizing the judiciary"
+          },
+          "thumbnailCredit": {
+            "ko": "관련 이미지 · AI 이미지",
+            "en": "Related image · AI image"
+          }
         }
       ]
     },
@@ -400,7 +409,16 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
           },
           "url": "https://www.news1.kr/politics/assembly/6333585",
           "publishedAt": "2026-10-27",
-          "kind": "article"
+          "kind": "article",
+          "thumbnailSrc": "/images/columns/chief-justice-impeachment-and-limits-on-power/hero.webp",
+          "thumbnailAlt": {
+            "ko": "국회의사당 앞에서 기울어진 법의 저울",
+            "en": "A tilted scale of justice before the National Assembly"
+          },
+          "thumbnailCredit": {
+            "ko": "관련 이미지 · AI 이미지",
+            "en": "Related image · AI image"
+          }
         }
       ]
     },
