@@ -37,7 +37,8 @@ try {
       assert(feed.some(x=>x.to===path),'Published tax content must remain in complete civic candidates');
     const freshness=new Map(getLatestArticles(language,bills,new Set(),Number.MAX_SAFE_INTEGER).map(x=>[x.path,x.latestDate]));
     const before=html.slice(0,html.indexOf('<section'+watch));
-    const excluded=new Set([...links(before),...links(briefings||''),...links(columns||''),
+    const chapters=[...before.matchAll(/data-home-chapter="([^"]+)"/g)].map(match=>canonical(match[1]));
+    const excluded=new Set([...chapters,...links(before),...links(briefings||''),...links(columns||''),
       ...legislativeCommentaries.map(x=>`/monitoring/legislation/commentary/${x.slug}`),
       ...linkedLegislativeColumnCommentaries.map(x=>x.href),
     ]);

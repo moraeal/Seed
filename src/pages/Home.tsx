@@ -279,6 +279,20 @@ export default function Home() {
     : [];
   for (const card of newsTrackingCards) placedPaths.add(canonicalHomePath(card.to));
 
+  // A series links to its index, but its headline and image promote one article.
+  // Claim that chapter once, before Civic Watch fills its slots and before the
+  // carousel renders any off-screen copies of the same card.
+  const seriesCards = editorialSeries.map((item) => {
+    const [chapter] = claimHomeStories(
+      [...item.chapters].sort((a, b) => b.date.localeCompare(a.date) || b.sequence - a.sequence),
+      (entry) => entry.path,
+      placedPaths,
+      1,
+      canonicalHomePath,
+    );
+    return { item, chapter };
+  });
+
   const recentCivicWatchItems = selectLatestCivicWatchItems(
     getCivicWatchFeed(language, legislativeBills).map((item) => ({
       ...item,
@@ -554,12 +568,9 @@ export default function Home() {
           </div>
           <StoryCarousel key={editorialSeries.map((item) => item.slug).join("|")} count={editorialSeries.length} ko={ko} label={ko ? "기획연재 목록" : "Editorial series"}>
             {(index, visible) => {
-              const item = editorialSeries[index];
-              const chapter = placedPaths.has(canonicalHomePath(item.latest.path))
-                ? [...item.chapters].reverse().find((entry) => !placedPaths.has(canonicalHomePath(entry.path)))
-                : item.latest;
+              const { item, chapter } = seriesCards[index];
               return (
-              <Link key={item.slug} to={"/series/" + item.slug} tabIndex={visible ? 0 : -1} className="group flex h-full min-w-0 flex-col overflow-hidden border border-green-deep/15 bg-white transition-colors hover:border-green-deep/35">
+              <Link key={item.slug} to={"/series/" + item.slug} data-home-chapter={chapter?.path} tabIndex={visible ? 0 : -1} className="group flex h-full min-w-0 flex-col overflow-hidden border border-green-deep/15 bg-white transition-colors hover:border-green-deep/35">
                 {chapter && (
                   <div className="overflow-hidden bg-green-pale">
                     <SafeImage src={chapter.image.src} alt={chapter.image.alt} loading="lazy" className="aspect-video w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" />

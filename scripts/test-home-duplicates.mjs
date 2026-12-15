@@ -236,6 +236,18 @@ try {
     assert(seriesSection && seriesSection[0].includes('href="/series/'),
       `${route}: editorial series navigation must remain available`);
 
+    const previews = new Map();
+    for (const [tag, href] of seriesSection[0].matchAll(/<a\b[^>]*href="([^"]*\/series\/[^"]+)"[^>]*>/g)) {
+      const chapter = tag.match(/data-home-chapter="([^"]+)"/)?.[1];
+      if (!chapter) continue;
+      const path = canonicalHomePath(chapter);
+      assert(serializedPaths.has(path), `${route}: unknown chapter on ${href}: ${path}`);
+      assert(!previews.has(path) || previews.get(path) === href,
+        `${route}: different series cards promote ${path}`);
+      previews.set(path, href);
+    }
+    assert(previews.size > 0, `${route}: expected series cards with chapter identities`);
+
     const civicSection = sections.find((section) => section[0].includes('id="recent-civic-watch-title"'));
     assert(civicSection, `${route}: civic-watch desk must exist`);
     const commentaryLinks = [...civicSection[0].matchAll(/<a\b[^>]*href="[^"]*\/monitoring\/legislation\/commentary\/[^"/]+"[^>]*>[\s\S]*?<\/a>/g)];
@@ -249,8 +261,8 @@ try {
         `${route}: legislative commentary must not appear as a monitoring record`);
     }
 
-    const seen = new Map();
-    let checked = 0;
+    const seen = new Map([...previews.keys()].map(path => [path, "editorial series"]));
+    let checked = seen.size;
     for (const [sectionIndex, match] of sections.entries()) {
       const articleLinks = [...match[0].matchAll(/<a\b[^>]*href="([^"]+)"/g)]
         .map((entry) => canonicalHomePath(entry[1])).filter(isArticle);
