@@ -280,4 +280,92 @@ export const democracyMeritBillTracker: PublicInterestWatchCase = {
     { label: { ko: "국가보훈부 · 민주유공자법 국회 통과 (2026.11.20)", en: "Ministry of Patriots and Veterans Affairs · Assembly passage (Nov. 20, 2026)" }, url: "https://www.korea.kr/news/policyNewsView.do?newsId=148976190" },
     { label: { ko: "연합뉴스 · 본회의 표결 결과 (2026.11.20)", en: "Yonhap · Floor vote (Nov. 20, 2026)" }, url: "https://www.yna.co.kr/view/AKR20261120121451001" },
   ],
+  narrativeOverview: {
+  "title": {
+    "ko": "한눈에 읽는 사건의 흐름",
+    "en": "The story from the beginning"
+  },
+  "sections": [
+    {
+      "heading": {
+        "ko": "① 오랫동안 되풀이된 예우 입법",
+        "en": "1. A long-running effort to recognize democracy activists"
+      },
+      "paragraphs": [
+        {
+          "ko": "민주화운동으로 희생된 사람과 가족을 국가가 어떻게 예우할 것인가. 이 질문은 새롭지 않습니다. 2000년 민주유공자 예우법안이 발의됐지만 당시 국회는 적용 범위를 5·18 관련자로 좁혀 법을 마련했습니다. 이후 다른 민주화운동 관련자를 위한 법안도 여러 국회에서 발의됐습니다. [15]",
+          "en": "How should the state recognize people harmed during the struggle for democracy and their families? The question is not new. A bill was introduced in 2000, but the law passed at the time was limited to the May 18 Gwangju uprising. Later assemblies considered proposals covering other democracy movements. [15]"
+        },
+        {
+          "ko": "2020년 우원식 의원안에는 의료·양로 지원과 함께 유공자 및 가족의 교육·취업 지원이 담겼습니다. 2021년 설훈 의원이 낸 별도 법안은 지원 범위를 둘러싼 논란 끝에 철회됐습니다. 피해자에 대한 예우와 가족에게 적용되는 혜택의 범위가 함께 쟁점으로 떠오른 것입니다. [12] [13]",
+          "en": "A 2020 proposal by Woo Won-shik included medical and elder care as well as education and employment assistance for honorees and their families. Sul Hoon withdrew a separate bill in 2021 after controversy over its benefits. Recognition of victims and the scope of benefits for relatives became intertwined issues. [12] [13]"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "ko": "② 2024년 국회 통과 뒤 거부권과 폐기",
+        "en": "2. Passage, presidential veto and a fresh start"
+      },
+      "paragraphs": [
+        {
+          "ko": "2022년 전재수 의원 등은 유신 반대 운동, 6월 민주항쟁, 부마민주항쟁 관련 희생자와 유족의 예우를 위한 법안을 냈습니다. 2024년 5월 28일 국회는 정무위원회 대안을 가결했습니다. [14] [10]",
+          "en": "In 2022 Jeon Jae-su and colleagues introduced a bill to recognize victims and surviving families from movements including opposition to the Yushin system, the June Democratic Uprising and the Busan–Masan protests. On May 28, 2024, the Assembly passed a committee substitute. [14] [10]"
+        },
+        {
+          "ko": "그러나 이튿날 윤석열 당시 대통령이 재의를 요구했고, 21대 국회는 다시 표결하지 못한 채 임기를 마쳤습니다. 법안은 폐기됐습니다. 22대 국회가 시작된 뒤 전재수 의원 등은 2024년 6월 법안을 다시 발의했습니다. [11] [8]",
+          "en": "The following day, then-President Yoon Suk Yeol returned the bill for reconsideration. The 21st Assembly’s term expired without another vote, so the bill lapsed. After the new Assembly convened, Jeon and colleagues reintroduced it in June 2024. [11] [8]"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "ko": "③ 신속처리와 본회의 가결",
+        "en": "3. Fast-tracking and the Assembly vote"
+      },
+      "paragraphs": [
+        {
+          "ko": "국회는 2025년 9월 이 법안을 신속처리안건으로 지정했습니다. 이 과정에서 투표수와 명패 수가 한 표 차이가 나자 국민의힘이 항의했습니다. 국회의장은 결과에 영향이 없다며 개표를 진행했습니다. [7]",
+          "en": "In September 2025, the Assembly placed the bill on the fast track. The People Power Party protested when the number of ballots exceeded the number of lawmakers’ nameplates by one. The speaker proceeded with the count, saying the discrepancy would not change the result. [7]"
+        },
+        {
+          "ko": "2026년 3월 법사위가 수정안을 의결할 당시 보훈부는 적용 예상 인원을 635명이라고 설명했습니다. 법안은 11월 19일 본회의에 상정됐고 국민의힘은 무제한토론을 시작했습니다. 다음 날 국회는 토론을 종결하고 재석 178명 전원 찬성으로 가결했습니다. 국민의힘은 표결에 참여하지 않았습니다. [3] [4] [19] [20]",
+          "en": "When the judiciary committee approved an amended bill in March 2026, the veterans ministry estimated that 635 people could be eligible. The bill reached the floor on November 19 and the People Power Party began a filibuster. The next day, after debate ended, all 178 lawmakers present voted for passage; the People Power Party did not participate. [3] [4] [19] [20]"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "ko": "④ 누가 인정받고 자녀에게 어떤 영향이 있나",
+        "en": "4. Who qualifies, and what could the law mean for children?"
+      },
+      "paragraphs": [
+        {
+          "ko": "보훈부의 635명은 유공자 본인에 대한 예상치이지, 등록이 확정된 인원이나 가족을 포함한 전체 수혜자 수가 아닙니다. 신청과 심사를 거쳐 등록 여부가 결정됩니다. 현행 보상법 등에 따라 이미 관련자로 인정된 사람 중 사망·행방불명자와 일정한 장해등급을 받은 부상자가 심사 대상입니다. [3] [6]",
+          "en": "The ministry’s figure of 635 estimates potential honorees themselves. It is neither a count of approved registrations nor a total including family members. Registration follows an application and review. Eligible cases concern people already recognized under relevant compensation laws who died, went missing or sustained an injury with a formal disability rating. [3] [6]"
+        },
+        {
+          "ko": "대입 논란은 한 단계 더 따져야 합니다. 본회의에 상정된 안에는 교육비나 취업을 직접 지원하는 조항이 없지만, 기존 대학 사회통합전형과 연결될 가능성이 제기됐습니다. 실제 지원 자격은 정부의 해석과 보훈관서의 증명서 발급 기준, 대학별 모집요강을 확인해야 합니다. 가능성과 확정된 혜택을 구분해야 합니다. [6] [16] [17] [18]",
+          "en": "The admissions question requires a further distinction. The bill brought to the floor contained no direct education or employment assistance, but a possible connection with existing university social-integration admissions has been raised. Actual eligibility depends on official interpretation, veterans-office certification and each university’s admissions guide. A possibility is not an established entitlement. [6] [16] [17] [18]"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "ko": "⑤ 앞으로 확인할 것",
+        "en": "5. What remains to be checked"
+      },
+      "paragraphs": [
+        {
+          "ko": "민주화를 위해 희생한 시민을 기억하고 필요한 치료와 돌봄을 제공하는 일은 중요합니다. 동시에 누가 어떤 기준으로 인정받는지, 이의를 어떻게 제기할 수 있는지, 지원이 가족에게 어디까지 이어지는지도 시민에게 분명히 설명해야 합니다.",
+          "en": "Remembering those who sacrificed for democracy and providing needed care matter. The public also deserves a clear explanation of who qualifies, how decisions can be challenged and how far benefits extend to family members."
+        },
+        {
+          "ko": "씨앗의 소리는 공포와 시행일, 시행령과 심사 기준, 실제 등록 결과를 계속 확인하겠습니다. 대입 전형에 대해서도 교육부·보훈부의 해석과 대학 모집요강이 어떻게 정해지는지 따로 추적하겠습니다. 위 경과는 기존 기사에 반영된 2026년 11월 24일 기준 기록입니다.",
+          "en": "SEED Voice will follow promulgation, the effective date, implementing rules, review criteria and actual registration outcomes, as well as official interpretations and university admissions guides. This account reflects the tracker’s record as updated on November 24, 2026."
+        }
+      ]
+    }
+  ]
+}
 };
