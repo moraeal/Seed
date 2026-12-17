@@ -1,3 +1,4 @@
+import { politicalSatireEnglish } from "../politicalSatireBriefing";
 import { judicialIndependenceEnglish } from "../judicialIndependence";
 import { foreignPaymentsDecemberEnglish } from "../foreignPaymentsDecember";
 import { sportsDealersDecemberEnglish } from "../sportsDealersDecember";
@@ -43,6 +44,7 @@ import { youthRentCredit2026Translation } from "./youthRentCredit2026";
 import { farmlandRetirementTranslation } from "./briefingFarmlandRetirement";
 
 export const briefingTranslations: Record<string, BriefingTranslation> = {
+  "political-satire-and-online-ridicule-bill": politicalSatireEnglish,
   "judicial-independence-and-impeachment": judicialIndependenceEnglish,
   "foreign-exchange-payments-december-2026": foreignPaymentsDecemberEnglish,
   "sports-goods-dealer-contract-renewal-2026": sportsDealersDecemberEnglish,
