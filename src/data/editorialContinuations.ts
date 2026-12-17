@@ -569,6 +569,22 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
     "listLabel": "More articles"
   }
 },
+  "briefing:presidential-trials-withdrawal-of-charges": {
+    ko: {
+      href: "/briefings/judicial-independence-and-impeachment",
+      title: "대법원장도 국회 눈치를 보면, 시민은 누구에게 재판받나",
+      relationship: "재판과 정치권력",
+      reason: "국회가 판결을 문제 삼아 법관의 거취를 결정하려 할 때, 국가를 상대로 재판을 청한 시민에게 어떤 일이 생기는지 살펴봅니다.",
+      listHref: "/briefings", listLabel: "브리핑 전체 보기",
+    },
+    en: {
+      href: "/briefings/judicial-independence-and-impeachment",
+      title: "If the chief justice looks to Parliament, who will hear a citizen’s case?",
+      relationship: "Judicial independence",
+      reason: "What happens to citizens challenging the state when legislators can threaten a judge’s position over a ruling?",
+      listHref: "/briefings", listLabel: "All briefings",
+    },
+  },
   "briefing:political-satire-and-online-ridicule-bill": {
     ko: {
       href: "/columns/press-freedom-and-government-advertising",
