@@ -467,6 +467,10 @@ const realEstateCitizenFreedomContinuation: Record<Language, EditorialContinuati
 };
 
 const novemberReadingLinks: Record<string, Record<Language, EditorialContinuation>> = {
+  "column:citizens-who-defended-parliament-say-stop": {
+    ko: { href: "/columns/press-freedom-and-government-advertising", title: "대법원장을 멈춰 세웠다. 다음은 언론이다", relationship: "함께 읽기", reason: "정부광고를 끊을 권한이 지역 언론의 취재에 어떤 영향을 미칠지 살펴봅니다.", listHref: "/columns", listLabel: "칼럼 전체 보기" },
+    en: { href: "/columns/press-freedom-and-government-advertising", title: "The Chief Justice Has Been Suspended. The Press Is Next.", relationship: "Related reading", reason: "How the power to withhold government advertising could affect local reporting.", listHref: "/columns", listLabel: "All columns" },
+  },
   "column:press-freedom-and-government-advertising": {
     ko: {
       href: "/columns/all-citizens-are-equal-democratic-citizens", title: "모든 시민은 평등하다. ‘민주시민’은 더 평등하다",
