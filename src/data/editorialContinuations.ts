@@ -569,6 +569,22 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
     "listLabel": "More articles"
   }
 },
+  "briefing:political-satire-and-online-ridicule-bill": {
+    ko: {
+      href: "/columns/press-freedom-and-government-advertising",
+      title: "대법원장을 멈춰 세웠다. 다음은 언론이다",
+      relationship: "표현의 자유와 언론",
+      reason: "정부 광고가 끊길 수 있다는 걱정이 지역 언론의 취재와 보도에 어떤 영향을 줄지 살펴봅니다.",
+      listHref: "/briefings", listLabel: "브리핑 전체 보기",
+    },
+    en: {
+      href: "/columns/press-freedom-and-government-advertising",
+      title: "The Chief Justice Has Been Suspended. The Press Is Next.",
+      relationship: "Freedom of the press",
+      reason: "How might the prospect of losing government advertising affect the stories local journalists pursue?",
+      listHref: "/briefings", listLabel: "All briefings",
+    },
+  },
   "briefing:judicial-independence-and-impeachment": {
   "ko": {
     "href": "/columns/chief-justice-impeachment-and-limits-on-power",
