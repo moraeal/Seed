@@ -5,6 +5,7 @@ import { hotIssueColumnTrackerSlugs } from "./columns";
 // remain their own topics, so broad categories do not hide unrelated work.
 const homeTopicGroups: Record<string, string[]> = {
   "chief-justice-impeachment": [
+  "/columns/answer-the-students-voices",
   "/columns/citizens-who-defended-parliament-say-stop",
   "/monitoring/cho-hee-dae-impeachment-tracker-2026", "/columns/all-citizens-are-equal-democratic-citizens", "/columns/kim-min-seok-586-and-judicial-independence", "/briefings/judicial-independence-and-impeachment", "/columns/chief-justice-impeachment-and-limits-on-power", "/columns/impeachment-and-the-constitutional-court"],
   "inheritance-tax-and-private-shares": ["/columns/nexon-inheritance-tax-family-home", "/columns/inheritance-tax-korea-discount"],

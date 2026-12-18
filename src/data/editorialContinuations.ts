@@ -467,6 +467,10 @@ const realEstateCitizenFreedomContinuation: Record<Language, EditorialContinuati
 };
 
 const novemberReadingLinks: Record<string, Record<Language, EditorialContinuation>> = {
+  "column:answer-the-students-voices": {
+    ko: { href: "/columns/citizens-who-defended-parliament-say-stop", title: "그날 국회를 지킨 시민이 오늘 국회에 멈추라 한다", relationship: "함께 읽기", reason: "비상계엄에 맞섰던 학생들이 이번에는 왜 국회 앞에서 사법부의 독립을 요구했을까.", listHref: "/columns", listLabel: "칼럼 전체 보기" },
+    en: { href: "/columns/citizens-who-defended-parliament-say-stop", title: "The Citizens Who Defended Parliament Are Telling It to Stop", relationship: "Related reading", reason: "Why students who opposed martial law are now challenging parliament over judicial independence.", listHref: "/columns", listLabel: "All columns" },
+  },
   "column:citizens-who-defended-parliament-say-stop": {
     ko: { href: "/columns/press-freedom-and-government-advertising", title: "대법원장을 멈춰 세웠다. 다음은 언론이다", relationship: "함께 읽기", reason: "정부광고를 끊을 권한이 지역 언론의 취재에 어떤 영향을 미칠지 살펴봅니다.", listHref: "/columns", listLabel: "칼럼 전체 보기" },
     en: { href: "/columns/press-freedom-and-government-advertising", title: "The Chief Justice Has Been Suspended. The Press Is Next.", relationship: "Related reading", reason: "How the power to withhold government advertising could affect local reporting.", listHref: "/columns", listLabel: "All columns" },
