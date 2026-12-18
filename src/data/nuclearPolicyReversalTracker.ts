@@ -15,19 +15,19 @@ export const nuclearPolicyReversalTracker: PublicInterestWatchCase = {
     en: "From a Nuclear Phase-Down to New Reactor Construction",
   },
   "summary": {
-    "ko": "2017년 신규 원전 백지화에서 2026년 신규 건설 추진까지 정책이 바뀐 과정을 기록합니다. 11월 25일 공개토론회는 원전 확대 측 전문위원 3명이 불참해 설명회로 열렸습니다. 시민참여단이 어떤 근거를 전달받고 그 판단이 제12차 전력수급기본계획에 어떻게 반영되는지 추적합니다.",
-    "en": "This tracker follows the shift from cancelling reactor plans in 2017 to pursuing new construction in 2026. The November 25 debate became a briefing after three expansion advocates suspended participation. We follow what evidence citizens receive and how their deliberation shapes the 12th electricity plan."
+    "ko": "2017년 신규 원전 백지화에서 2026년 신규 건설 추진까지 정책 변화를 기록합니다. 12월 17일 공론화위원회는 2040년 전력수요 전망에 따라 서로 다른 원전 발전량 비중을 권고했습니다. 정부의 제12차 전력수급기본계획 반영과 실제 건설 결정을 추적합니다.",
+    "en": "This tracker follows the shift from cancelling reactor plans in 2017 to pursuing new construction in 2026. On December 17 the deliberation committee recommended different nuclear generation shares depending on projected 2040 demand. We track the government’s response in the 12th electricity plan and any actual construction decisions."
   },
   "status": {
-    "ko": "11월 25일 공개설명회 개최 · 12월 시민 숙의 예정",
-    "en": "November 25 briefing held · Citizens’ deliberation scheduled for December"
+    "ko": "12월 17일 시민 숙의 권고안 제출 · 정부 계획 반영 대기",
+    "en": "December 17 recommendations submitted · Government response pending"
   },
   openedAt: "2017-10-24",
   publishedAt: "2026-09-16",
-  updatedAt: "2026-11-26",
+  updatedAt: "2026-12-18",
   "nextCheck": {
-    "ko": "시민참여단에 전달되는 숙의자료집에서 양측의 주장과 근거를 확인합니다. 12월 11~13일 숙의토론 개최 여부, 권고안 공개와 제12차 전력수급기본계획 반영 여부를 차례로 확인합니다.",
-    "en": "Review the evidence from both sides in the citizens’ briefing book, then check whether the December 11–13 deliberation takes place, the recommendations are published and the 12th electricity plan reflects them."
+    "ko": "정부가 권고안과 소수의견을 제12차 전력수급기본계획에 어떻게 반영하는지, 수요 전망과 신규 건설 결정이 어떻게 확정되는지 확인합니다.",
+    "en": "Check how the government addresses the recommendations and minority views in the 12th electricity plan, and how demand forecasts and construction decisions are finalized."
   },
   heroImage: {
     src: "images/monitoring/nuclear-policy-reversal-tracker-hero.webp",
@@ -53,6 +53,8 @@ export const nuclearPolicyReversalTracker: PublicInterestWatchCase = {
     en: "The previous administration finalized the two large reactors in the 11th electricity plan. The current administration's reversal lies in retaining that plan after review and then moving toward possible additional reactors on the basis of industrial demand. Semiconductor investment plans were negotiated with companies, while the HMM case drew allegations of forced relocation after the government announced the destination first.",
   },
   keyChanges: [
+    { date: "2026-12-17", text: { ko: "공론화위원회, 2040년 전력수요별 원전 비중 권고", en: "Committee recommends 2040 nuclear shares for different demand scenarios" } },
+    { date: "2026-12-15", text: { ko: "12월 11~13일 시민 숙의토론 자료 공개", en: "Materials from December 11–13 deliberation released" } },
     {
       "date": "2026-11-25",
       "text": {
@@ -132,6 +134,21 @@ export const nuclearPolicyReversalTracker: PublicInterestWatchCase = {
     },
   ],
   timeline: [
+    {
+      date: "2026-12-17",
+      title: { ko: "공론화위원회, 전력수요별 원전 비중 권고안 제출", en: "Committee submits nuclear-share recommendations by demand scenario" },
+      description: { ko: "공론화위원회는 시민참여단 319명의 숙의를 바탕으로 기후에너지환경부에 권고안을 제출했습니다. 2040년 전력수요가 750TWh 이상으로 전망되면 원전 발전량 비중을 30% 이상 50% 미만으로, 750TWh 미만이면 30% 이상 40% 미만을 중심으로 하되 30% 미만도 고려하라고 권고했습니다. 권고는 확정된 전력계획이나 신규 원전 건설 결정이 아닙니다.", en: "The committee submitted recommendations to the climate and energy ministry following deliberations by 319 citizens. For projected 2040 demand of at least 750 TWh, it recommended a nuclear generation share of at least 30% and under 50%. Below 750 TWh, it recommended centering the plan on 30% to under 40% while also considering a share below 30%. The recommendation is not a finalized electricity plan or a decision to build reactors." },
+      status: "confirmed",
+      sources: [{ kind: "document", publisher: { ko: "기후에너지환경부·원전 공론화위원회", en: "Climate and Energy Ministry · Nuclear Public Deliberation Committee" }, title: { ko: "전력수급기본계획을 위한 원전 공론화 결과", en: "Results of the nuclear public deliberation" }, url: "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794223", publishedAt: "2026-12-17" }]
+    },
+    {
+      date: "2026-12-15",
+      title: { ko: "시민 숙의토론회 자료 공개", en: "Citizens’ deliberation materials released" },
+      description: { ko: "공론화위원회는 12월 11~13일 열린 시민참여단 숙의토론회에서 사용한 생활안내서와 의제별 발표자료를 공개했습니다.", en: "The committee released the participant guide and presentations used at the December 11–13 citizens’ deliberation." },
+      status: "confirmed",
+      sources: [{ kind: "document", publisher: { ko: "원전 공론화위원회", en: "Nuclear Public Deliberation Committee" }, title: { ko: "시민참여단 숙의토론회 발표자료", en: "Citizens’ deliberation presentations" }, url: "https://nppd.go.kr/sub/board/material/13", publishedAt: "2026-12-15" }]
+    },
+
     {
       "date": "2026-11-25",
       "title": {
