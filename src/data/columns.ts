@@ -212,8 +212,14 @@ export const isHotIssueColumn = (slug: string) => hotIssueColumnSlugs.has(slug);
 
 export const getColumn = (slug: string) => columns.find((column) => column.slug === slug);
 
+// Series-only chapters stay available through their series, direct routes, and search,
+// but do not enter the columns desk or homepage feature/archive candidates.
+const seriesOnlyColumnSlugs = new Set([
+  civicEducationFreeThought.slug,
+]);
+
 export const getColumnsNewestFirst = () => columns
-  .filter((column) => !isHotIssueColumn(column.slug) && !publicInterestColumnSlugs.has(column.slug))
+  .filter((column) => !isHotIssueColumn(column.slug) && !publicInterestColumnSlugs.has(column.slug) && !seriesOnlyColumnSlugs.has(column.slug))
   .sort((a, b) => b.date.localeCompare(a.date) || b.issue - a.issue);
 
 export const getHotIssueColumnsNewestFirst = () => columns
