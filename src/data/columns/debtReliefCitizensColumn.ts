@@ -9,15 +9,15 @@ export const debtReliefCitizensColumn: SeedColumn = {
   "topicIds": [
     "tax-finance"
   ],
-  "title": "빚은 탕감하고 돈은 나눠주고, 책임지는 시민은 어디에 서나",
-  "subtitle": "코인 투자 빚 논란이 던진 질문, 재기를 돕는 국가와 책임을 지우는 정치",
+  "title": "빚 권하는 사회, 돈 뿌리는 사회",
+  "subtitle": "탕감과 지원금의 정치 앞에서 성실하게 살아온 시민의 책임은 어디에 서나",
   "author": "작은씨앗",
   "summary": "코인 투자 빚 탕감 논란은 성실하게 갚는 시민에게 어떤 기준을 적용하는지 묻는다. 회생과 정부 채권 소각을 구분하고, 지원의 재원과 시민의 자립을 살펴본다.",
   "displayInlineImage": false,
   "heroImage": {
-    "src": "images/columns/debt-relief-responsible-citizens-2026/hero.webp",
-    "alt": "가게를 마친 자영업자가 상환 서류를 살피고 옆 탁자에 시장 그래프가 표시된 휴대전화가 놓인 장면",
-    "caption": "매달 책임을 다하려 애쓰는 시민은 정책 앞에서 어떤 대우를 받는가.",
+    "src": "images/columns/debt-relief-responsible-citizens-2026/hero-v2.webp",
+    "alt": "코인 가격이 하락하는 화면 앞에 쌓인 도박 칩과 채무 탕감 도장, 상환 고지서를 대비한 상징 이미지",
+    "caption": "고위험 투자와 채무 감면 앞에서 성실하게 갚아온 시민은 어떤 대우를 받는가.",
     "credit": "AI 이미지",
     "sourceUrl": ""
   },
@@ -53,7 +53,8 @@ export const debtReliefCitizensColumn: SeedColumn = {
       "paragraphs": [
         "매달 원리금을 갚는 사람이 있다. 사고 싶은 것을 미루고, 생활비를 줄이고, 때로는 다른 대출로 갈아타며 밀리지 않으려 애쓴다.",
         "그 사람 앞에 이런 소식이 놓였다. 가상화폐 투자로 2억 원대 빚을 진 사람이 개인회생을 통해 채무의 94%가량을 탕감받게 됐다는 이야기다. “성실하게 사는 사람만 바보가 되는 것 아니냐”는 반응이 나왔다.",
-        "분노에는 이유가 있다. 시민들이 묻는 것은 왜 어려운 사람을 돕느냐가 아니다. 왜 책임을 다하려 애쓴 사람보다 빚을 갚지 못한 사람에게 더 큰 혜택이 돌아가는 것처럼 보이느냐는 것이다."
+        "분노에는 이유가 있다. 시민들이 묻는 것은 왜 어려운 사람을 돕느냐가 아니다. 왜 책임을 다하려 애쓴 사람보다 빚을 갚지 못한 사람에게 더 큰 혜택이 돌아가는 것처럼 보이느냐는 것이다.",
+        "위험을 감수한 결과의 부담은 흐려지고, 정부가 돈을 나눠주는 장면만 반복된다면 어떤 생각이 남겠는가. 빚을 감당하는 책임보다 나중의 구제를 기대하게 만드는 사회, 필요한 도움보다 지급 경쟁이 앞서는 사회가 될 수 있다."
       ]
     },
     {
@@ -95,13 +96,14 @@ export const debtReliefCitizensColumn: SeedColumn = {
       ]
     },
     {
-      "title": "갚고 갈아타며 버틴 사람은 어디에 있나",
+      "title": "빚 권하는 사회에서 갚으며 버틴 사람은 어디에 있나",
       "paragraphs": [
         "씨앗의 소리는 앞서 [빚 갚고 갈아탄 22만 명 앞에서, 이재명 정부는 또 탕감인가](/news/debt-relief-repaid-borrowers-fairness-2026/)에서 코로나19 피해 소상공인 채무조정의 형평성을 짚었다.",
         "당시 기사에서 살펴본 약 22만 명은 코로나 시기 상환 유예 등을 받았던 대출을 전액 갚거나 다른 대출로 갈아탄 차주들이다. 이 숫자를 모두 자기 돈으로 빚을 완전히 갚은 사람이라고 해석할 수는 없다. 대환한 사람에게는 여전히 다른 빚이 남아 있을 수 있다.",
         "바로 그 점이 중요하다. 어떤 사람은 연체를 피하려고 더 비싼 이자를 감수했을 수 있고, 어떤 사람은 가족에게 돈을 빌렸을 수도 있다. 겉으로는 빚을 갚은 것처럼 보여도 그 시간의 부담까지 사라진 것은 아니다.",
         "같은 위기를 겪었는데 오랫동안 연체한 사람은 감면받고, 다른 빚을 내서라도 갚은 사람은 지원 대상에서 빠진다면 정부는 그 차이를 설명해야 한다. 제도마다 대상과 목적이 다르더라도 시민이 납득할 기준은 있어야 한다.",
-        "책임을 다하려는 선택이 손해가 되는 사회에서 신뢰가 자랄 수는 없다."
+        "책임을 다하려는 선택이 손해가 되는 사회에서 신뢰가 자랄 수는 없다.",
+        "이것이 빚을 권하는 사회라는 말의 뜻이다. 정부가 직접 빚을 내라고 말하지 않더라도 갚은 사람의 사정은 외면하고 연체 뒤 감면만 되풀이하면, 빌리고 버티는 편이 낫다는 잘못된 기대를 낳을 수 있다."
       ]
     },
     {
@@ -114,7 +116,7 @@ export const debtReliefCitizensColumn: SeedColumn = {
       ]
     },
     {
-      "title": "지원금이 늘수록 시민은 더 자유로워졌는가",
+      "title": "돈 뿌리는 사회, 시민은 더 자유로워졌는가",
       "paragraphs": [
         "채무 탕감 논란은 우리 정치가 시민을 대하는 방식으로도 이어진다.",
         "정부와 정치권은 어려움이 생길 때마다 지원금을 말한다. 기본소득을 약속하고, 대상을 넓히고, 더 많은 돈을 나눠주겠다고 경쟁한다. 돈을 받는 사람의 수와 지급액은 크게 발표되지만 그 돈을 어떻게 마련하고 언제까지 지속할 수 있는지는 뒷전으로 밀리기 쉽다.",
@@ -141,7 +143,7 @@ export const debtReliefCitizensColumn: SeedColumn = {
         "채무조정에서는 소득과 재산을 제대로 살피고, 고의적인 재산 은닉을 막아야 한다. 이미 성실하게 갚았거나 갚기 위해 애쓰는 사람에게도 금리 부담 완화와 신용 회복 등 실질적인 지원이 돌아가는지 살펴야 한다.",
         "정부는 채권 원금과 실제 매입액, 재정 투입액과 회수액을 구분해 공개해야 한다. 기본소득과 각종 지원금도 지급 인원만이 아니라 연간 비용, 재원, 기존 사업과의 관계, 취업과 자립에 미친 결과를 검증받아야 한다.",
         "국가가 할 일은 시민을 붙들어 두는 것이 아니다. 어려움에 빠진 시민이 다시 자기 발로 설 수 있도록 돕고, 스스로 서기 위해 애쓰는 시민의 책임이 존중받게 하는 것이다.",
-        "빚을 지운 숫자보다 더 중요한 것이 있다. 그 뒤에 책임지는 시민과 신뢰하는 사회가 남아 있는가."
+        "빚을 지운 숫자와 나눠준 돈보다 더 중요한 것이 있다. 그 뒤에 책임지는 시민과 신뢰하는 사회가 남아 있는가."
       ]
     }
   ],
@@ -175,13 +177,13 @@ export const debtReliefCitizensColumn: SeedColumn = {
 };
 
 export const debtReliefCitizensEnglish: ColumnTranslation = {
-  "title": "Debts Erased and Money Distributed: Where Does the Responsible Citizen Stand?",
-  "subtitle": "A crypto debt controversy asks how a state can support recovery without erasing responsibility",
+  "title": "A Society That Encourages Debt and Scatters Money",
+  "subtitle": "Debt relief and cash payments raise a question: who stands up for citizens who honor their obligations?",
   "author": "Small Seed",
   "summary": "A crypto debt controversy raises questions about those who struggle to pay. Court rehabilitation and government debt purchases differ, but both demand scrutiny of fairness, costs and citizens’ independence.",
   "heroImage": {
-    "alt": "A shopkeeper examines repayment documents beside a phone showing a market chart",
-    "caption": "How does policy treat citizens who strive to meet their obligations?",
+    "alt": "A symbolic scene contrasts gambling chips beside a falling crypto chart, a debt-relief stamp, and a borrower holding a repayment notice",
+    "caption": "How does policy treat those who meet their obligations when high-risk speculation is followed by debt relief?",
     "credit": "AI image"
   },
   "inlineImage": {
@@ -208,7 +210,8 @@ export const debtReliefCitizensEnglish: ColumnTranslation = {
       "paragraphs": [
         "Someone pays principal and interest every month. They put off purchases, cut living costs and sometimes refinance, trying not to fall behind.",
         "Then comes a story: a person who borrowed over 200 million won for cryptocurrency investment was said to have obtained relief from about 94% of the debt through personal rehabilitation. The reaction was immediate: are people who live responsibly the fools?",
-        "The anger has a reason. Citizens are asking why those who could not repay appear to receive more help than people who struggled to meet their obligations."
+        "The anger has a reason. Citizens are asking why those who could not repay appear to receive more help than people who struggled to meet their obligations.",
+        "If the costs of taking risks are obscured while the government repeatedly celebrates distributing money, what expectations will remain? Society risks encouraging reliance on future relief and rewarding competition over payments rather than directing help where it is needed."
       ]
     },
     {
@@ -250,13 +253,14 @@ export const debtReliefCitizensEnglish: ColumnTranslation = {
       ]
     },
     {
-      "title": "What of those who repaid or refinanced?",
+      "title": "A culture that encourages debt: what of those who repaid or refinanced?",
       "paragraphs": [
         "SEED VOICE previously examined fairness in pandemic-era small-business relief in [After 220,000 Repaid or Refinanced, Another Debt Relief Plan?](/news/debt-relief-repaid-borrowers-fairness-2026/).",
         "The approximately 220,000 borrowers discussed had repaid pandemic-era deferred loans in full or refinanced them. They cannot all be described as having paid their debts entirely from their own resources: refinancing can leave another debt outstanding.",
         "That distinction matters. One person may have accepted higher interest to avoid falling behind; another may have borrowed from family. A paid-off loan does not erase the burden of getting there.",
         "If people who remained in arrears receive reductions while those who borrowed elsewhere to pay are excluded, the government must explain why. Programs can differ in purpose and eligibility, but citizens need understandable standards.",
-        "Trust cannot thrive if trying to meet an obligation becomes the losing choice."
+        "Trust cannot thrive if trying to meet an obligation becomes the losing choice.",
+        "That is what we mean by a society that encourages debt. Even without a government telling people to borrow, repeated relief that overlooks those who paid can create the mistaken expectation that borrowing and waiting for rescue is the better choice."
       ]
     },
     {
@@ -269,7 +273,7 @@ export const debtReliefCitizensEnglish: ColumnTranslation = {
       ]
     },
     {
-      "title": "As payments grow, are citizens becoming freer?",
+      "title": "A society that scatters money: are citizens becoming freer?",
       "paragraphs": [
         "The debate over debt relief also reveals how politics treats citizens.",
         "When hardship arises, government and politicians promise payments, basic income and wider eligibility. Recipient counts and amounts receive prominent attention; financing and long-term sustainability can recede from view.",
@@ -296,7 +300,7 @@ export const debtReliefCitizensEnglish: ColumnTranslation = {
         "Debt adjustment requires sound income and asset checks and safeguards against deliberate concealment. People who have repaid or are struggling to keep paying should also have access to meaningful support, including affordable rates and credit recovery.",
         "Government should distinguish the face value of claims, actual purchase prices, public spending and recoveries. Basic income and other payments should be judged on annual costs, financing, interaction with existing programs and outcomes for work and self-reliance.",
         "The state should help people stand on their own again and ensure that the responsibility of those who strive to do so is respected.",
-        "More important than the amount of debt erased is whether responsible citizens and a trusting society remain afterward."
+        "More important than the debts erased or money distributed is whether responsible citizens and a trusting society remain afterward."
       ]
     }
   ],
