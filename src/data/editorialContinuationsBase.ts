@@ -9,6 +9,10 @@ import {
 export type { EditorialContentKind, EditorialContinuation } from "./editorialContinuationsLegacy";
 
 const extraContinuations: Record<string, { ko: EditorialContinuation; en: EditorialContinuation }> = {
+  "column:democratic-civic-education-and-free-thought-2026": {
+    ko: { href: "/columns/who-represents-civil-society-government-committee-independence-2026", title: "시민사회를 행안부 위원회에 가두지 마라", relationship: "누가 시민사회를 대표하는가 · ④편", reason: "국가가 시민사회를 관리하는 구조의 문제를 살펴본 앞선 글과 함께 읽습니다.", listHref: "/series/civil-society", listLabel: "연재 전체 보기" },
+    en: { href: "/columns/who-represents-civil-society-government-committee-independence-2026", title: "Do Not Confine Civil Society to a Government Committee", relationship: "Who Represents Civil Society? · Part 4", reason: "Read the preceding chapter on the state's attempted management of civil society.", listHref: "/series/civil-society", listLabel: "All chapters in this series" },
+  },
   "column:why-soldiers-pay-for-politicians-decisions-2026": {
     ko: { href: "/monitoring/military-academy-integration-tracker", title: "사관학교를 합치면 군은 강해지나", relationship: "사관학교 통합 뉴스트래커", reason: "통합안의 변화와 사업비 추산, 생도 설문을 날짜별로 확인합니다.", listHref: "/columns", listLabel: "칼럼 전체 보기" },
     en: { href: "/monitoring/military-academy-integration-tracker", title: "Will Merging the Service Academies Make the Military Stronger?", relationship: "Service academy tracker", reason: "Follow revisions to the integration plan, cost estimates and the cadet survey.", listHref: "/columns", listLabel: "All columns" },
