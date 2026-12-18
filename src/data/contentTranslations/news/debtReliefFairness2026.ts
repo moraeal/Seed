@@ -46,7 +46,7 @@ export const debtReliefFairness2026Translation: NewsTranslation = {
     ] },
     { title: "The same harm, different support", paragraphs: [
       "People who have genuinely lost the capacity to pay need help. The state cannot ignore the harm caused by pandemic-era business restrictions. Then answer this: why should those who faced the same harm, paid interest month after month, repaid debt or refinanced bear that loss on their own? If prolonged delinquency counts more than years spent trying to repay, who can call the result fair?",
-      "This anger is not envy. An audit of the earlier New Start Fund found that 1,994 borrowers assessed as able to repay nevertheless received KRW 84 billion in principal reductions. Inspectors also identified gaps in checking cryptoassets and unlisted shares. Before another large purchase of claims, the government should show the public precisely how the screening rules have changed.",
+      "This anger is not envy. An audit of the earlier New Start Fund found that around 1,900 borrowers assessed as able to repay nevertheless received KRW 84 billion in principal reductions. Inspectors also identified gaps in checking cryptoassets and unlisted shares. Before another large purchase of claims, the government should show the public precisely how the screening rules have changed.",
       "The government says it will offer preferential interest rates and loans to borrowers who kept paying. How can a reduction in principal and a slightly cheaper or larger loan be weighed on the same scale? Until it shows how many people actually receive how much, a promise to support reliable borrowers is not enough."
     ] },
     { title: "SEED's view", paragraphs: [

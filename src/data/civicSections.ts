@@ -108,6 +108,7 @@ export const civicLifeArticlePaths = [
   "/columns/politics-abandon-devotion-conviction-2026",
   "/briefings/retirement-pay-external-reserve-worker-small-business-2026",
   "/columns/minhoe-new-peoples-committee-civic-society-part2-2026",
+  "/columns/debt-relief-responsible-citizens-2026",
   "/columns/ai-era-basic-income-tax-vote-politics-2026",
   "/columns/china-history-sovereignty-neighbor-part4-2026",
   "/columns/atr-taxpayer-movement-06-legislative-vote-accountability",

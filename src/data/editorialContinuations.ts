@@ -1128,6 +1128,10 @@ export function hasEditorialContinuation(kind: EditorialContentKind, slug: strin
 }
 
 export function getEditorialContinuation(kind: EditorialContentKind, slug: string, language: Language): EditorialContinuation | undefined {
+  if (kind === "column" && slug === "debt-relief-responsible-citizens-2026") return language === "ko"
+    ? { href: "/news/debt-relief-repaid-borrowers-fairness-2026/", title: "빚 갚고 갈아탄 22만 명 앞에서, 이재명 정부는 또 탕감인가", relationship: "채무조정과 공정", reason: "코로나 피해를 겪으며 빚을 갚거나 대환한 시민들의 사정과 채무조정 기준을 함께 살펴봅니다.", listHref: "/columns", listLabel: "칼럼 전체 보기" }
+    : { href: "/news/debt-relief-repaid-borrowers-fairness-2026/", title: "After 220,000 Repaid or Refinanced, Another Debt Relief Plan?", relationship: "DEBT RELIEF AND FAIRNESS", reason: "Explore how relief treats borrowers who repaid or refinanced after pandemic losses.", listHref: "/columns", listLabel: "All columns" };
+
   if (kind === "column" && slug === "citizens-dilemma-06-escalator-queues") return language === "ko" ? {
     href: "/columns/citizens-dilemma-03-escalator-etiquette", title: "길을 비워주는 배려, 가만히 서 있는 사람의 안전", relationship: "시민의 딜레마 ③", reason: "에스컬레이터에서 길을 내어주는 배려와 안전하게 서 있을 권리를 함께 살펴봅니다.", listHref: "/series/citizens-dilemma", listLabel: "시민의 딜레마 전체 보기",
   } : {
