@@ -9,6 +9,10 @@ import {
 export type { EditorialContentKind, EditorialContinuation } from "./editorialContinuationsLegacy";
 
 const extraContinuations: Record<string, { ko: EditorialContinuation; en: EditorialContinuation }> = {
+  "column:neighborhood-clinics-patient-care-laboratory-reform-2026": {
+    ko: { href: "/columns/health-insurance-statistics-errors-fiscal-accountability-2026", title: "통계는 틀리고, 돈은 새고, 부담은 국민에게", relationship: "건강보험과 시민", reason: "건강보험의 지속가능성과 시민의 권리를 살펴봅니다.", listHref: "/columns", listLabel: "칼럼 전체 보기" },
+    en: { href: "/columns/health-insurance-statistics-errors-fiscal-accountability-2026", title: "Faulty Statistics, Leaking Funds, and the Burden on Citizens", relationship: "HEALTH AND CITIZENS", reason: "Explore health insurance sustainability and citizens’ rights.", listHref: "/columns", listLabel: "All columns" },
+  },
   "column:democracy-is-the-essence-of-citizenship-2026": {
     ko: { href: "/columns/democratic-civic-education-and-free-thought-2026", title: "아이들에게 민주주의를 가르친다면서, 왜 생각을 가르치려 하는가", relationship: "민주시민교육과 자유", reason: "부산과 분당의 교육 논란을 통해 시민의 자유로운 판단을 지켜야 하는 까닭을 살펴본 앞선 글입니다.", listHref: "/columns", listLabel: "칼럼 전체 보기" },
     en: { href: "/columns/democratic-civic-education-and-free-thought-2026", title: "If We Are Teaching Children Democracy, Why Tell Them What to Think?", relationship: "Civic education and freedom", reason: "Read the preceding column examining the controversies in Busan and Bundang and the importance of independent judgment.", listHref: "/columns", listLabel: "All columns" },
