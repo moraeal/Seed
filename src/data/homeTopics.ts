@@ -12,7 +12,7 @@ const homeTopicGroups: Record<string, string[]> = {
   "wages-inflation-and-tax-brackets": ["/columns/paycheck-inflation-tax-brackets-2026", "/monitoring/tax/commentary/wages-flat-tax-rises-faster-2026"],
   "military-academy-integration-tracker": ["/columns/why-soldiers-pay-for-politicians-decisions-2026"],
   "future-response-fund-2027": ["/columns/future-response-fund-debt-reserve-2026", "/columns/no-more-tax-budget-statement-2026", "/columns/jangjado-future-response-fund-no-more-tax-2026"],
-  "civic-education-and-dissent": ["/columns/democracy-is-the-essence-of-citizenship-2026", "/columns/democratic-civic-education-and-free-thought-2026", "/seed-language/partisanship-and-democratic-citizenship-2026", "/columns/teachers-neutrality-and-student-dissent-2026"],
+  "civic-education-and-dissent": ["/columns/citizens-grow-not-indoctrinated-2026", "/columns/democracy-is-the-essence-of-citizenship-2026", "/columns/democratic-civic-education-and-free-thought-2026", "/seed-language/partisanship-and-democratic-citizenship-2026", "/columns/teachers-neutrality-and-student-dissent-2026"],
   "religious-corporation-dissolution": ["/columns/courtroom-silence-church-dissolution-2026", "/columns/state-religious-freedom-dissolution-2026"],
   "research-lab-local-tax-2222992": ["/monitoring/tax/commentary/research-lab-local-tax-investment-trust-2222992", "/monitoring/legislation/bill-2222992"],
   "north-korea-peace-nuclear-threat-2026": ["/briefings/shenzhen-summit-korea-security-2026", "/seed-language/peace-security-freedom-citizens-2026", "/columns/peace-talks-north-korea-nuclear-threat-2026"],

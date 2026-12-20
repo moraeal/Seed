@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-label="고려대 학생총회 표결 결과">
+<rect width="1200" height="680" fill="#f8f7f3"/>
+<g font-family="Pretendard, Noto Sans KR, sans-serif" fill="#20262b">
+<text x="72" y="90" font-size="40" font-weight="700">고려대 학생총회 표결 결과</text>
+<text x="72" y="139" font-size="24" fill="#60666b">2026년 12월 18일 · 조희대 대법원장 탄핵소추 규탄안</text>
+<text x="72" y="236" font-size="65" font-weight="700">2,201<tspan font-size="32">명</tspan></text>
+<text x="72" y="281" font-size="25" fill="#60666b">표결 참여</text>
+<rect x="72" y="320" width="1056" height="60" rx="6" fill="#e2e5e6"/>
+<rect x="72" y="320" width="1039.2" height="60" rx="6" fill="#245c45"/>
+<rect x="1111.2" y="320" width="4.32" height="60" fill="#ad544d"/>
+<rect x="1115.52" y="320" width="12.48" height="60" fill="#8b9296"/>
+<g font-size="25" font-weight="600"><circle cx="84" cy="452" r="10" fill="#245c45"/><text x="105" y="460">찬성</text><circle cx="471" cy="452" r="10" fill="#ad544d"/><text x="492" y="460">반대</text><circle cx="817" cy="452" r="10" fill="#8b9296"/><text x="838" y="460">기권</text></g>
+<g font-size="44" font-weight="700"><text x="72" y="523">2,166명</text><text x="459" y="523">9명</text><text x="805" y="523">26명</text></g>
+<g font-size="23" fill="#60666b"><text x="72" y="566">98.4%</text><text x="459" y="566">0.4%</text><text x="805" y="566">1.2%</text></g>
+<path d="M72 600 H1128" stroke="#d4d5d2"/><text x="72" y="639" font-size="19" fill="#60666b">출처: 고대신문·연합뉴스 (2026.12.18.) · 씨앗의 소리 도표</text>
+</g></svg>
