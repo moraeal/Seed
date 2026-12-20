@@ -1,3 +1,4 @@
+import { ticketScalpingEnglish } from "../ticketScalpingBriefing";
 import { presidentialTrialsEnglish } from "../presidentialTrialsBriefing";
 import { politicalSatireEnglish } from "../politicalSatireBriefing";
 import { judicialIndependenceEnglish } from "../judicialIndependence";
@@ -45,6 +46,7 @@ import { youthRentCredit2026Translation } from "./youthRentCredit2026";
 import { farmlandRetirementTranslation } from "./briefingFarmlandRetirement";
 
 export const briefingTranslations: Record<string, BriefingTranslation> = {
+  "ticket-scalping-rules-reporting-2026": ticketScalpingEnglish,
   "presidential-trials-withdrawal-of-charges": presidentialTrialsEnglish,
   "political-satire-and-online-ridicule-bill": politicalSatireEnglish,
   "judicial-independence-and-impeachment": judicialIndependenceEnglish,
