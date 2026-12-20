@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="744" viewBox="0 0 1200 744" role="img">
+<title>Flagged does not mean recovered</title><desc>Published figures do not show how much came back from the same 1,190 cases.</desc>
+<rect width="1200" height="744" fill="#f4f6f1"/><rect width="1200" height="14" fill="#1b5240"/><g font-family="Noto Sans CJK KR,Pretendard,sans-serif">
+<text x="56" y="81" font-size="48" font-weight="700" fill="#1e342b">Flagged does not mean recovered</text>
+<text x="56" y="129" font-size="28" font-weight="400" fill="#1e342b">Published figures do not show how much came back from the same 1,190 cases.</text>
+<rect x="52" y="165" width="1096" height="150" fill="#dcece3"/>
+<text x="80" y="209" font-size="31" font-weight="700" fill="#1e342b">01  Flagged in inspections</text>
+<text x="80" y="271" font-size="38" font-weight="700" fill="#1b5240">1,190 cases · KRW 44.7bn</text>
+<line x1="567" y1="193" x2="567" y2="287" stroke="#b8cdc1"/>
+<text x="600" y="229" font-size="24" font-weight="400" fill="#1e342b">Local: 1,117 cases · KRW 28.1bn</text>
+<text x="600" y="270" font-size="24" font-weight="400" fill="#1e342b">Joint: 73 cases · KRW 16.6bn</text>
+<rect x="52" y="331" width="1096" height="150" fill="#ffffff"/>
+<text x="80" y="375" font-size="31" font-weight="700" fill="#1e342b">02  Repayment ordered</text>
+<text x="80" y="437" font-size="38" font-weight="700" fill="#1b5240">No public total verified</text>
+<line x1="567" y1="359" x2="567" y2="453" stroke="#b8cdc1"/>
+<text x="600" y="395" font-size="24" font-weight="400" fill="#1e342b">Confirm the principal in each order</text>
+<text x="600" y="436" font-size="24" font-weight="400" fill="#1e342b">Track the payment deadline and status</text>
+<rect x="52" y="497" width="1096" height="150" fill="#ffffff"/>
+<text x="80" y="541" font-size="31" font-weight="700" fill="#1e342b">03  Payment received</text>
+<text x="80" y="603" font-size="38" font-weight="700" fill="#1b5240">No public total verified</text>
+<line x1="567" y1="525" x2="567" y2="619" stroke="#b8cdc1"/>
+<text x="600" y="561" font-size="24" font-weight="400" fill="#1e342b">Count principal paid in the same cases</text>
+<text x="600" y="602" font-size="24" font-weight="400" fill="#1e342b">Report arrears and penalties separately</text>
+<text x="56" y="708" font-size="19" font-weight="400" fill="#42594e">Source: Ministry of the Interior and Safety, Dec. 17, 2026. An unverified public total does not mean zero was collected.</text>
+</g></svg>

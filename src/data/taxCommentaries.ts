@@ -1,3 +1,4 @@
+import { localSubsidyRecovery2026 } from "./localSubsidyRecovery2026";
 import { cardCreditDecember } from "./cardCreditDecember";
 import { gadeokAirportTaxpayer2026 } from "./gadeokAirportTaxpayer2026";
 import { waterLevyCommentary2026 } from "./waterLevyCommentary2026";
@@ -64,6 +65,7 @@ export type TaxCommentary = {
 };
 
 export const taxCommentaries: TaxCommentary[] = [
+  localSubsidyRecovery2026,
   cardCreditDecember,
   gadeokAirportTaxpayer2026,
   waterLevyCommentary2026,
