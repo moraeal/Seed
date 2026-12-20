@@ -120,7 +120,7 @@ export const ticketScalpingBriefing: Briefing = {
       "url": "https://www.culture.go.kr/singo/"
     },
     {
-      "label": "대한민국 정책브리핑, 개정법 관련 문답, 2026.12.20. 확인",
+      "label": "문화체육관광부·대한민국 정책브리핑, 개정법 관련 문답, 2026.8.31.",
       "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148970880"
     },
     {
@@ -259,7 +259,7 @@ export const ticketScalpingEnglish: BriefingTranslation = {
     "Korean Law Information Center · Public Performance Act, Article 4-2 (relevant amendment effective August 28, 2026)",
     "Korean Law Information Center · Amendment to the National Sports Promotion Act, effective August 28, 2026",
     "Ministry of Culture, Sports and Tourism · Online reporting center, checked December 20, 2026",
-    "Korea Policy Briefing · Q&A on the amended laws, checked December 20, 2026",
+    "Ministry of Culture, Sports and Tourism · Korea Policy Briefing, Q&A on the amended laws, August 31, 2026",
     "Yonhap News Agency · Online ticket-scalping crackdown, December 17, 2026"
   ],
   "sourceNote": "Based on statutory requirements and the police announcement. Allegations in the cases are not convictions, and the lawfulness of individual transactions depends on the particular facts. Reporting and prevention guidance is general.",

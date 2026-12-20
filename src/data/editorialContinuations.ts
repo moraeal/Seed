@@ -467,6 +467,10 @@ const realEstateCitizenFreedomContinuation: Record<Language, EditorialContinuati
 };
 
 const novemberReadingLinks: Record<string, Record<Language, EditorialContinuation>> = {
+  "briefing:ticket-scalping-rules-reporting-2026": {
+    ko: { href: "/briefings/wise-civic-life-hotel-platform-reservation-disputes-2026", title: "예약은 확정, 책임은 미정 — 숙박 피해 앞에 선 시민", relationship: "생활 속 소비자 권리", reason: "예약 화면과 실제 서비스가 다를 때 증거를 남기고 피해구제를 요청하는 방법을 함께 읽습니다.", listHref: "/briefings", listLabel: "브리핑 전체 보기" },
+    en: { href: "/briefings/wise-civic-life-hotel-platform-reservation-disputes-2026", title: "Booking Confirmed, Responsibility Unclear — When Your Room Is Missing", relationship: "Everyday consumer rights", reason: "Learn how to document a booking dispute and seek remedies when the promised service is not delivered.", listHref: "/briefings", listLabel: "All briefings" },
+  },
   "column:answer-the-students-voices": {
     ko: { href: "/columns/citizens-who-defended-parliament-say-stop", title: "그날 국회를 지킨 시민이 오늘 국회에 멈추라 한다", relationship: "함께 읽기", reason: "비상계엄에 맞섰던 학생들이 이번에는 왜 국회 앞에서 사법부의 독립을 요구했을까.", listHref: "/columns", listLabel: "칼럼 전체 보기" },
     en: { href: "/columns/citizens-who-defended-parliament-say-stop", title: "The Citizens Who Defended Parliament Are Telling It to Stop", relationship: "Related reading", reason: "Why students who opposed martial law are now challenging parliament over judicial independence.", listHref: "/columns", listLabel: "All columns" },
