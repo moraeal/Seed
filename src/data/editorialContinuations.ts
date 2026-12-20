@@ -1060,6 +1060,7 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
 };
 
 export function hasEditorialContinuation(kind: EditorialContentKind, slug: string) {
+  if (kind === "column" && slug === "citizens-grow-not-indoctrinated-2026") return true;
   if (kind === "column" && slug === "citizens-dilemma-06-escalator-queues") return true;
   if (novemberReadingLinks[`${kind}:${slug}`]) return true;
   if (kind === "column" && slug === "seed-thought-08-independent-civic-judgment") return true;
@@ -1136,6 +1137,20 @@ export function hasEditorialContinuation(kind: EditorialContentKind, slug: strin
 }
 
 export function getEditorialContinuation(kind: EditorialContentKind, slug: string, language: Language): EditorialContinuation | undefined {
+  if (kind === "column" && slug === "citizens-grow-not-indoctrinated-2026") return language === "ko" ? {
+    href: "/columns/democracy-is-the-essence-of-citizenship-2026",
+    title: "민주는 수식어가 아니라 시민의 본질이다",
+    relationship: "시민의 자유와 주체성",
+    reason: "민주시민을 별도의 자격으로 만드는 정치와 시민을 교육의 대상으로 삼는 발상의 문제를 함께 읽습니다.",
+    listHref: "/columns", listLabel: "칼럼 전체 보기",
+  } : {
+    href: "/columns/democracy-is-the-essence-of-citizenship-2026",
+    title: "Democracy Is Not an Adjective; It Is the Essence of Citizenship",
+    relationship: "CIVIC FREEDOM AND AGENCY",
+    reason: "Continue with SEED VOICE's critique of turning democratic citizenship into a separate qualification and treating citizens as objects of instruction.",
+    listHref: "/columns", listLabel: "All columns",
+  };
+
   if (kind === "column" && slug === "debt-relief-responsible-citizens-2026") return language === "ko"
     ? { href: "/news/debt-relief-repaid-borrowers-fairness-2026/", title: "빚 갚고 갈아탄 22만 명 앞에서, 이재명 정부는 또 탕감인가", relationship: "채무조정과 공정", reason: "코로나 피해를 겪으며 빚을 갚거나 대환한 시민들의 사정과 채무조정 기준을 함께 살펴봅니다.", listHref: "/columns", listLabel: "칼럼 전체 보기" }
     : { href: "/news/debt-relief-repaid-borrowers-fairness-2026/", title: "After 220,000 Repaid or Refinanced, Another Debt Relief Plan?", relationship: "DEBT RELIEF AND FAIRNESS", reason: "Explore how relief treats borrowers who repaid or refinanced after pandemic losses.", listHref: "/columns", listLabel: "All columns" };
