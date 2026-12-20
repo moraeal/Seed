@@ -9,6 +9,10 @@ import {
 export type { EditorialContentKind, EditorialContinuation } from "./editorialContinuationsLegacy";
 
 const extraContinuations: Record<string, { ko: EditorialContinuation; en: EditorialContinuation }> = {
+  "column:toward-a-police-state-2026": {
+    ko: { href: "/columns/chief-justice-impeachment-and-limits-on-power", title: "국회는 대법원장을 멈춰 세웠다. 누가 권력을 멈춰 세울 것인가", relationship: "사법독립과 권력 견제", reason: "대법원장 탄핵 사태를 통해 권력분립이 시민의 자유에 갖는 의미를 함께 살펴봅니다.", listHref: "/columns", listLabel: "칼럼 전체 보기" },
+    en: { href: "/columns/chief-justice-impeachment-and-limits-on-power", title: "Parliament Has Stopped the Chief Justice. Who Will Stop Those in Power?", relationship: "Judicial independence and checks on power", reason: "Explore what separation of powers means for citizens' freedom in the wake of the Chief Justice’s impeachment.", listHref: "/columns", listLabel: "All columns" },
+  },
   "column:neighborhood-clinics-patient-care-laboratory-reform-2026": {
     ko: { href: "/columns/health-insurance-statistics-errors-fiscal-accountability-2026", title: "통계는 틀리고, 돈은 새고, 부담은 국민에게", relationship: "건강보험과 시민", reason: "건강보험의 지속가능성과 시민의 권리를 살펴봅니다.", listHref: "/columns", listLabel: "칼럼 전체 보기" },
     en: { href: "/columns/health-insurance-statistics-errors-fiscal-accountability-2026", title: "Faulty Statistics, Leaking Funds, and the Burden on Citizens", relationship: "HEALTH AND CITIZENS", reason: "Explore health insurance sustainability and citizens’ rights.", listHref: "/columns", listLabel: "All columns" },
