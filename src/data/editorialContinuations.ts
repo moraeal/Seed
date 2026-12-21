@@ -847,6 +847,10 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
     "listLabel": "All columns"
   }
 },
+  "column:seed-thought-13-small-questions-civic-action": {
+    "ko": { "href": "/columns/seed-thought-09-between-care-services", "title": "제도 사이에 남겨진 삶을 누가 듣습니까", "relationship": "씨앗을 만든 생각", "reason": "생활 속 경험이 제도의 기준에서 빠질 때 시민이 무엇을 물을 수 있는지 살펴봅니다.", "listHref": "/series/seed-thought", "listLabel": "씨앗을 만든 생각 전체 보기" },
+    "en": { "href": "/columns/seed-thought-09-between-care-services", "title": "Who Listens to the People Who Fall Between Public Services?", "relationship": "The Ideas Behind SEED VOICE", "reason": "How citizens can ask what public services miss in everyday life.", "listHref": "/series/seed-thought", "listLabel": "The Ideas Behind SEED VOICE" }
+  },
   "column:seed-thought-09-between-care-services": {
     "ko": {
       "href": "/columns/citizens-dilemma-05-recycling-group-chat",
