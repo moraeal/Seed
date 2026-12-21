@@ -71,6 +71,7 @@ export const civicLifeArticlePaths = [
   "/columns/honam-chip-cluster-dongbok-dam-pension",
   "/columns/nexon-inheritance-tax-family-home",
   "/columns/paycheck-inflation-tax-brackets-2026",
+  "/columns/seed-thought-13-small-questions-civic-action",
   "/columns/seed-thought-09-between-care-services",
   "/columns/why-soldiers-pay-for-politicians-decisions-2026",
   "/seed-language/dependency-theory-korea-2026",
