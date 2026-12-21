@@ -467,6 +467,24 @@ const realEstateCitizenFreedomContinuation: Record<Language, EditorialContinuati
 };
 
 const novemberReadingLinks: Record<string, Record<Language, EditorialContinuation>> = {
+  "column:smart-glasses-recording-bystander-privacy-2026": {
+    "ko": {
+      "href": "/seed-language/ai-and-citizens-2026",
+      "title": "AI와 시민",
+      "relationship": "AI와 시민의 선택",
+      "reason": "기술이 내 말과 모습을 다룰 때, 시민에게 어떤 선택이 남아 있는지 이어서 살펴봅니다.",
+      "listHref": "/civic-life",
+      "listLabel": "시민생활 전체 보기"
+    },
+    "en": {
+      "href": "/seed-language/ai-and-citizens-2026",
+      "title": "AI and Citizens",
+      "relationship": "AI AND CITIZEN CHOICE",
+      "reason": "Continue with how citizens can keep the final say when a technology handles their words.",
+      "listHref": "/civic-life",
+      "listLabel": "All Civic Life articles"
+    }
+  },
   "briefing:ticket-scalping-rules-reporting-2026": {
     ko: { href: "/briefings/wise-civic-life-hotel-platform-reservation-disputes-2026", title: "예약은 확정, 책임은 미정 — 숙박 피해 앞에 선 시민", relationship: "생활 속 소비자 권리", reason: "예약 화면과 실제 서비스가 다를 때 증거를 남기고 피해구제를 요청하는 방법을 함께 읽습니다.", listHref: "/briefings", listLabel: "브리핑 전체 보기" },
     en: { href: "/briefings/wise-civic-life-hotel-platform-reservation-disputes-2026", title: "Booking Confirmed, Responsibility Unclear — When Your Room Is Missing", relationship: "Everyday consumer rights", reason: "Learn how to document a booking dispute and seek remedies when the promised service is not delivered.", listHref: "/briefings", listLabel: "All briefings" },
