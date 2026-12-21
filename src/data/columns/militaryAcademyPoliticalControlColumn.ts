@@ -43,7 +43,7 @@ export const militaryAcademyPoliticalControlColumn: SeedColumn = {
         "현행 사관학교 설치법 제5조는 육·해·공군의 사관학교장을 소속 군의 장성급 장교 가운데 해당 군 참모총장이 제청하고 국방부 장관을 거쳐 대통령이 임명하도록 했다. 새 법안은 각 군 사관학교의 법적 독립성을 없애고 국방부 장관 소속의 통합 사관학교에 총장 한 명을 둔다. 각 군 참모총장의 법률상 제청권도 사라진다. [1] [2]",
         "임명권자가 대통령이라는 사실은 전이나 지금이나 같다. 달라지는 것은 대통령이 고를 수 있는 사람의 범위와 군 내부의 전문적 판단이 인사 과정에 반영되는 방식이다. 기존 법에 있던 군 경력 요건을 없애면서 후보의 경력을 어디까지 인정할지, 추천위원회를 어떻게 구성할지까지 대통령령에 맡겼다.",
         "정부는 민간의 우수한 교육전문가를 초빙하고 총장의 정치적 중립을 확보하겠다고 한다. 교육전문가가 군사교육에 기여할 수 있다는 점을 부인할 이유는 없다. 그러나 각 분야의 학문을 가르치는 것과 장차 부하의 생명까지 책임져야 할 군인을 길러내는 기관을 지휘하는 것은 다르다. 사관학교에는 지금도 민간 교수와 전문가들이 있다. 그들의 역량을 활용하기 위해 학교장의 군사적 자격을 없애야 할 이유는 무엇인가. [12]",
-        "씨앗의 소리는 앞서 「[사령관 자리에 왜 거수기를 앉히는가](https://seedvoice.kr/columns/cabinet-appointments-rubber-stamps-2026/)」에서 장관의 실력은 대통령이 듣기 싫어하는 말도 할 수 있는 데서 드러난다고 했다. 하물며 군은 어떻겠는가. 국방에 관한 정치권의 판단이 잘못됐을 때 군사 전문가가 직언할 수 있는 제도를 만들어야 할 사람들이, 거꾸로 그 전문가들의 인사상 권한을 거두고 있다."
+        "씨앗의 소리는 앞서 「[사령관 자리에 왜 거수기를 앉히는가](/columns/cabinet-appointments-rubber-stamps-2026/)」에서 장관의 실력은 대통령이 듣기 싫어하는 말도 할 수 있는 데서 드러난다고 했다. 하물며 군은 어떻겠는가. 국방에 관한 정치권의 판단이 잘못됐을 때 군사 전문가가 직언할 수 있는 제도를 만들어야 할 사람들이, 거꾸로 그 전문가들의 인사상 권한을 거두고 있다."
       ]
     },
     {
@@ -59,7 +59,7 @@ export const militaryAcademyPoliticalControlColumn: SeedColumn = {
     {
       "title": "사고는 정치가 쳤는데 군인들이 왜 대가를 치르나",
       "paragraphs": [
-        "지난 8월 이재명 대통령은 육사가 과거 쿠데타의 중심이었다며 책임 문제를 거론했다. 씨앗의 소리는 「[사고는 정치가 쳤는데 왜 군인들이 벌을 받나?](https://seedvoice.kr/columns/why-soldiers-pay-for-politicians-decisions-2026/)」에서 이미 이 문제를 지적했다. [13]",
+        "지난 8월 이재명 대통령은 육사가 과거 쿠데타의 중심이었다며 책임 문제를 거론했다. 씨앗의 소리는 「[사고는 정치가 쳤는데 왜 군인들이 벌을 받나?](/columns/why-soldiers-pay-for-politicians-decisions-2026/)」에서 이미 이 문제를 지적했다. [13]",
         "12·3 비상계엄에 책임 있는 사람은 그 직책과 행위에 따라 법에 의해 책임져야 한다. 대통령의 잘못된 명령을 받았어도 시민과의 충돌을 피하고 헌법적 질서를 지키려 했던 장병까지 같은 죄인 취급을 받을 이유는 없다. 앞으로 나라를 지킬 젊은 생도들이 선배의 출신 학교라는 이유만으로 무슨 책임을 져야 하는가.",
         "7월에 발표한 4년 완전 통합안은 군별 전문교육을 훼손할 수 있다는 우려 속에 11월 18일 1·4학년을 함께 교육하고 2·3학년은 각 군에서 교육하는 '1+2+1' 방식으로 수정됐다. 해군은 진해, 공군은 청주에 남는 반면 육사는 충청권으로 이전한다는 계획이다. [6]",
         "통합교육 기간을 줄여 군별 전문교육의 중요성을 인정했다면 기존 사관학교를 유지하면서 공동교육을 강화하는 대안도 진지하게 검토해야 하지 않겠는가. 국군사관학교 창설을 하더라도 기존 세 사관학교를 존치하고 장성급 교장을 두는 한기호 의원의 대안 법률안도 발의돼 있다. [7]",
@@ -69,10 +69,10 @@ export const militaryAcademyPoliticalControlColumn: SeedColumn = {
     {
       "title": "군의 간판을 바꾼다고 군이 강해지는가",
       "paragraphs": [
-        "씨앗의 소리가 「[사관학교 통합, 전력 강화보다 정치가 먼저 보인다](https://seedvoice.kr/columns/military-academy-integration-rotc-question/)」에서 확인한 자료에 따르면 2024년 신임장교의 약 70%는 ROTC와 학사장교 출신이었다. 이들의 임관 전 합동작전 관련 교육은 두 시간에 그쳤다. 반면 육사에서는 280시간의 합동작전 교육이 이루어졌다. [9]",
+        "씨앗의 소리가 「[사관학교 통합, 전력 강화보다 정치가 먼저 보인다](/columns/military-academy-integration-rotc-question/)」에서 확인한 자료에 따르면 2024년 신임장교의 약 70%는 ROTC와 학사장교 출신이었다. 이들의 임관 전 합동작전 관련 교육은 두 시간에 그쳤다. 반면 육사에서는 280시간의 합동작전 교육이 이루어졌다. [9]",
         "정말 합동성이 부족해 국가안보가 걱정이라면 장교 대다수를 배출하는 이 과정의 교육부터 보완하는 것이 순서일 것이다. 그러나 통합 논의의 중심에는 사관학교의 법적 지위와 위치, 그리고 이를 관리할 총장 자리가 있다. 막대한 비용을 들여 학교를 새로 만들어야만 얻을 수 있는 교육 효과가 무엇인지 여전히 명확한 답을 듣지 못했다.",
         "나는 이 일이 사관학교 몇 곳의 통폐합으로 끝날 것 같지 않아 더 걱정스럽다. 지난해와 올해에 걸쳐 국가의 여러 기관을 폐지하고 그 기능을 다른 조직으로 옮기는 일이 반복됐다. 올해 7월에는 국군방첩사령부령도 폐지됐다. 방첩·보안·안보수사 기능은 각각 신설 또는 기존 조직으로 넘겨졌다. [8]",
-        "정치 개입을 막겠다는 취지는 마땅하지만, 조직을 없애고 기능을 넘겼다는 설명만으로 방첩 능력이 유지됐는지는 알 수 없다. 오랜 기간 기른 전문 인력과 경험, 협업 체계가 온전히 이어지는지 확인해야 한다. 씨앗의 소리가 「[해체의 정치, 그만두라](https://seedvoice.kr/columns/stop-the-politics-of-dismantling-2026/)」에서 반복해 물었던 것도 바로 이것이다.",
+        "정치 개입을 막겠다는 취지는 마땅하지만, 조직을 없애고 기능을 넘겼다는 설명만으로 방첩 능력이 유지됐는지는 알 수 없다. 오랜 기간 기른 전문 인력과 경험, 협업 체계가 온전히 이어지는지 확인해야 한다. 씨앗의 소리가 「[해체의 정치, 그만두라](/columns/stop-the-politics-of-dismantling-2026/)」에서 반복해 물었던 것도 바로 이것이다.",
         "수십 년을 걸려 만들어 놓은 국가의 능력을 정권이 들어설 때마다 해체하고 다시 만드는 일을 당연하게 여겨서는 안 된다. 고칠 것은 고쳐야 하지만 없애야 한다는 주장에는 그보다 훨씬 무거운 입증 책임이 따른다. 군의 기능과 전문성이 약해진다면 이를 되살리는 데에는 다시 긴 세월이 필요하다."
       ]
     },
@@ -80,7 +80,7 @@ export const militaryAcademyPoliticalControlColumn: SeedColumn = {
       "title": "우리가 약해지기를 기다리는 것은 대한민국 밖의 세력들이다",
       "paragraphs": [
         "북한의 핵 위협은 사관학교의 간판을 바꾸는 동안에도 사라지지 않는다. 북중러의 전략적 접근 속에서 대한민국이 지켜야 할 국익은 더 복잡해지고 있다. 전시작전통제권 전환을 추진한다면 더욱 유능하고 신뢰받는 군 지휘부와 견고한 한미동맹이 필요하다.",
-        "씨앗의 소리는 「[시진핑이 김정은에게 준 것은 무엇인가](https://seedvoice.kr/columns/kim-beijing-visit-korea-us-alliance-2026/)」에서도 전작권 전환 날짜를 정하는 것보다 중요한 것은 실제 위기에서 국민의 안전을 확보할 능력과 동맹과의 협의 체계라고 지적했다.",
+        "씨앗의 소리는 「[시진핑이 김정은에게 준 것은 무엇인가](/columns/kim-beijing-visit-korea-us-alliance-2026/)」에서도 전작권 전환 날짜를 정하는 것보다 중요한 것은 실제 위기에서 국민의 안전을 확보할 능력과 동맹과의 협의 체계라고 지적했다.",
         "국가의 안전을 책임질 군이 정권의 눈치를 보고, 각 군의 전문성과 역사를 경시하며, 수십 년 동안 축적한 조직의 역량을 잃어버린다면 그 대가는 대통령의 임기 안에 다 치러지지 않는다. 그다음 정부, 그다음 세대의 국민이 치르게 된다.",
         "나라를 지키라고 자식을 군에 보낸 부모가 자신이 지지하지 않는 정권을 위해 자식을 보낸 것은 아니다. 국민은 세금으로 어느 정당의 군대를 키워 온 것이 아니다. 정권이 바뀌어도 군복을 입은 사람들은 같은 국민을 지켜야 한다.",
         "군을 개혁하겠다면 장교가 헌법을 지킬 수 있도록 하라. 병사와 간부가 전문성을 키우고 자긍심을 가지고 복무할 수 있게 하라. 사관학교의 새 간판이나 대통령이 임명할 총장의 자리가 그보다 앞설 이유는 없다.",
@@ -196,7 +196,7 @@ export const militaryAcademyPoliticalControlEnglish: ColumnTranslation = {
         "Article 5 of the current Military Academy Establishment Act requires each service academy superintendent to be a general or flag officer of the relevant service, nominated by that service's chief of staff through the defense minister and appointed by the president. The bill would dissolve the separate statutory structures and establish a single academy under the defense minister, headed by one president. The service chiefs' statutory nomination authority also disappears. [1] [2]",
         "The president is the appointing authority under both systems. What changes is the pool of eligible candidates and how the armed services' professional judgment informs appointments. The statutory military qualification would be removed, while the recognition of qualifying experience and the detailed composition of the nomination committee would be left to presidential decree.",
         "The government says the new system will recruit capable civilian education specialists and safeguard political neutrality. Civilian expertise can certainly benefit military education. Yet teaching academic subjects is different from leading an institution that prepares officers to assume responsibility for the lives of their subordinates. The academies already employ civilian professors and specialists. Why must the military qualification for their superintendent disappear in order to benefit from their expertise? [12]",
-        "In an earlier editorial, [Why Put Rubber Stamps in Command?](https://seedvoice.kr/en/columns/cabinet-appointments-rubber-stamps-2026/), SEED VOICE argued that a minister's competence is revealed by the ability to tell a president what the president does not want to hear. That principle applies all the more to defense. Those who should protect a military expert's ability to challenge an unsound political judgment are instead taking away the services' authority in this appointment process."
+        "In an earlier editorial, [Why Put Rubber Stamps in Command?](/en/columns/cabinet-appointments-rubber-stamps-2026/), SEED VOICE argued that a minister's competence is revealed by the ability to tell a president what the president does not want to hear. That principle applies all the more to defense. Those who should protect a military expert's ability to challenge an unsound political judgment are instead taking away the services' authority in this appointment process."
       ]
     },
     {
@@ -212,7 +212,7 @@ export const militaryAcademyPoliticalControlEnglish: ColumnTranslation = {
     {
       "title": "Politicians caused the crisis. Why should soldiers pay?",
       "paragraphs": [
-        "In August, President Lee raised the issue of the Korea Military Academy's role in past coups. SEED VOICE already challenged that logic in [Why Should Soldiers Pay for Politicians' Decisions?](https://seedvoice.kr/en/columns/why-soldiers-pay-for-politicians-decisions-2026/). [13]",
+        "In August, President Lee raised the issue of the Korea Military Academy's role in past coups. SEED VOICE already challenged that logic in [Why Should Soldiers Pay for Politicians' Decisions?](/en/columns/why-soldiers-pay-for-politicians-decisions-2026/). [13]",
         "Those responsible for the December 3 martial-law episode should be held legally accountable for their own acts and duties. Soldiers who sought to avoid confrontation with citizens and preserve the constitutional order even when given wrongful orders are not all equally culpable. Why should young cadets preparing to defend the country be held responsible simply because they attend the same academy as their predecessors?",
         "The government's complete four-year integration plan, announced in July, was revised on November 18 amid concerns about loss of service-specific expertise. Under the '1+2+1' model, cadets study together in their first and fourth years and with their own services in their second and third years. The naval academy remains in Jinhae and the air force academy in Cheongju, while the army academy is planned to move to the Chungcheong region. [6]",
         "If the reduction in shared study acknowledges the importance of specialized military education, the alternative of retaining the existing academies while strengthening common courses deserves serious consideration. Assembly member Han Ki-ho has also introduced an alternative bill that would preserve the three academies and their general or flag officer superintendents. [7]",
@@ -222,10 +222,10 @@ export const militaryAcademyPoliticalControlEnglish: ColumnTranslation = {
     {
       "title": "Will changing the signboards make the military stronger?",
       "paragraphs": [
-        "In [Military Academy Integration: Politics Comes Before Combat Readiness](https://seedvoice.kr/en/columns/military-academy-integration-rotc-question/), SEED VOICE examined data showing that roughly 70 percent of new officers in 2024 came through ROTC and graduate officer training programs. Both routes offered just two hours of pre-commissioning instruction related to joint operations. The army academy provided 280 hours. [9]",
+        "In [Military Academy Integration: Politics Comes Before Combat Readiness](/en/columns/military-academy-integration-rotc-question/), SEED VOICE examined data showing that roughly 70 percent of new officers in 2024 came through ROTC and graduate officer training programs. Both routes offered just two hours of pre-commissioning instruction related to joint operations. The army academy provided 280 hours. [9]",
         "If the deficit in joint capability genuinely threatens national security, the sensible place to begin is the training routes that produce most new officers. Instead, the debate revolves around the academies' legal status, location, and the position of a new president. We still have no clear answer as to which educational gains require a costly new institution.",
         "I am especially concerned that this will not end with the merger of a few academies. Over the past two years, state agencies have repeatedly been abolished and their functions moved to other organizations. In July, the decree governing the Defense Counterintelligence Command was repealed. Its counterintelligence, security and national security investigative functions were transferred to separate existing or newly established bodies. [8]",
-        "Preventing political intervention is an entirely proper aim. But saying that an organization has been abolished and its responsibilities reassigned does not establish that counterintelligence capability has been preserved. The issue is whether experienced personnel, institutional knowledge and cooperation survive the transfer. That is exactly the question SEED VOICE raised in [Stop the Politics of Dismantling](https://seedvoice.kr/en/columns/stop-the-politics-of-dismantling-2026/).",
+        "Preventing political intervention is an entirely proper aim. But saying that an organization has been abolished and its responsibilities reassigned does not establish that counterintelligence capability has been preserved. The issue is whether experienced personnel, institutional knowledge and cooperation survive the transfer. That is exactly the question SEED VOICE raised in [Stop the Politics of Dismantling](/en/columns/stop-the-politics-of-dismantling-2026/).",
         "State capabilities built up over decades should not be casually dismantled and recreated whenever an administration changes. Reform where it is needed, but the case for abolition carries a much heavier burden of proof. If military functions and professional expertise are lost, rebuilding them takes years."
       ]
     },
@@ -233,7 +233,7 @@ export const militaryAcademyPoliticalControlEnglish: ColumnTranslation = {
       "title": "Those waiting for Korea to weaken are outside its borders",
       "paragraphs": [
         "North Korea's nuclear threat will not disappear while the academies change their signboards. Amid closer strategic relations among North Korea, China and Russia, Korea's national interests are becoming more complex. If Seoul intends to pursue the transition of wartime operational control, it needs an even more capable, trusted military leadership and a firm Korea–US alliance.",
-        "In [What Did Xi Jinping Give Kim Jong Un?](https://seedvoice.kr/en/columns/kim-beijing-visit-korea-us-alliance-2026/), SEED VOICE argued that the ability to secure citizens' safety during a crisis and consult with allies matters more than setting a date for the transfer of wartime operational control.",
+        "In [What Did Xi Jinping Give Kim Jong Un?](/en/columns/kim-beijing-visit-korea-us-alliance-2026/), SEED VOICE argued that the ability to secure citizens' safety during a crisis and consult with allies matters more than setting a date for the transfer of wartime operational control.",
         "If the military responsible for national security begins looking over its shoulder at the administration, disregards the expertise and traditions of each service and loses capabilities accumulated over decades, the consequences will outlast the president's term. The next government and the next generation of citizens will pay.",
         "Parents who sent their children into military service to defend their country did not send them to serve an administration they may not support. Taxpayers did not build an army for any political party. When government changes, those in uniform must protect the same citizens.",
         "If you intend to reform the armed forces, make sure officers can uphold the Constitution. Give soldiers and officers the conditions to develop expertise and serve with pride. Neither a new academy signboard nor the position of a president chosen by the administration should come before those duties.",
