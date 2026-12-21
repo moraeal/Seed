@@ -887,6 +887,18 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
     "listLabel": "All tax-watch coverage"
   }
 },
+  "seed-language:habitus-and-citizenship": {
+    ko: {
+      href: "/seed-language/partisanship-and-democratic-citizenship-2026", title: "당파성, 누가 ‘민주시민’을 정하는가",
+      relationship: "함께 읽을 시민언어", reason: "교사와 다른 결론을 내린 학생에게도 반론할 자유가 있는지 살펴봅니다.",
+      listHref: "/seed-language", listLabel: "시민언어 전체 보기",
+    },
+    en: {
+      href: "/seed-language/partisanship-and-democratic-citizenship-2026", title: "Partisanship: Who Decides What Makes a Democratic Citizen?",
+      relationship: "Related civic language", reason: "Can students freely challenge a teacher’s political convictions?",
+      listHref: "/seed-language", listLabel: "All civic language articles",
+    },
+  },
   "seed-language:impeachment-and-the-national-assembly": {
     ko: {
       href: "/seed-language/separation-of-powers-civic-liberty-2026", title: "삼권분립, 권력을 나눈 이유는 시민의 자유를 지키기 위해서다",
