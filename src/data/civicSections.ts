@@ -43,6 +43,7 @@ export function getCivicSectionForArticle(path: string) {
 // Assess every new article under CONTENT_PUBLISHING_RULES.md §14 and add
 // suitable stories here in the same publishing update, regardless of category.
 export const civicLifeArticlePaths = [
+  "/monitoring/tax/commentary/no-more-tax-keep-your-wallet-2026",
   "/seed-language/habitus-and-citizenship",
   "/columns/smart-glasses-recording-bystander-privacy-2026",
   "/briefings/ticket-scalping-rules-reporting-2026",
