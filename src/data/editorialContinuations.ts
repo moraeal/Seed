@@ -1094,6 +1094,7 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
 };
 
 export function hasEditorialContinuation(kind: EditorialContentKind, slug: string) {
+  if (kind === "column" && slug === "military-academy-political-control-2026") return true;
   if (kind === "column" && slug === "citizens-grow-not-indoctrinated-2026") return true;
   if (kind === "column" && slug === "citizens-dilemma-06-escalator-queues") return true;
   if (novemberReadingLinks[`${kind}:${slug}`]) return true;
@@ -1171,6 +1172,20 @@ export function hasEditorialContinuation(kind: EditorialContentKind, slug: strin
 }
 
 export function getEditorialContinuation(kind: EditorialContentKind, slug: string, language: Language): EditorialContinuation | undefined {
+  if (kind === "column" && slug === "military-academy-political-control-2026") return language === "ko" ? {
+    href: "/columns/military-academy-integration-rotc-question",
+    title: "사관학교 통합, 전력 강화보다 정치가 먼저 보인다",
+    relationship: "장교 양성과 국방 역량",
+    reason: "통합 사관학교 총장 인선의 쟁점에 이어, 앞선 칼럼에서 각 장교 양성 경로의 교육 격차와 통합의 실효성을 살펴봅니다.",
+    listHref: "/columns", listLabel: "칼럼 전체 보기",
+  } : {
+    href: "/columns/military-academy-integration-rotc-question",
+    title: "A Service Academy Merger Driven More by Politics Than Military Need",
+    relationship: "OFFICER EDUCATION AND DEFENSE CAPABILITY",
+    reason: "Continue from the proposed appointment rules to SEED VOICE's earlier analysis of training gaps and the practical merits of merging the academies.",
+    listHref: "/columns", listLabel: "All columns",
+  };
+
   if (kind === "column" && slug === "citizens-grow-not-indoctrinated-2026") return language === "ko" ? {
     href: "/columns/democracy-is-the-essence-of-citizenship-2026",
     title: "민주는 수식어가 아니라 시민의 본질이다",
