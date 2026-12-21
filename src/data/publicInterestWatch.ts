@@ -81,6 +81,8 @@ export type PublicInterestWatchCase = {
     alt: LocalizedText;
     caption: LocalizedText;
     credit: LocalizedText;
+    /** Zero-based narrative section after which this image should appear. */
+    afterNarrativeSection?: number;
   }[];
   organization: LocalizedText;
   eyebrow: LocalizedText;

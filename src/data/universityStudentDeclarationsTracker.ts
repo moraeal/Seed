@@ -56,7 +56,8 @@ export const universityStudentDeclarationsTracker: PublicInterestWatchCase = {
       "credit": {
         "ko": "AI 이미지",
         "en": "AI image"
-      }
+      },
+      "afterNarrativeSection": 3
     },
     {
       "src": {
@@ -74,7 +75,8 @@ export const universityStudentDeclarationsTracker: PublicInterestWatchCase = {
       "credit": {
         "ko": "씨앗의 소리 · 고려대 총회 보도",
         "en": "SEED Voice · reports on the student assembly"
-      }
+      },
+      "afterNarrativeSection": 4
     }
   ],
   "sourceBasis": {
@@ -364,7 +366,31 @@ export const universityStudentDeclarationsTracker: PublicInterestWatchCase = {
         "ko": "공동행동은 신촌 집회와 국회 행진을 예고하고 1만 3,803건의 설문 응답을 발표했다. 응답자 중 반대는 94.78%였다. [6]",
         "en": "The joint action announced a Sinchon rally and march and released 13,803 survey responses; 94.78% of respondents opposed impeachment. [6]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "연합뉴스",
+            "en": "Yonhap"
+          },
+          "title": {
+            "ko": "전국대학 총학생회, 23일 탄핵소추 규탄 총궐기",
+            "en": "University student councils announce rally against impeachment"
+          },
+          "url": "https://www.yna.co.kr/view/AKR20261220056900004",
+          "publishedAt": "2026-12-20",
+          "kind": "article",
+          "thumbnailSrc": "/images/monitoring/student-declarations-2026/card-meeting.webp",
+          "thumbnailAlt": {
+            "ko": "학생들이 모여 의견을 나누는 모습을 표현한 이미지",
+            "en": "Conceptual image of students discussing together"
+          },
+          "thumbnailCredit": {
+            "ko": "관련 이미지 · AI 이미지",
+            "en": "Related image · AI image"
+          }
+        }
+      ]
     },
     {
       "date": "2026-12-18",
@@ -376,7 +402,31 @@ export const universityStudentDeclarationsTracker: PublicInterestWatchCase = {
         "ko": "참여자 2,201명 가운데 2,166명이 규탄 결의에 찬성했다. [1]",
         "en": "Of 2,201 participants, 2,166 voted for a resolution condemning the impeachment. [1]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "경향신문",
+            "en": "Kyunghyang Shinmun"
+          },
+          "title": {
+            "ko": "고려대 이어 학생총회 번지는 대학가",
+            "en": "Student assemblies spread after Korea University"
+          },
+          "url": "https://www.khan.co.kr/article/202612201625001/amp",
+          "publishedAt": "2026-12-20",
+          "kind": "article",
+          "thumbnailSrc": "/images/monitoring/student-declarations-2026/card-assembly.webp",
+          "thumbnailAlt": {
+            "ko": "학생들이 대학 광장에서 표결하는 모습을 표현한 이미지",
+            "en": "Conceptual image of students voting in a campus square"
+          },
+          "thumbnailCredit": {
+            "ko": "관련 이미지 · AI 이미지",
+            "en": "Related image · AI image"
+          }
+        }
+      ]
     },
     {
       "date": "2026-12-18",
@@ -388,7 +438,31 @@ export const universityStudentDeclarationsTracker: PublicInterestWatchCase = {
         "ko": "대학 시국선언 지도에 18일 오후 6시까지 등록된 선언문 기준이다. 참여 학생의 수는 아니다. [2]",
         "en": "The independent declaration map count was as of 6 p.m.; it is not a count of students. [2]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "경향신문",
+            "en": "Kyunghyang Shinmun"
+          },
+          "title": {
+            "ko": "이화여대 공론장, 고려대 탄핵소추 규탄",
+            "en": "Ewha opens forum as Korea University condemns impeachment"
+          },
+          "url": "https://www.khan.co.kr/article/202612181659001/",
+          "publishedAt": "2026-12-18",
+          "kind": "article",
+          "thumbnailSrc": "/images/monitoring/student-declarations-2026/card-notice.webp",
+          "thumbnailAlt": {
+            "ko": "학생들이 대학 게시판을 살펴보는 모습을 표현한 이미지",
+            "en": "Conceptual image of students reading a campus notice board"
+          },
+          "thumbnailCredit": {
+            "ko": "관련 이미지 · AI 이미지",
+            "en": "Related image · AI image"
+          }
+        }
+      ]
     },
     {
       "date": "2026-12-15",
@@ -400,7 +474,31 @@ export const universityStudentDeclarationsTracker: PublicInterestWatchCase = {
         "ko": "학생들이 인천시청 앞에서 연합 시국선언을 열었다. [5]",
         "en": "Students held a joint declaration outside Incheon City Hall. [5]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "기호일보",
+            "en": "Kiho Ilbo"
+          },
+          "title": {
+            "ko": "인천대·인하대 학생 연합 시국선언",
+            "en": "Incheon National and Inha students hold joint declaration"
+          },
+          "url": "https://www.kihoilbo.co.kr/pdf/php/check.php?category=&d=16&m=12&page=06&y=2026",
+          "publishedAt": "2026-12-16",
+          "kind": "article",
+          "thumbnailSrc": "/images/monitoring/student-declarations-2026/card-square.webp",
+          "thumbnailAlt": {
+            "ko": "도시 광장에 모인 학생들을 표현한 이미지",
+            "en": "Conceptual image of students gathered in a city square"
+          },
+          "thumbnailCredit": {
+            "ko": "관련 이미지 · AI 이미지",
+            "en": "Related image · AI image"
+          }
+        }
+      ]
     },
     {
       "date": "2026-12-14",
@@ -412,7 +510,31 @@ export const universityStudentDeclarationsTracker: PublicInterestWatchCase = {
         "ko": "탄핵을 지지하는 학생 모임과 반대하는 트루스포럼이 각각 의견을 냈다. [4]",
         "en": "A student group supporting impeachment and the opposing SNU Truth Forum each stated their views. [4]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "경향신문",
+            "en": "Kyunghyang Shinmun"
+          },
+          "title": {
+            "ko": "서울대에서 엇갈린 찬반 시국선언",
+            "en": "Conflicting student declarations at Seoul National University"
+          },
+          "url": "https://www.khan.co.kr/article/202612141749011/",
+          "publishedAt": "2026-12-14",
+          "kind": "article",
+          "thumbnailSrc": "/images/monitoring/student-declarations-2026/card-dialogue.webp",
+          "thumbnailAlt": {
+            "ko": "학생들이 서로 다른 의견을 나누는 모습을 표현한 이미지",
+            "en": "Conceptual image of students discussing different views"
+          },
+          "thumbnailCredit": {
+            "ko": "관련 이미지 · AI 이미지",
+            "en": "Related image · AI image"
+          }
+        }
+      ]
     },
     {
       "date": "2026-12-11",
@@ -424,7 +546,31 @@ export const universityStudentDeclarationsTracker: PublicInterestWatchCase = {
         "ko": "동아대·한국해양대·부경대 등의 학생회가 탄핵소추에 반대하는 입장을 밝혔다. [3]",
         "en": "Student councils at Dong-A, Korea Maritime and Ocean, and Pukyong National expressed opposition. [3]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "뉴스1",
+            "en": "News1"
+          },
+          "title": {
+            "ko": "대법원장 탄핵 규탄 시국선언 전국 확산",
+            "en": "Statements condemning impeachment spread nationwide"
+          },
+          "url": "https://www.news1.kr/local/daejeon-chungnam/6384734",
+          "publishedAt": "2026-12-12",
+          "kind": "article",
+          "thumbnailSrc": "/images/columns/answer-the-students-voices/study.webp",
+          "thumbnailAlt": {
+            "ko": "대학 광장에 앉아 공부하는 학생을 표현한 이미지",
+            "en": "Conceptual image of a student studying in a campus square"
+          },
+          "thumbnailCredit": {
+            "ko": "관련 이미지 · AI 이미지",
+            "en": "Related image · AI image"
+          }
+        }
+      ]
     },
     {
       "date": "2026-12-10",
@@ -436,7 +582,31 @@ export const universityStudentDeclarationsTracker: PublicInterestWatchCase = {
         "ko": "국회 가결 뒤 대학가의 시국선언이 이어졌다. 파면 여부는 헌법재판소가 심리한다. [8]",
         "en": "After the Assembly vote, campus statements followed. The Constitutional Court decides whether to remove him. [8]"
       },
-      "status": "confirmed"
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "연합뉴스",
+            "en": "Yonhap"
+          },
+          "title": {
+            "ko": "조희대 대법원장 탄핵소추안 국회 통과",
+            "en": "National Assembly passes motion to impeach Chief Justice Cho"
+          },
+          "url": "https://www.yna.co.kr/view/AKR20261210177200001",
+          "publishedAt": "2026-12-10",
+          "kind": "article",
+          "thumbnailSrc": "/images/briefings/judicial-independence-and-impeachment/hero.webp",
+          "thumbnailAlt": {
+            "ko": "사법부 독립을 표현한 상징 이미지",
+            "en": "Conceptual image of judicial independence"
+          },
+          "thumbnailCredit": {
+            "ko": "관련 이미지 · AI 이미지",
+            "en": "Related image · AI image"
+          }
+        }
+      ]
     }
   ],
   "relatedContents": [
@@ -455,6 +625,49 @@ export const universityStudentDeclarationsTracker: PublicInterestWatchCase = {
         "en": "A column on the Korea University assembly and citizens’ responsibility to answer student voices."
       },
       "date": "2026-12-18"
+    }
+  ],
+  "snapshot": {
+    "conclusion": {
+      "ko": "대법원장 탄핵소추 이후 대학가의 시국선언이 학생총회와 전국 공동행동으로 이어졌습니다. 학생들은 사법부 독립과 탄핵소추의 정당성을 묻고 있습니다.",
+      "en": "After the chief justice’s impeachment, campus declarations grew into student assemblies and nationwide joint action. Students are questioning judicial independence and the grounds for impeachment."
+    },
+    "keyFacts": [
+      {
+        "ko": "고려대 총회 참여자 2,201명 중 2,166명이 규탄 결의에 찬성했습니다. [1]",
+        "en": "At Korea University, 2,166 of 2,201 participants supported a resolution condemning impeachment. [1]"
+      },
+      {
+        "ko": "12월 18일 오후 6시 기준 민간 집계에 145개 대학의 선언문 328건이 등록됐습니다. [2]",
+        "en": "By 6 p.m. December 18, an independent map listed 328 statements from 145 universities. [2]"
+      },
+      {
+        "ko": "공동행동은 12월 23일 신촌 집회와 국회 행진을 예고했습니다. [6]",
+        "en": "Joint action announced a December 23 rally in Sinchon and a march to the National Assembly. [6]"
+      }
+    ],
+    "tracking": [
+      {
+        "ko": "21~22일 예고된 학생총회의 성립과 의결 결과",
+        "en": "Whether the student assemblies planned for December 21–22 reach quorum and what they decide"
+      },
+      {
+        "ko": "23일 전국 공동행동의 참여 주체와 집회 결과",
+        "en": "Who participates in the planned December 23 joint action and what happens"
+      },
+      {
+        "ko": "국회의 소추 근거와 헌법재판소의 판단",
+        "en": "The Assembly’s evidence and the Constitutional Court’s decision"
+      }
+    ]
+  },
+  "keyChanges": [
+    {
+      "date": "2026-12-20",
+      "text": {
+        "ko": "전국 대학 총학생회 공동행동이 23일 신촌 집회와 국회 행진을 예고했습니다.",
+        "en": "University student councils announced a December 23 rally in Sinchon and a march to the National Assembly."
+      }
     }
   ]
 };

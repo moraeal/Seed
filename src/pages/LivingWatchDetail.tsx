@@ -133,6 +133,7 @@ export default function LivingWatchDetail({ item, language, readingPath }: Props
                 {section.paragraphs.map((paragraph, paragraphIndex) => (
                   <p key={paragraphIndex} className="mt-4 text-base leading-8 text-charcoal/80"><ArticleText text={t(paragraph)} citations={citations}/></p>
                 ))}
+                {item.bodyImages?.filter((image) => image.afterNarrativeSection === index).map((image, imageIndex) => <InteractiveFigure key={imageIndex} src={typeof image.src === "string" ? image.src : t(image.src)} alt={t(image.alt)} caption={t(image.caption)} credit={t(image.credit)} figureClassName="my-10 overflow-hidden bg-white shadow-[0_12px_34px_rgba(23,76,58,.08)]" imageClassName="block h-auto w-full" />)}
               </div>
             ))}
           </section>
@@ -378,7 +379,7 @@ export default function LivingWatchDetail({ item, language, readingPath }: Props
           </section>
         )}
 
-        {item.bodyImages?.map((image, index) => <InteractiveFigure key={index} src={typeof image.src === "string" ? image.src : t(image.src)} alt={t(image.alt)} caption={t(image.caption)} credit={t(image.credit)} figureClassName="my-10 overflow-hidden bg-white shadow-[0_12px_34px_rgba(23,76,58,.08)]" imageClassName="block h-auto w-full" />)}
+        {item.bodyImages?.filter((image) => image.afterNarrativeSection === undefined).map((image, index) => <InteractiveFigure key={index} src={typeof image.src === "string" ? image.src : t(image.src)} alt={t(image.alt)} caption={t(image.caption)} credit={t(image.credit)} figureClassName="my-10 overflow-hidden bg-white shadow-[0_12px_34px_rgba(23,76,58,.08)]" imageClassName="block h-auto w-full" />)}
 
         <section className={`${layered ? "mt-10" : "mt-12"} grid gap-8 ${hasRemainingItems ? "lg:grid-cols-2" : ""}`} aria-label={ko ? "확인된 사실과 남은 쟁점" : "Established facts and open issues"}>
           <div>
