@@ -36,7 +36,7 @@ export default function EditorialSeriesPage() {
             <li key={chapter.path}>
               <Link to={chapter.path} className="group grid gap-4 py-5 sm:grid-cols-[minmax(0,1fr)_220px] sm:items-center sm:gap-7">
                 <div className="min-w-0">
-                  <p className="text-xs font-black tracking-[.12em] text-green-mid">{ko ? "제" + chapter.sequence + "편" : "CHAPTER " + chapter.sequence}</p>
+                  <p className="text-xs font-black tracking-[.12em] text-green-mid">{selected.slug === "seed-thought" && chapter.sequence === 0 ? (ko ? "연재를 여는 글" : "INTRODUCTION") : (ko ? "제" + chapter.sequence + "편" : "CHAPTER " + chapter.sequence)}</p>
                   <h3 className="editorial-title mt-2 break-keep text-lg font-bold leading-snug text-navy transition-colors group-hover:text-green-mid sm:text-2xl">{chapter.title}</h3>
                   <p className="mt-2 line-clamp-2 text-sm leading-6 text-charcoal/65">{chapter.summary}</p>
                   <div className="mt-3 flex items-center gap-3 text-xs text-charcoal/50"><time dateTime={chapter.date}>{chapter.date.replace(/-/g, ".")}</time><span className="inline-flex items-center gap-1"><Clock size={13}/>{chapter.readMinutes}{ko ? "분 읽기" : " min"}</span></div>

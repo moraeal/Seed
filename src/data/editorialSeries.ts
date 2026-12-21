@@ -123,7 +123,9 @@ export function getEditorialSeries(language: Language): EditorialSeries[] {
         date: item.date,
         readMinutes: item.readMinutes,
         image: translated.heroImage,
-        sequence: index + 1,
+        sequence: spec.slug === "seed-thought" && /^seed-thought-\d+-/.test(item.slug)
+          ? Number(item.slug.match(/^seed-thought-(\d+)-/)![1])
+          : index + 1,
         issue: item.issue,
       };
     });
