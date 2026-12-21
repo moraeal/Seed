@@ -11,7 +11,7 @@ const homeTopicGroups: Record<string, string[]> = {
   "/monitoring/cho-hee-dae-impeachment-tracker-2026", "/columns/all-citizens-are-equal-democratic-citizens", "/columns/kim-min-seok-586-and-judicial-independence", "/briefings/judicial-independence-and-impeachment", "/columns/chief-justice-impeachment-and-limits-on-power", "/columns/impeachment-and-the-constitutional-court"],
   "inheritance-tax-and-private-shares": ["/columns/nexon-inheritance-tax-family-home", "/columns/inheritance-tax-korea-discount"],
   "wages-inflation-and-tax-brackets": ["/columns/paycheck-inflation-tax-brackets-2026", "/monitoring/tax/commentary/wages-flat-tax-rises-faster-2026"],
-  "military-academy-integration-tracker": ["/columns/why-soldiers-pay-for-politicians-decisions-2026"],
+  "military-academy-integration-tracker": ["/columns/military-academy-political-control-2026", "/columns/why-soldiers-pay-for-politicians-decisions-2026"],
   "future-response-fund-2027": ["/columns/future-response-fund-debt-reserve-2026", "/columns/no-more-tax-budget-statement-2026", "/columns/jangjado-future-response-fund-no-more-tax-2026"],
   "civic-education-and-dissent": ["/columns/citizens-grow-not-indoctrinated-2026", "/columns/democracy-is-the-essence-of-citizenship-2026", "/columns/democratic-civic-education-and-free-thought-2026", "/seed-language/partisanship-and-democratic-citizenship-2026", "/columns/teachers-neutrality-and-student-dissent-2026"],
   "religious-corporation-dissolution": ["/columns/courtroom-silence-church-dissolution-2026", "/columns/state-religious-freedom-dissolution-2026"],

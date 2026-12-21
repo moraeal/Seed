@@ -1,3 +1,4 @@
+import { militaryAcademyPoliticalControlEnglish } from "../../columns/militaryAcademyPoliticalControlColumn";
 import { issue185 } from "./issue185";
 import { smartGlassesPrivacyEnglish } from "../../columns/smartGlassesPrivacyColumn";
 import { civicCitizensGrowEnglish } from "../../columns/civicCitizensGrowColumn";
@@ -185,6 +186,7 @@ import { issue43 } from "./issue43";
 import type { ColumnTranslation } from "../types";
 
 export const columnTranslations: Record<number, ColumnTranslation> = {
+  186: militaryAcademyPoliticalControlEnglish,
   184: smartGlassesPrivacyEnglish,
   183: civicCitizensGrowEnglish,
   182: policeStateEnglish,
