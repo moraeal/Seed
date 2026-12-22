@@ -1,3 +1,4 @@
+import { citizenizationEraEnglish } from "../../columns/citizenizationEraColumn";
 import { mbcBasicIncomePopulationEnglish } from "../../columns/mbcBasicIncomePopulationColumn";
 import { basicSocietyPanelEnglish } from "../../columns/basicSocietyPanelColumn";
 import { militaryAcademyPoliticalControlEnglish } from "../../columns/militaryAcademyPoliticalControlColumn";
@@ -188,6 +189,7 @@ import { issue43 } from "./issue43";
 import type { ColumnTranslation } from "../types";
 
 export const columnTranslations: Record<number, ColumnTranslation> = {
+  189: citizenizationEraEnglish,
   188: mbcBasicIncomePopulationEnglish,
   187: basicSocietyPanelEnglish,
   186: militaryAcademyPoliticalControlEnglish,
