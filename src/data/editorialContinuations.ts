@@ -1094,6 +1094,7 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
 };
 
 export function hasEditorialContinuation(kind: EditorialContentKind, slug: string) {
+  if (kind === "column" && slug === "mbc-basic-income-population-competition-2026") return true;
   if (kind === "column" && slug === "basic-society-citizens-panel-2026") return true;
   if (kind === "column" && slug === "military-academy-political-control-2026") return true;
   if (kind === "column" && slug === "citizens-grow-not-indoctrinated-2026") return true;
@@ -1173,6 +1174,19 @@ export function hasEditorialContinuation(kind: EditorialContentKind, slug: strin
 }
 
 export function getEditorialContinuation(kind: EditorialContentKind, slug: string, language: Language): EditorialContinuation | undefined {
+  if (kind === "column" && slug === "mbc-basic-income-population-competition-2026") return language === "ko" ? {
+    href: "/columns/ai-era-basic-income-tax-vote-politics-2026",
+    title: "AI 기본소득인가, 국민 세금으로 표를 사는 정치인가",
+    relationship: "기본소득과 납세자의 책임",
+    reason: "농어촌 기본소득의 인구 이동 효과에 이어 기본소득의 재원과 정치적 유인을 살펴봅니다.",
+    listHref: "/columns", listLabel: "칼럼 전체 보기",
+  } : {
+    href: "/columns/ai-era-basic-income-tax-vote-politics-2026",
+    title: "AI Basic Income, or Politics that Buys Votes with Taxpayers’ Money?",
+    relationship: "BASIC INCOME AND TAXPAYERS",
+    reason: "Continue with an examination of financing and political incentives behind basic income.",
+    listHref: "/columns", listLabel: "All columns",
+  };
   if (kind === "column" && slug === "basic-society-citizens-panel-2026") return language === "ko" ? {
     href: "/columns/welfare-exit-risk-work-and-fairness",
     title: "기초수급자를 벗어나기에는 세상이 너무 위험하다",

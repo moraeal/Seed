@@ -1,3 +1,4 @@
+import { mbcBasicIncomePopulationEnglish } from "../../columns/mbcBasicIncomePopulationColumn";
 import { basicSocietyPanelEnglish } from "../../columns/basicSocietyPanelColumn";
 import { militaryAcademyPoliticalControlEnglish } from "../../columns/militaryAcademyPoliticalControlColumn";
 import { issue185 } from "./issue185";
@@ -187,6 +188,7 @@ import { issue43 } from "./issue43";
 import type { ColumnTranslation } from "../types";
 
 export const columnTranslations: Record<number, ColumnTranslation> = {
+  188: mbcBasicIncomePopulationEnglish,
   187: basicSocietyPanelEnglish,
   186: militaryAcademyPoliticalControlEnglish,
   184: smartGlassesPrivacyEnglish,
