@@ -1094,6 +1094,7 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
 };
 
 export function hasEditorialContinuation(kind: EditorialContentKind, slug: string) {
+  if (kind === "column" && slug === "basic-society-citizens-panel-2026") return true;
   if (kind === "column" && slug === "military-academy-political-control-2026") return true;
   if (kind === "column" && slug === "citizens-grow-not-indoctrinated-2026") return true;
   if (kind === "column" && slug === "citizens-dilemma-06-escalator-queues") return true;
@@ -1172,6 +1173,19 @@ export function hasEditorialContinuation(kind: EditorialContentKind, slug: strin
 }
 
 export function getEditorialContinuation(kind: EditorialContentKind, slug: string, language: Language): EditorialContinuation | undefined {
+  if (kind === "column" && slug === "basic-society-citizens-panel-2026") return language === "ko" ? {
+    href: "/columns/welfare-exit-risk-work-and-fairness",
+    title: "기초수급자를 벗어나기에는 세상이 너무 위험하다",
+    relationship: "기본사회와 복지의 사각지대",
+    reason: "일을 시작했다가 의료비와 주거비 지원이 끊길까 걱정하는 가정의 사정을 들여다봅니다.",
+    listHref: "/columns", listLabel: "칼럼 전체 보기",
+  } : {
+    href: "/columns/welfare-exit-risk-work-and-fairness",
+    title: "Leaving Basic Livelihood Support Can Feel Too Risky",
+    relationship: "INCOME SECURITY",
+    reason: "Why taking a job can mean losing vital help with medical bills and housing costs.",
+    listHref: "/columns", listLabel: "All columns",
+  };
   if (kind === "column" && slug === "military-academy-political-control-2026") return language === "ko" ? {
     href: "/columns/military-academy-integration-rotc-question",
     title: "사관학교 통합, 전력 강화보다 정치가 먼저 보인다",

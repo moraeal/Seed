@@ -4,6 +4,7 @@ import { hotIssueColumnTrackerSlugs } from "./columns";
 // articles and tracker routes here when publishing them. Unlisted routes
 // remain their own topics, so broad categories do not hide unrelated work.
 const homeTopicGroups: Record<string, string[]> = {
+  "basic-society-panel": ["/columns/basic-society-citizens-panel-2026", "/columns/welfare-exit-risk-work-and-fairness"],
   "chief-justice-impeachment": [
   "/seed-language/habitus-and-citizenship",
   "/columns/answer-the-students-voices",
