@@ -39,6 +39,10 @@ const { getHomepageArchiveCards } = await server.ssrLoadModule("/src/data/hotIss
 const homeSnapshot = JSON.parse(await readFile(path.join(root, "src/data/homeSnapshot.json"), "utf8"));
 const homepageArchive = getHomepageArchiveCards("ko", homeSnapshot.bills, homeSnapshot.history);
 const homeHtml = new Map([["/", prerenderHome("/")], ["/en", prerenderHome("/en/")]]);
+const { taxCommentaries } = await server.ssrLoadModule("/src/data/taxCommentaries.ts");
+const { taxPolicies } = await server.ssrLoadModule("/src/data/taxWatch.ts");
+const { getHotIssueClusters } = await server.ssrLoadModule("/src/data/hotIssueClusters.ts");
+const issueClusters = getHotIssueClusters("ko");
 await server.close();
 
 const news = newsModule.newsArticles;
@@ -114,7 +118,48 @@ function campaignDiscoveryHtml(section) {
   return `<section><h2>${escapeHtml(title)}</h2><p>${escapeHtml(description)}</p><nav aria-label="No More Tax 관련 페이지"><a href="${canonicalUrl("/civic-campaign")}">${escapeHtml(content.campaignCta)}</a> · <a href="${canonicalUrl("/tax-watch-movement")}">${escapeHtml(content.archiveCta)}</a></nav></section>`;
 }
 
+function dataTable({ headers, rows }) {
+  const row = (cells, tag) => cells.map(cell => `<${tag}>${escapeHtml(cell)}</${tag}>`).join("");
+  return `<table><thead><tr>${row(headers, "th")}</tr></thead><tbody>${rows.map(cells => `<tr>${row(cells, "td")}</tr>`).join("")}</tbody></table>`;
+}
+
 function articleBody(route) {
+  const commentary = taxCommentaries.find(item => route.path === `/monitoring/tax/commentary/${item.slug}`);
+  if (commentary) {
+    const { subtitle, keyPoints, sections, chart, sourceNote } = commentary.editions.ko;
+    return [
+      paragraphList([subtitle]), bulletList(keyPoints),
+      ...sections.map((section, i) => [
+        `<section><h2>${escapeHtml(section.title)}</h2>${paragraphList(section.paragraphs)}`,
+        section.quote ? `<blockquote>${escapeHtml(section.quote)}</blockquote>` : "",
+        i === chart.afterSection ? `<h3>${escapeHtml(chart.title)}</h3>${paragraphList([chart.description])}${dataTable(chart)}${paragraphList([chart.note])}` : "",
+        "</section>",
+      ].join("")),
+      paragraphList([sourceNote]),
+      bulletList(commentary.sources.map(source => source.label.ko)),
+    ].join("\n");
+  }
+  const policy = taxPolicies.find(item => route.path === `/monitoring/tax/${item.slug}`);
+  if (policy?.article) return [
+    paragraphList(policy.article.intro.ko),
+    ...policy.article.sections.ko.map(section => `<section><h2>${escapeHtml(section.title)}</h2>${section.blocks.map(block =>
+      block.type === "paragraph" ? paragraphList([block.text]) : dataTable(block)
+    ).join("")}</section>`),
+  ].join("\n");
+  if (policy) return [
+    paragraphList([policy.oneSentence.ko, policy.affected.ko, policy.processNote?.ko]),
+    ...policy.keyChanges.map(change => `<h2>${escapeHtml(change.title.ko)}</h2>${paragraphList([change.body.ko])}`),
+    ...policy.changeMap.map(group => `<h2>${escapeHtml(group.title.ko)}</h2>${bulletList(group.items.map(item => item.ko))}`),
+    paragraphList([policy.officialRationale.ko]),
+    bulletList([...policy.risks, ...policy.questions].map(item => item.ko)),
+    paragraphList([policy.seedView.ko]),
+    bulletList(policy.timeline.map(event => `${event.date} ${event.title.ko}`)),
+  ].join("\n");
+  const issue = issueClusters.find(item => route.path === `/news/issues/${item.id}`);
+  if (issue) return paragraphList([issue.latestChange, issue.focus]) + issue.items.map(item =>
+    `<section><h2><a href="${escapeHtml(canonicalUrl(item.to))}">${escapeHtml(item.title)}</a></h2>${paragraphList([item.summary])}</section>`
+  ).join("\n");
+
   // Pre-render series navigation for readers without JavaScript and crawlers.
   // Only chapters already registered in the public columns registry appear here.
   if (route.path === "/series") return `<section aria-label="기획연재 전체 목록"><h2>연재별로 읽기</h2><ul>${publishedSeries.map((series) => `<li><a href="${canonicalUrl("/series/" + series.slug)}"><strong>${escapeHtml(series.title)}</strong></a><p>${escapeHtml(series.description)}</p><p>공개된 기사 ${series.chapters.length}편</p></li>`).join("")}</ul></section>`;
@@ -156,6 +201,7 @@ function articleBody(route) {
       ...briefings.map((item) => ({ path: `/briefings/${item.slug}`, title: item.title, summary: item.summary, date: item.date })),
       ...columns.map((item) => ({ path: `/columns/${item.slug}`, title: item.title, summary: item.summary, date: item.date })),
       ...seedLanguageArticles.map((item) => ({ path: `/seed-language/${item.slug}`, title: item.title, summary: item.summary, date: item.date })),
+      ...taxCommentaries.map(item => ({ path: `/monitoring/tax/commentary/${item.slug}`, title: item.editions.ko.title, summary: item.editions.ko.summary, date: item.date })),
       ...legislativeCommentaries.map((item) => ({ path: `/monitoring/legislation/commentary/${item.slug}`, title: item.editions.ko.title, summary: item.editions.ko.summary, date: item.date })),
     ].sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title)).slice(0, 12);
     return `<section><h2>최신 기사</h2><ul>${latest.map((item) => `<li><a href="${canonicalUrl(item.path)}"><strong>${escapeHtml(item.title)}</strong></a><p>${escapeHtml(item.summary)}</p></li>`).join("\n")}</ul></section>`;
@@ -226,6 +272,12 @@ function articleBody(route) {
   if (watchMatch) {
     const item = watchCases.find((entry) => entry.slug === watchMatch[1]);
     if (item) return [
+      ...(item.narrativeOverview?.sections ?? []).map(section =>
+        `<section><h2>${escapeHtml(section.heading.ko)}</h2>${paragraphList(section.paragraphs.map(p => p.ko))}</section>`
+      ),
+      ...(item.timeline ?? []).map(entry =>
+        `<section><h3>${escapeHtml(entry.date)} · ${escapeHtml(entry.title.ko)}</h3>${paragraphList([entry.change?.ko, entry.description.ko])}</section>`
+      ),
       `<section><h2>확인된 사실</h2>${bulletList(item.confirmedFacts.map((fact) => fact.ko))}</section>`,
       `<section><h2>시민이 물을 점</h2>${bulletList(item.questions.map((question) => question.ko))}</section>`,
       `<section><h2>씨드의 제안</h2>${bulletList(item.proposals.map((proposal) => proposal.ko))}</section>`,
@@ -478,7 +530,8 @@ function render(route) {
     <script type="application/ld+json">${jsonLd}</script>`;
   const fallbackLabel = route.language === "en" ? "Search-engine content" : "검색엔진용 본문";
   const fallbackSection = route.section || siteName;
-  const fallback = `<article aria-label="${fallbackLabel}" style="max-width:860px;margin:0 auto;padding:48px 24px;font-family:system-ui,sans-serif;line-height:1.85;color:#26332f"><p style="font-size:12px;letter-spacing:.12em;color:#426b59">${escapeHtml(fallbackSection)}</p><h1 style="font-size:clamp(2rem,5vw,3.5rem);line-height:1.2;color:#123b30">${title.replace(/ \| .*$/, "")}</h1><p style="font-size:1.1rem;color:#4d5c56">${description}</p>${articleBody(route)}</article>`;
+  const body = articleBody(route);
+  const fallback = `<article aria-label="${fallbackLabel}" style="max-width:860px;margin:0 auto;padding:48px 24px;font-family:system-ui,sans-serif;line-height:1.85;color:#26332f"><p style="font-size:12px;letter-spacing:.12em;color:#426b59">${escapeHtml(fallbackSection)}</p><h1 style="font-size:clamp(2rem,5vw,3.5rem);line-height:1.2;color:#123b30">${title.replace(/ \| .*$/, "")}</h1><p style="font-size:1.1rem;color:#4d5c56">${description}</p>${body === `<p>${description}</p>` ? "" : body}</article>`;
 
   return template
     .replace(/<html\s+lang="[^"]*">/i, `<html lang="${language}">`)

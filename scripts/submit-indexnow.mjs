@@ -33,7 +33,7 @@ async function assertPublished(url, acceptsContent, attempts = 6) {
       const body = await res.text();
       if (res.ok && acceptsContent(body)) {
         console.log('[Public accessibility] HTTP ' + res.status + ': ' + url);
-        return;
+        return body;
       }
       lastError = 'HTTP ' + res.status + ' or unexpected content';
     } catch (e) {
@@ -49,7 +49,17 @@ try {
   // is actually served by the deployed domain.
   await assertPublished(keyLocation, (body) => body.trim() === key);
   await assertPublished(origin + '/robots.txt', (body) => body.includes('Sitemap: ' + origin + '/sitemap.xml'));
-  await assertPublished(origin + '/sitemap.xml', (body) => body.includes(origin + '/civic-campaign/') && body.includes(origin + '/tax-watch-movement/'));
+  const sitemap = await assertPublished(origin + '/sitemap.xml', (body) => body.includes(origin + '/civic-campaign/') && body.includes(origin + '/tax-watch-movement/'));
+  // This job runs in a fresh checkout. Use the published feeds, not local build files.
+  const recent = await assertPublished(origin + '/news-sitemap.xml', body =>
+    body.includes('<urlset') && body.includes('</urlset>'));
+  const published = new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]));
+  for (const [, url] of recent.matchAll(/<loc>([^<]+)<\/loc>/g)) {
+    if (url.startsWith(origin + '/') && published.has(url) && !urlList.includes(url)) {
+      urlList.push(url);
+    }
+  }
+  console.log('[IndexNow] Recent articles:', urlList.filter(url => recent.includes('<loc>' + url + '</loc>')));
   await assertPublished(origin + '/civic-campaign/', (body) => body.includes('증세반대운동') && body.includes('씨앗의 소리'));
   await assertPublished(origin + '/about/', (body) => body.includes('href="https://seedvoice.kr/civic-campaign/"'));
   await assertPublished(origin + '/columns/', (body) => body.includes('href="https://seedvoice.kr/civic-campaign/"'));

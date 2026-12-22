@@ -132,3 +132,15 @@ for (const [route, html] of [['about', aboutHtml], ['columns', columnsHtml]]) {
 console.log('Campaign discovery audit passed: About and Columns contain crawlable official campaign and activity links.');
 
 console.log('Search access audit passed: crawl permissions, sitemap, canonical, HTML content, links, and duplicate aliases.');
+
+// A summary-only fallback used to pass the metadata checks for these routes.
+for (const [route, pattern] of [
+  ['monitoring/tax/commentary/no-more-tax-keep-your-wallet-2026', /<section><h2>[^<]+<\/h2><p>/],
+  ['news/issues/prosecution-power-transfer', /<h2><a href="https:\/\/seedvoice\.kr\//],
+  ['monitoring/university-student-declarations-judicial-independence-2026', /<h3>2026-12-/],
+]) {
+  if (!sitemap.includes(`<loc>https://seedvoice.kr/${route}/</loc>`)) continue;
+  const html = await readOutput(`${route}/index.html`);
+  const article = html.match(/<article\b[^>]*>([\s\S]*?)<\/article>/)?.[1] ?? '';
+  assert.match(article, pattern, `Missing static article content: ${route}`);
+}
