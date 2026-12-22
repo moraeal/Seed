@@ -1094,6 +1094,7 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
 };
 
 export function hasEditorialContinuation(kind: EditorialContentKind, slug: string) {
+  if (kind === "column" && slug === "beyond-industrialization-democratization-citizenization-2026") return true;
   if (kind === "column" && slug === "mbc-basic-income-population-competition-2026") return true;
   if (kind === "column" && slug === "basic-society-citizens-panel-2026") return true;
   if (kind === "column" && slug === "military-academy-political-control-2026") return true;
@@ -1174,6 +1175,19 @@ export function hasEditorialContinuation(kind: EditorialContentKind, slug: strin
 }
 
 export function getEditorialContinuation(kind: EditorialContentKind, slug: string, language: Language): EditorialContinuation | undefined {
+  if (kind === "column" && slug === "beyond-industrialization-democratization-citizenization-2026") return language === "ko" ? {
+    href: "/columns/citizens-grow-not-indoctrinated-2026",
+    title: "시민은 자라는 것이다, 의식화의 대상이 아니다",
+    relationship: "시민화와 주체적 성장",
+    reason: "시민화의 시대정신에 이어, 스스로 생각하고 판단하는 시민의 성장을 어떻게 보장할지 살펴봅니다.",
+    listHref: "/columns", listLabel: "칼럼 전체 보기",
+  } : {
+    href: "/columns/citizens-grow-not-indoctrinated-2026",
+    title: "Citizens Grow into Citizenship; They Are Not Subjects of Indoctrination",
+    relationship: "CITIZENIZATION AND INDIVIDUAL AGENCY",
+    reason: "Continue with how society can protect citizens’ ability to think and judge for themselves.",
+    listHref: "/columns", listLabel: "All columns",
+  };
   if (kind === "column" && slug === "mbc-basic-income-population-competition-2026") return language === "ko" ? {
     href: "/columns/ai-era-basic-income-tax-vote-politics-2026",
     title: "AI 기본소득인가, 국민 세금으로 표를 사는 정치인가",
