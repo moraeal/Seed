@@ -498,10 +498,10 @@ export default function Home() {
                   <div className="relative my-3 xl:mb-3 xl:mt-0">
                   <Link to="/civic-campaign#campaign-signature" aria-label={ko ? "NO MORE TAX! 증세 반대 서명페이지로 이동" : "NO MORE TAX! Go to the petition page"} className="group block overflow-hidden bg-navy transition-opacity hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-green-deep">
                     <SafeImage
-                      src={resolveImageSrc("/images/civic/no-more-tax-fiscal-balloon-banner.webp")}
-                      alt={ko ? "증세, 더이상은 안돼! No More Tax. 2027년 예산안, 한 해 93조 증가 문구를 담은, 국회의사당 위에서 터지는 붉은 풍선의 캠페인 이미지" : "No More Tax campaign banner: a red balloon bursting above the National Assembly, with Korean text opposing tax increases and describing a 93 trillion won spending increase in the 2027 budget proposal"}
+                      src={resolveImageSrc("/images/civic/no-more-tax-fiscal-balloon-banner-2027-final.webp")}
+                      alt={ko ? "증세, 더이상은 안돼! No More Tax. 2027년 나라살림 825조 원, 2026년 본예산보다 97.1조 원 증가 문구를 담은, 국회의사당 위에서 터지는 붉은 풍선의 캠페인 이미지" : "No More Tax campaign banner: a red balloon bursting above the National Assembly, with Korean text opposing tax increases and showing 2027 approved expenditure of KRW 825 trillion, up KRW 97.1 trillion from the 2026 original budget"}
                       width={1670}
-                      height={941}
+                      height={942}
                       loading="eager"
                       className="block h-auto w-full"
                     />

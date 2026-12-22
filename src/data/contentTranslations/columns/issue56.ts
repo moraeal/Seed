@@ -7,7 +7,7 @@ export const issue56: ColumnTranslation = {
   "summary": "SEED VOICE declares its opposition to excessive tax increases and debt-dependent spending. Fiscal policy must protect citizens’ freedom, business continuity and parliamentary control of public money. We will scrutinize taxes, subsidies and the use of government funds, and organize citizens around the results.",
   "heroImage": {
     "alt": "A giant red balloon bursting above South Korea’s National Assembly, with a campaign slogan opposing tax increases",
-    "caption": "Government spending cannot expand indefinitely without costs for the citizens who finance it. The banner’s KRW 93 trillion figure compares the proposed 2027 budget with the 2026 original budget.",
+    "caption": "Government spending cannot expand indefinitely without costs for the citizens who finance it. The banner shows approved 2027 expenditure of KRW 825 trillion, up KRW 97.1 trillion from the 2026 original budget. Spending growth is different from tax growth. Source: National Assembly Budget Office, Results of the Deliberation on the 2027 Budget Proposal (December 2026).",
     "credit": "AI image"
   },
   "inlineImage": {

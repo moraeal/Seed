@@ -13,9 +13,9 @@ export const noMoreTaxColumn: SeedColumn = {
   "readMinutes": 10,
   "summary": "씨앗은 무리한 증세와 빚에 기대는 재정확장에 반대한다. 시민의 자유와 기업의 지속성, 국민의 돈을 통제할 권한을 지키기 위해 증세안·보조금·기금의 사용을 감시하고 시민의 뜻을 모으겠다.",
   "heroImage": {
-    "src": "images/civic/no-more-tax-fiscal-balloon-banner.webp",
+    "src": "images/civic/no-more-tax-fiscal-balloon-banner-2027-final.webp",
     "alt": "국회의사당 위에서 터지는 거대한 붉은 풍선과 증세 반대 문구",
-    "caption": "국가의 씀씀이를 키우는 데에는 그 돈을 감당할 시민의 부담이 따른다. 배너의 93조원은 2027년 정부안과 2026년 본예산의 지출 차이다.",
+    "caption": "국가의 씀씀이를 키우는 데에는 그 돈을 감당할 시민의 부담이 따른다. 배너는 2027년 확정 총지출 825조 원과 2026년 본예산 대비 증가액 97.1조 원을 표시한다. 지출 증가액은 세금 증가액과 다르다. 자료: 국회예산정책처 「2027년도 예산안 심의결과」(2026.12).",
     "credit": "AI 이미지",
     "sourceUrl": ""
   },
