@@ -467,6 +467,14 @@ const realEstateCitizenFreedomContinuation: Record<Language, EditorialContinuati
 };
 
 const novemberReadingLinks: Record<string, Record<Language, EditorialContinuation>> = {
+  "briefing:government24-ai-secretary-citizen-guide-2026": {
+    ko: { href: "/seed-language/ai-and-citizens-2026", title: "AI와 시민", relationship: "AI와 시민의 선택", reason: "행정서비스를 편하게 이용하면서 판단과 선택은 시민에게 남겨야 하는 까닭을 이어서 살펴봅니다.", listHref: "/briefings", listLabel: "브리핑 전체 보기" },
+    en: { href: "/seed-language/ai-and-citizens-2026", title: "AI and Citizens", relationship: "AI and citizen choice", reason: "Explore why citizens must retain judgment and choice even when AI makes public services easier.", listHref: "/briefings", listLabel: "All briefings" },
+  },
+  "briefing:livelihood-credit-loan-not-grant-2026": {
+    ko: { href: "/briefings/card-points-cash-local-currency-2026", title: "카드포인트, 지역화폐로 바꾸기 전에 현금화도 살펴보세요", relationship: "생활금융과 시민의 선택", reason: "생활비가 필요할 때 빚을 늘리기 전에 내가 가진 카드포인트를 현금화할 수 있는지 살펴봅니다.", listHref: "/civic-life", listLabel: "시민생활 전체 보기" },
+    en: { href: "/briefings/card-points-cash-local-currency-2026", title: "Before converting card points to local currency, check whether you can cash them out", relationship: "Household finance and citizen choice", reason: "Check whether existing card points can be converted to cash before taking on new debt.", listHref: "/civic-life", listLabel: "All Civic Life articles" },
+  },
   "column:smart-glasses-recording-bystander-privacy-2026": {
     "ko": {
       "href": "/seed-language/ai-and-citizens-2026",
