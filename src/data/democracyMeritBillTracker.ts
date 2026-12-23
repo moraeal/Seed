@@ -13,13 +13,16 @@ export const democracyMeritBillTracker: PublicInterestWatchCase = {
     en: "South Korea’s Democratic Merit Bill Returns to the Floor Two and a Half Years After a Veto",
   },
   summary: {
-    ko: "2024년 재의요구로 폐기된 민주유공자법이 11월 19일 국회 본회의에 다시 올랐습니다. 20일 오후 국회는 재석 178명 전원 찬성으로 법안을 가결했습니다. 보훈부가 예상한 유공자 635명의 범위와 자녀 대입 특별전형 논란도 함께 추적합니다.",
-    en: "The bill returned to South Korea’s National Assembly floor on November 19 after a presidential veto ended its previous run in 2024. On November 20, all 178 lawmakers present voted to pass the bill. This tracker follows the ministry’s estimate of 635 potential honorees and the debate over their children’s university admissions eligibility.",
+    ko: "2024년 재의요구로 폐기된 민주유공자법이 2026년 11월 20일 재석 178명 전원 찬성으로 국회를 통과했습니다. 12월 8일 법률 제22137호로 공포됐으며 시행일은 2027년 6월 9일입니다. 보훈부가 예상한 유공자 635명의 범위와 심사, 자녀의 대입 특별전형 적용 여부도 추적합니다.",
+    en: "After a presidential veto ended its previous run in 2024, the Democratic Merit Act passed the Assembly on November 20, 2026 with all 178 members present voting in favor. It was promulgated on December 8 as Act No. 22137 and comes into force June 9, 2027. This tracker follows the estimated 635 potential honorees, review criteria and possible admissions eligibility for their children.",
   },
-  status: { ko: "국회 본회의 가결", en: "Passed by the National Assembly" },
+  status: {
+    ko: "12월 8일 공포 · 2027년 6월 9일 시행 예정",
+    en: "Promulgated December 8 · Commencement June 9, 2027",
+  },
   openedAt: "2000-12-04",
   publishedAt: "2026-11-20",
-  updatedAt: "2026-11-24",
+  updatedAt: "2026-12-23",
   continuationEligible: false,
   heroImage: {
     src: "/images/legislation/democracy-merit-2026/hero.webp",
@@ -64,6 +67,7 @@ export const democracyMeritBillTracker: PublicInterestWatchCase = {
     en: "Updated November 24 with the ministry announcement and reporting on the November 20 vote. The earlier entries were checked against public legislative records, reporting, the current higher education decree and a university admissions guide. The full committee-approved text could not be retrieved directly, so descriptions of those provisions rely on reporting that reviewed the Assembly documents.",
   },
   timeline: [
+    {"date":"2026-12-08","title":{"ko":"민주유공자법 공포, 2027년 6월 9일 시행","en":"Democratic Merit Act promulgated; commencement June 9, 2027"},"description":{"ko":"국가법령정보센터에 따르면 민주유공자 예우에 관한 법률은 12월 8일 법률 제22137호로 제정·공포됐습니다. 부칙에 따른 시행일은 2027년 6월 9일입니다. 공포는 개별 유공자 등록이나 대입 지원 자격 확정과는 다른 단계입니다.","en":"The National Law Information Center records the Act on Honoring Contributors to Democratization as promulgated on December 8, 2026 (Act No. 22137), with commencement on June 9, 2027. Promulgation does not determine individual registrations or admissions eligibility."},"status":"confirmed","sources":[{"publisher":{"ko":"국가법령정보센터","en":"National Law Information Center"},"title":{"ko":"민주유공자 예우에 관한 법률(법률 제22137호)","en":"Act on Honoring Contributors to Democratization, No. 22137"},"url":"https://www.law.go.kr/lsInfoP.do?lsiSeq=292461","publishedAt":"2026-12-08","kind":"document"}]},
     {
       date: "2026-11-20",
       title: { ko: "오후 본회의 가결, 재석 178명 전원 찬성", en: "Afternoon floor vote passes with all 178 present in favor" },
@@ -221,12 +225,12 @@ export const democracyMeritBillTracker: PublicInterestWatchCase = {
   proposals: [],
   followUpChecks: [
     {
-      ko: "공포일과 부칙에 따른 시행일, 후속 시행령을 확인한다.",
-      en: "Check the promulgation date, effective date and implementing decree.",
+      ko: "공포일(12월 8일)과 시행일(2027년 6월 9일)은 확인했다. 후속 시행령과 등록 안내를 확인한다.",
+      en: "Promulgation (December 8) and commencement (June 9, 2027) are established. Check implementing rules and registration guidance.",
     },
     {
-      ko: "법이 공포될 경우 보훈부가 제시하는 인정 증빙과 심사 기준, 등록·탈락 통계와 이의제기 절차를 확인한다.",
-      en: "If enacted, track evidence requirements, review criteria, approval and rejection counts, and appeal procedures.",
+      ko: "시행을 앞두고 보훈부가 제시하는 인정 증빙과 심사 기준, 등록·탈락 통계와 이의제기 절차를 확인한다.",
+      en: "Ahead of commencement, track evidence requirements, review criteria, approval and rejection counts, and appeal procedures.",
     },
     {
       ko: "교육부와 대학의 사회통합전형 적용 해석, 보훈관서의 증명서 발급 기준과 대학 모집요강 변경을 확인한다.",
@@ -279,5 +283,6 @@ export const democracyMeritBillTracker: PublicInterestWatchCase = {
     { label: { ko: "연세대학교 · 2027학년도 수시모집 국가보훈대상자 전형 요강", en: "Yonsei University · 2027 early admissions guide for veterans-affairs applicants" }, url: "https://www2.yonsei.ac.kr/entrance/2027/susi/upload/X_2.pdf" },
     { label: { ko: "국가보훈부 · 민주유공자법 국회 통과 (2026.11.20)", en: "Ministry of Patriots and Veterans Affairs · Assembly passage (Nov. 20, 2026)" }, url: "https://www.korea.kr/news/policyNewsView.do?newsId=148976190" },
     { label: { ko: "연합뉴스 · 본회의 표결 결과 (2026.11.20)", en: "Yonhap · Floor vote (Nov. 20, 2026)" }, url: "https://www.yna.co.kr/view/AKR20261120121451001" },
+    {"label":{"ko":"국가법령정보센터 · 민주유공자 예우에 관한 법률(2026.12.8 제정, 제22137호)","en":"National Law Information Center · Act No. 22137, December 8, 2026"},"url":"https://www.law.go.kr/lsInfoP.do?lsiSeq=292461"},
   ],
 };
