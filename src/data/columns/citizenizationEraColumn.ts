@@ -102,7 +102,12 @@ export const citizenizationEraColumn: SeedColumn = {
       "paragraphs": [
         "시민은 완성된 존재가 아니다. 누구나 시행착오를 겪고, 타인과 생각을 나누며, 판단을 수정하면서 성장한다. 시민의 권리는 이러한 성장을 이룬 사람에게만 주어지는 자격증이 아니다. 모든 사람은 이미 동등한 존엄과 권리를 가지며, 시민화는 그 권리를 실제로 행사할 수 있는 힘을 키우는 과정이다.",
         "씨앗은 우리의 역사 속에서 함석헌이 말했던 씨알의 문제의식을 이어받고자 한다. 평범한 한 사람을 역사의 주변부에 있는 존재로 보지 않고 스스로 생각하고 변화를 만들어 내는 주체로 바라보는 것이다. [7] [8]",
-        "씨앗을 만든 네 가지 생각도 바로 여기에 닿아 있다. 주체(Subject), 윤리(Ethics), 진화(Evolution), 의무(Duty). 스스로 판단하되 타인의 존엄을 존중하고, 자신의 생각을 끊임없이 성찰하며, 공동체에 대한 책임을 함께하는 시민이다.",
+        "씨앗을 만든 네 가지 생각도 바로 여기에 닿아 있다. 주체(Subject), 윤리(Ethics), 진화(Evolution), 의무(Duty). 스스로 판단하되 타인의 존엄을 존중하고, 자신의 생각을 끊임없이 성찰하며, 공동체에 대한 책임을 함께하는 시민이다."
+      ]
+    },
+    {
+      "title": "",
+      "paragraphs": [
         "그러한 변화는 위로부터 선포할 수 없다. 강요된 책임은 동원이고, 정해진 답을 주입하는 교육은 자유로운 시민의 성장을 가로막는다. 이웃과 함께 작은 문제 하나를 해결하는 경험에서부터 시민의 성장은 시작된다.",
         "우리는 산업화와 민주화를 이루어 낸 세대의 노력을 존중한다. 그리고 자녀들과 다음 세대에게 그들이 얻어 낸 것보다 더 넓은 자유를 넘겨주어야 한다.",
         "새로운 대한민국의 발전을 평가할 기준은 얼마나 큰 정부를 만들었는가, 얼마나 많은 국민을 특정 집단의 편으로 만들었는가가 아니다. 시민이 얼마나 자유롭게 판단하고 선택할 수 있는가, 그 자유를 빼앗으려는 권력에 얼마나 당당하게 맞설 수 있는가, 서로의 자유를 얼마나 존중하며 살아갈 수 있는가에 있다.",
@@ -127,6 +132,15 @@ export const citizenizationEraColumn: SeedColumn = {
       "credit": "AI 이미지",
       "sourceUrl": "",
       "afterSection": 4
+    },
+    {
+      "src": "images/columns/beyond-industrialization-democratization-citizenization-2026/seed-values-ko.png",
+      "alt": "SEED의 네 가지 핵심 가치: Subject 주체, Ethics 윤리, Evolution 진화, Duty 의무가 씨앗시민으로 이어지는 도표",
+      "caption": "주체·윤리·진화·의무의 네 가지 가치는 스스로 서고, 서로 존중하며, 함께 성장하는 씨앗시민의 철학이다.",
+      "credit": "씨앗의 소리 도식",
+      "sourceUrl": "",
+      "contain": true,
+      "afterSection": 7
     }
   ],
   "sourceNote": "이 칼럼은 산업화와 민주화의 성취를 계승하는 시민화의 개념과 씨앗의 사회 비전을 제안하는 필자의 논평이다. 철학자와 연구자의 개념은 각 원자료에 근거해 설명했으며, 시민화에 대한 종합적 정의는 씨앗의 소리의 견해다.",
@@ -253,7 +267,12 @@ export const citizenizationEraEnglish: ColumnTranslation = {
       "paragraphs": [
         "Citizens are not finished products. We all grow through trial and error, exchanging ideas with others and revising our judgments. Civic rights are not a certificate awarded only to those who have achieved such growth. Everyone already possesses equal dignity and rights; citizenization is the process of expanding the capacity to exercise those rights in practice.",
         "SEED seeks to carry forward the questions raised in Korea’s own intellectual history by Ham Seok-heon and his idea of ssial, or the seed of life. It regards the ordinary individual not as someone on the margins of history but as an agent capable of thinking independently and bringing about change. [7] [8]",
-        "The four ideas that gave SEED its name are rooted in that understanding: Subject, Ethics, Evolution and Duty. The citizen judges independently while respecting the dignity of others, constantly reflecting on their own beliefs and sharing responsibility for the community.",
+        "The four ideas that gave SEED its name are rooted in that understanding: Subject, Ethics, Evolution and Duty. The citizen judges independently while respecting the dignity of others, constantly reflecting on their own beliefs and sharing responsibility for the community."
+      ]
+    },
+    {
+      "title": "",
+      "paragraphs": [
         "Such change cannot be proclaimed from above. Responsibility imposed by force becomes mobilization, and education that inculcates predetermined answers obstructs citizens’ free development. Civic growth begins with the experience of solving even a small problem together with neighbors.",
         "We honor the efforts of the generations that achieved industrialization and democratization. And we owe our children and the generations to come a wider sphere of freedom than the one those generations secured.",
         "The measure of a renewed Republic of Korea should not be how large a government it creates, or how many people are recruited to a particular faction. It should be how freely citizens can judge and choose, how confidently they can stand up to powers that threaten their freedom, and how well they can live while respecting one another's liberty.",
@@ -273,6 +292,12 @@ export const citizenizationEraEnglish: ColumnTranslation = {
       "alt": "Citizens of different generations reviewing maps and documents and discussing ideas in a neighborhood library",
       "caption": "Civic growth begins when people deliberate and solve shared problems in their everyday lives.",
       "credit": "AI image"
+    },
+    {
+      "src": "images/columns/beyond-industrialization-democratization-citizenization-2026/seed-values-en.png",
+      "alt": "The four core values of SEED: Subject, Ethics, Evolution and Duty, together forming the civic person.",
+      "caption": "Subject, Ethics, Evolution and Duty express the philosophy of citizens who stand independently, respect one another, and grow together.",
+      "credit": "SEED VOICE diagram"
     }
   ],
   "sourceNote": "This opinion column proposes citizenization as a concept and social vision building on industrialization and democratization. The philosophical references are grounded in the sources; the synthesis and definition of citizenization represent SEED VOICE’s editorial position.",
