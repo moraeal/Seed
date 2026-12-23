@@ -1,3 +1,5 @@
+import { government24AiEnglish } from "../government24AiBriefing";
+import { livelihoodCreditEnglish } from "../livelihoodCreditBriefing";
 import { ticketScalpingEnglish } from "../ticketScalpingBriefing";
 import { presidentialTrialsEnglish } from "../presidentialTrialsBriefing";
 import { politicalSatireEnglish } from "../politicalSatireBriefing";
@@ -46,6 +48,8 @@ import { youthRentCredit2026Translation } from "./youthRentCredit2026";
 import { farmlandRetirementTranslation } from "./briefingFarmlandRetirement";
 
 export const briefingTranslations: Record<string, BriefingTranslation> = {
+  "government24-ai-secretary-citizen-guide-2026": government24AiEnglish,
+  "livelihood-credit-loan-not-grant-2026": livelihoodCreditEnglish,
   "ticket-scalping-rules-reporting-2026": ticketScalpingEnglish,
   "presidential-trials-withdrawal-of-charges": presidentialTrialsEnglish,
   "political-satire-and-online-ridicule-bill": politicalSatireEnglish,
