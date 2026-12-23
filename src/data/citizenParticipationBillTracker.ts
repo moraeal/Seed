@@ -16,16 +16,16 @@ export const citizenParticipationBillTracker: PublicInterestWatchCase = {
     "en": "Citizen Participation Framework Bill: Who Shaped It, and Where Does It Stand?"
   },
   "summary": {
-    "ko": "대선 정책협약에서 국회 상임위원회 심사까지 시민참여기본법의 경과를 추적합니다. 법 제정을 추진하는 시민사회단체는 11월 4일 국회에서 기자회견을 열고 연내 제정과 국가시민참여위원회 설치를 요구했습니다. 국회 심사와 함께 위원 인선, 지원조직의 권한과 예산을 살펴봅니다.",
-    "en": "This tracker follows the Citizen Participation Framework Bill from a campaign agreement to committee review. On November 4, a coalition of civic groups held a press conference at the National Assembly calling for passage by year-end and creation of a national participation commission. SEED follows committee proceedings, appointments, support bodies and public funding."
+    "ko": "대선 정책협약에서 국회 상임위원회 심사까지 시민참여기본법의 경과를 추적합니다. 추진위는 12월 14일 국회 앞에서 연내 제정과 국가시민참여위원회 설치를 촉구했습니다. 국회 의결 여부와 위원 인선, 지원조직의 권한과 예산을 살펴봅니다.",
+    "en": "This tracker follows the Citizen Participation Framework Bill from the campaign agreement to committee review. On December 14 the advocacy coalition called for enactment by year-end and creation of a national participation commission outside the Assembly. We follow the bill’s progress, appointments, support bodies and funding."
   },
   "status": {
-    "ko": "시민사회추진위 국회 기자회견 · 행안위 심사 단계",
-    "en": "Coalition makes its case at parliament · Bill remains in committee"
+    "ko": "12월 14일 추진위 긴급행동 · 국회 심사 진행",
+    "en": "December 14 coalition action · Bill under committee review"
   },
   "openedAt": "2018-03-08",
   "publishedAt": "2026-11-01",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-23",
   "continuationEligible": false,
   "heroImage": {
     "src": "/images/monitoring/citizen-participation-2026/hero.webp",
@@ -86,6 +86,33 @@ export const citizenParticipationBillTracker: PublicInterestWatchCase = {
     "en": "The November 3 meeting and November 4 Assembly visit are scheduled activities. The government’s December enactment target is not a confirmed parliamentary timetable, and the partial cost estimate is not total program spending."
   },
   "timeline": [
+    {
+      "date": "2026-12-14",
+      "title": {
+        "ko": "시민사회추진위, 국회 앞에서 연내 제정 촉구",
+        "en": "Civic coalition calls for enactment outside the Assembly"
+      },
+      "description": {
+        "ko": "국가시민참여위원회 설립 시민사회추진위원회가 국회 앞에서 기자회견을 열었습니다. 주최 측은 시민사회 활동가 등 약 200명이 참석했다고 밝혔고 국가시민참여위원회 설치와 시민참여·민주시민교육 관련 국가종합계획을 요구했습니다. 추진위는 11월 법안소위 공청회가 열렸다고 설명했으나 국회 의결이나 법률 시행이 확인된 것은 아닙니다.",
+        "en": "The coalition advocating a national civic participation commission held a press conference outside the Assembly. Organizers reported around 200 attendees and called for a commission and a national plan for civic participation and civic education. The coalition reported a November subcommittee hearing; this does not establish passage or commencement."
+      },
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "시민사회단체연대회의",
+            "en": "Civil Society Organizations Network in Korea"
+          },
+          "title": {
+            "ko": "시민참여기본법 제정 촉구 시민사회 긴급행동",
+            "en": "Organizer’s record of December 14 press conference"
+          },
+          "url": "https://imweb3100150730.imweb.me/act/?bmode=view&idx=176996101",
+          "publishedAt": "2026-12-14",
+          "kind": "document"
+        }
+      ]
+    },
     {
       "date": "2026-11-04",
       "title": {
@@ -1254,6 +1281,20 @@ export const citizenParticipationBillTracker: PublicInterestWatchCase = {
         "en": "Civil Society Organizations Network in Korea · Organizer’s record of National Assembly press conference"
       },
       "url": "https://imweb3100150730.imweb.me/act/?bmode=view&idx=175417968&q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&t=board"
+    },
+    {
+      "label": {
+        "ko": "시민사회단체연대회의 · 12월 14일 기자회견 기록",
+        "en": "Civil Society Organizations Network · December 14 press conference"
+      },
+      "url": "https://imweb3100150730.imweb.me/act/?bmode=view&idx=176996101"
+    },
+    {
+      "label": {
+        "ko": "소셜임팩트뉴스 · 12월 18일 기자회견 보도",
+        "en": "Social Impact News · December 18 report on the press conference"
+      },
+      "url": "https://www.socialimpactnews.net/news/articleViewAmp.html?idxno=8416"
     }
   ]
 };
