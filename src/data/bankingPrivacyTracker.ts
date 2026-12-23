@@ -15,16 +15,16 @@ export const bankingPrivacyTracker: PublicInterestWatchCase = {
     "en": "My bank-held information leaked: Tracking the AI hacking inquiry and compensation"
   },
   "summary": {
-    "ko": "금융당국은 금융권 개인정보 유출에 따른 보이스피싱 등 2차 피해 특별대응기간을 12월 말까지 연장했습니다. 11월 6일 기준 관련 고객 자금 피해 신고는 없다고 밝혔습니다. 은행별 통지, 피해 접수와 실제 보상 지급 현황을 추적합니다.",
-    "en": "Financial regulators extended their special response to voice phishing and other harms linked to financial-sector data breaches through December. They said no related customer losses had been reported as of November 6. This tracker follows bank notifications, claims and compensation actually paid."
+    "ko": "12월 17일 우리은행 제휴서비스 신청인·직원 개인정보 1만4,175건과 SC제일은행 고객 236명의 정보 유출이 보도됐습니다. 양 은행의 안내·보안 조치와 실제 피해 구제를 추적합니다. 11월 6일 금융당국은 2차 피해 특별대응기간을 12월 말까지 연장한다고 밝혔습니다.",
+    "en": "On December 17, reports identified exposure of 14,175 Woori Bank partner-service applicant and employee records and data of 236 SC First Bank customers. We track bank notifications, protective action and actual redress. On November 6 regulators announced that the special response to secondary harm would continue through December."
   },
   "status": {
-    "ko": "금융당국, 2차 피해 특별대응 12월 말까지 연장",
-    "en": "Regulators extend special response to secondary harm through December"
+    "ko": "12월 17일 우리은행·SC제일은행 유출 공개",
+    "en": "Woori and SC First Bank breaches disclosed December 17"
   },
   "openedAt": "2026-09-30",
   "publishedAt": "2026-10-08",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-23",
   "continuationEligible": false,
   "displayMode": "layered",
   "heroImage": {
@@ -44,16 +44,26 @@ export const bankingPrivacyTracker: PublicInterestWatchCase = {
   },
   "snapshot": {
     "conclusion": {
-      "ko": "금융당국은 11월 6일 개인정보 유출 2차 피해 특별대응기간을 12월 말까지 연장한다고 밝혔다. 당국에 보고된 고객 자금 피해는 당시 없었다. 은행별 조사 결과와 실제 피해 구제는 계속 확인한다.",
-      "en": "On November 6, regulators extended their special response to secondary harm from data breaches through December. They had received no reports of resulting customer financial losses as of that date. Bank-specific findings and redress remain under review."
+      "ko": "12월 17일 우리은행과 SC제일은행의 정보 유출이 보도됐습니다. 각 은행의 통지 및 실제 피해 구제와 금융당국의 12월 말까지의 특별대응 조치를 계속 확인합니다.",
+      "en": "Reports on December 17 identified breaches at Woori and SC First Bank. We continue to track notices, actual redress and the regulators’ special response through the end of December."
     },
     "keyFacts": [
+      {
+        "ko": "우리은행 1만4,175건 및 SC제일은행 고객 236명 유출이 보도됐습니다. 건수와 인원은 서로 다른 단위입니다.",
+        "en": "Reports identified 14,175 exposed Woori records and 236 affected SC First Bank customers; these are different units."
+      },
       {
         "ko": "금융당국은 추가 개인정보 유출이 확인됨에 따라 11월 5일까지였던 특별대응기간을 12월 말까지 연장한다고 밝혔습니다. 금융회사는 유출 고객 전담 상담창구와 이상거래 탐지 강화 등 예방조치를 계속합니다. 당국은 11월 6일 현재 최근 유출 사고와 관련해 보이스피싱·스미싱으로 고객 자금이 빠져나갔다고 보고된 사례가 없다고 밝혔습니다.",
         "en": "Regulators said they were extending the response, originally due to end November 5, through December following further data breaches. Financial firms would continue dedicated customer helplines and enhanced transaction monitoring. As of November 6, regulators said they had received no reports of customers losing funds to voice or text-message phishing linked to the recent breaches."
       },
-      {"ko": "국민은행은 기존 침해사고 재검증에서 2,091명의 정보 유출을 추가 확인했다고 밝혔습니다. 새로 확인된 대상은 고객 1,631명과 전·현직 임직원 460명이며, 기존 119명을 합친 전체 인원은 2,210명입니다. 새로운 공격의 발생이나 신한은행 유출 인원 증가를 뜻하지 않습니다.", "en": "KB said a review of its existing breach identified 2,091 additional people: 1,631 customers and 460 current or former employees. The total, including 119 previously identified people, is 2,210. This is not a new attack or an increase in Shinhan’s separate breach total."},
-      { "ko": "10월 19일 국감에서 신한은행 유출 대상 고객의 직접 조회율이 약 22%로 지적됐습니다. 피해가 확인되면 전액 보상한다는 은행의 약속과 실제 지급 실적은 다릅니다.", "en": "At the October 19 hearing, a lawmaker cited approximately 22% self-lookup among Shinhan's affected customers. A pledge to compensate resulting losses does not establish paid claims." },
+      {
+        "ko": "국민은행은 기존 침해사고 재검증에서 2,091명의 정보 유출을 추가 확인했다고 밝혔습니다. 새로 확인된 대상은 고객 1,631명과 전·현직 임직원 460명이며, 기존 119명을 합친 전체 인원은 2,210명입니다. 새로운 공격의 발생이나 신한은행 유출 인원 증가를 뜻하지 않습니다.",
+        "en": "KB said a review of its existing breach identified 2,091 additional people: 1,631 customers and 460 current or former employees. The total, including 119 previously identified people, is 2,210. This is not a new attack or an increase in Shinhan’s separate breach total."
+      },
+      {
+        "ko": "10월 19일 국감에서 신한은행 유출 대상 고객의 직접 조회율이 약 22%로 지적됐습니다. 피해가 확인되면 전액 보상한다는 은행의 약속과 실제 지급 실적은 다릅니다.",
+        "en": "At the October 19 hearing, a lawmaker cited approximately 22% self-lookup among Shinhan's affected customers. A pledge to compensate resulting losses does not establish paid claims."
+      },
       {
         "ko": "신한은행이 발표한 대상은 대출 신청 고객 약 2만5천 명이다.",
         "en": "Shinhan’s disclosed affected group is about 25,000 loan applicants."
@@ -68,7 +78,10 @@ export const bankingPrivacyTracker: PublicInterestWatchCase = {
       }
     ],
     "tracking": [
-      { "ko": "유출 대상 고객 전원에게 도달한 통지의 근거, 미조회자 안내와 실제 보상 인정 기준·지급 실적", "en": "Evidence that notices reached all exposed customers, outreach to non-checkers, compensation criteria and amounts actually paid" },
+      {
+        "ko": "유출 대상 고객 전원에게 도달한 통지의 근거, 미조회자 안내와 실제 보상 인정 기준·지급 실적",
+        "en": "Evidence that notices reached all exposed customers, outreach to non-checkers, compensation criteria and amounts actually paid"
+      },
       {
         "ko": "조사로 확정된 유출 항목·침입 경로·책임",
         "en": "Exposure categories, intrusion paths and responsibility established by the inquiry"
@@ -84,6 +97,13 @@ export const bankingPrivacyTracker: PublicInterestWatchCase = {
     ]
   },
   "keyChanges": [
+    {
+      "date": "2026-12-17",
+      "text": {
+        "ko": "우리은행과 SC제일은행의 추가 정보 유출 및 보안대응이 공개됐습니다.",
+        "en": "Woori and SC First Bank disclosed further data exposure and protective measures."
+      }
+    },
     {
       "date": "2026-11-06",
       "text": {
@@ -142,6 +162,46 @@ export const bankingPrivacyTracker: PublicInterestWatchCase = {
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-17",
+      "title": {
+        "ko": "우리은행·SC제일은행 정보 유출 공개와 대응",
+        "en": "Woori and SC First Bank disclose data exposures and responses"
+      },
+      "description": {
+        "ko": "연합뉴스는 우리은행 제휴서비스 신청인 및 직원의 개인정보 1만4,175건이 유출됐다고 보도했습니다. SC제일은행은 공지에서 인터넷뱅킹 이용자 번호와 입출금 계좌번호의 유출을 확인했으며 연합뉴스는 대상 고객을 236명으로 전했습니다. 우리은행은 별도 공지에서 18일부터 전자금융 아이디 로그인을 일시 중단한다고 밝혔습니다. 유출 건수와 사람 수는 구분하며 실제 금전 피해와 지급한 보상액은 추가로 확인합니다.",
+        "en": "Yonhap reported exposure of 14,175 Woori Bank partner-service applicant and employee records. SC First Bank confirmed exposure of internet banking user numbers and deposit-account numbers in its notice; Yonhap reported 236 affected customers. Woori separately announced a temporary suspension of its electronic banking ID login starting December 18. Record counts are distinct from people counts; subsequent financial losses and compensation paid require verification."
+      },
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "SC제일은행",
+            "en": "SC First Bank"
+          },
+          "title": {
+            "ko": "개인(신용)정보유출 안내",
+            "en": "Notice of personal credit information exposure"
+          },
+          "url": "https://www.standardchartered.co.kr/url/lms/notice/privacy/privacy_noti.html",
+          "publishedAt": "2026-12-17",
+          "kind": "document"
+        },
+        {
+          "publisher": {
+            "ko": "우리은행",
+            "en": "Woori Bank"
+          },
+          "title": {
+            "ko": "전자금융 아이디 로그인 일시 중단 안내",
+            "en": "Temporary suspension of electronic banking ID login"
+          },
+          "url": "https://spot.wooribank.com/pot/Dream?ARTICLE_ID=65736&__STEP=1&withyou=BPPBC0035",
+          "publishedAt": "2026-12-17",
+          "kind": "document"
+        }
+      ]
+    },
     {
       "date": "2026-11-06",
       "title": {
@@ -225,16 +285,47 @@ export const bankingPrivacyTracker: PublicInterestWatchCase = {
     },
     {
       "date": "2026-10-19",
-      "title": { "ko": "5대 은행장 국감 사과…신한 유출 고객 조회 약 22%·실제 보상 문제", "en": "Five bank chiefs apologize; Shinhan breach lookup and compensation questioned" },
+      "title": {
+        "ko": "5대 은행장 국감 사과…신한 유출 고객 조회 약 22%·실제 보상 문제",
+        "en": "Five bank chiefs apologize; Shinhan breach lookup and compensation questioned"
+      },
       "description": {
         "ko": "10월 19일 국회 정무위원회 금융감독원 국정감사에서 5대 은행장들이 해킹·정보유출에 사과하고 보안예산·인력과 AI 보안체계 보강을 약속했습니다. 김재섭 의원은 신한은행의 약 2만5천 명 유출 대상 고객 중 유출 여부를 직접 조회한 비율이 약 22%라고 지적했습니다. 신한은행은 10월 1일 피해 발생 시 전액 보상을 약속했으나, 이는 피해자 전원 일괄 배상이 아니며 실제 피해와 유출의 인과관계 인정 기준, 지급 건수·금액이 확인됐다는 뜻은 아닙니다.",
         "en": "At the October 19 Financial Supervisory Service audit, leaders of five major banks apologized over attacks and pledged investment in staff and AI-assisted security. Lawmaker Kim Jae-seop said only around 22% of Shinhan customers identified as exposed had checked their breach status. Shinhan had pledged full compensation for consequential losses on October 1, but this is not automatic payment to everyone affected; causal criteria and actual compensation awards remain unverified."
       },
-      "change": { "ko": "보안 대응 책임에서 고객 통지·피해 입증 부담과 보상 실효성으로 쟁점 확대", "en": "Oversight extends to customer notification, proof of harm and actual redress" },
+      "change": {
+        "ko": "보안 대응 책임에서 고객 통지·피해 입증 부담과 보상 실효성으로 쟁점 확대",
+        "en": "Oversight extends to customer notification, proof of harm and actual redress"
+      },
       "status": "confirmed",
       "sources": [
-        { "publisher": { "ko": "쿠키뉴스", "en": "Kukinews" }, "title": { "ko": "해킹 대응부터 점포 축소까지…고개 숙인 5대 은행장", "en": "Five bank chiefs apologize at security audit" }, "url": "https://m.kukinews.com/article/view/kuk202610190203", "thumbnailSrc": "/images/monitoring/source-articles/source-link-editorial.svg", "publishedAt": "2026-10-19", "kind": "article" },
-        { "publisher": { "ko": "녹색경제신문", "en": "Green Economic Daily" }, "title": { "ko": "정보유출 전액 보상 약속했지만 기준과 절차는 미정", "en": "Compensation pledges lack finalized criteria" }, "url": "https://www.greened.kr/news/articleView.html?idxno=351843", "publishedAt": "2026-10-12", "kind": "article" }
+        {
+          "publisher": {
+            "ko": "쿠키뉴스",
+            "en": "Kukinews"
+          },
+          "title": {
+            "ko": "해킹 대응부터 점포 축소까지…고개 숙인 5대 은행장",
+            "en": "Five bank chiefs apologize at security audit"
+          },
+          "url": "https://m.kukinews.com/article/view/kuk202610190203",
+          "thumbnailSrc": "/images/monitoring/source-articles/source-link-editorial.svg",
+          "publishedAt": "2026-10-19",
+          "kind": "article"
+        },
+        {
+          "publisher": {
+            "ko": "녹색경제신문",
+            "en": "Green Economic Daily"
+          },
+          "title": {
+            "ko": "정보유출 전액 보상 약속했지만 기준과 절차는 미정",
+            "en": "Compensation pledges lack finalized criteria"
+          },
+          "url": "https://www.greened.kr/news/articleView.html?idxno=351843",
+          "publishedAt": "2026-10-12",
+          "kind": "article"
+        }
       ]
     },
     {
@@ -254,8 +345,14 @@ export const bankingPrivacyTracker: PublicInterestWatchCase = {
       "status": "new",
       "sources": [
         {
-          "publisher": { "ko": "뉴스핌", "en": "Newspim" },
-          "title": { "ko": "이양수 의원 공개자료: 국민은행 해킹 사고 경영진 보고에 81시간 넘게 걸려", "en": "Parliamentary data show 81-hour delay in KB bank incident escalation" },
+          "publisher": {
+            "ko": "뉴스핌",
+            "en": "Newspim"
+          },
+          "title": {
+            "ko": "이양수 의원 공개자료: 국민은행 해킹 사고 경영진 보고에 81시간 넘게 걸려",
+            "en": "Parliamentary data show 81-hour delay in KB bank incident escalation"
+          },
           "url": "https://m.newspim.com/news/view/20261019001070",
           "thumbnailSrc": "/images/news/privacy-ai-banking-2026/hero.webp",
           "publishedAt": "2026-10-19",
@@ -522,7 +619,8 @@ export const bankingPrivacyTracker: PublicInterestWatchCase = {
     "ko": "AI가 모든 공격을 스스로 수행했다거나 특정 정부의 정책이 신고 증가의 원인이라는 사실은 확인되지 않았다. 제도 연구에서 제기된 구조적 배경과 이번 사건의 직접 원인은 구분한다.",
     "en": "Neither fully autonomous AI execution nor a causal link between one administration’s policies and rising notifications has been established. Institutional background raised in studies is kept separate from this incident’s direct causes."
   },
-  "sources": [{
+  "sources": [
+    {
       "label": {
         "ko": "뉴스핌 — 신한은행 대출 신청 고객 약 2만5천 명 정보 유출",
         "en": "Newspim — Shinhan discloses a breach affecting about 25,000 loan applicants"
@@ -606,8 +704,20 @@ export const bankingPrivacyTracker: PublicInterestWatchCase = {
       },
       "url": "https://www.news1.kr/it-science/security-hacking/6310284"
     },
-    {"label": {"ko": "뉴스핌 · 국민은행 정보유출 2,091명 추가 확인", "en": "Newspim · KB identifies 2,091 additional people affected"}, "url": "https://ir.newspim.com/news/view/20261026001216"},
-    {"label": {"ko": "미디어펜 · 신한·하나은행의 유출 고객 지원책", "en": "Media Pen · Support plans for Shinhan and Hana breach victims"}, "url": "https://www.mediapen.com/news/view/1131463"},
+    {
+      "label": {
+        "ko": "뉴스핌 · 국민은행 정보유출 2,091명 추가 확인",
+        "en": "Newspim · KB identifies 2,091 additional people affected"
+      },
+      "url": "https://ir.newspim.com/news/view/20261026001216"
+    },
+    {
+      "label": {
+        "ko": "미디어펜 · 신한·하나은행의 유출 고객 지원책",
+        "en": "Media Pen · Support plans for Shinhan and Hana breach victims"
+      },
+      "url": "https://www.mediapen.com/news/view/1131463"
+    },
     {
       "label": {
         "ko": "금융위원회·금융감독원 · 금융권 개인정보 유출 2차 피해 예방조치 연장",
@@ -621,6 +731,27 @@ export const bankingPrivacyTracker: PublicInterestWatchCase = {
         "en": "Yonhap News Agency · Regulators extend special response to data breaches"
       },
       "url": "https://www.yna.co.kr/amp/view/AKR20261106079900002"
+    },
+    {
+      "label": {
+        "ko": "연합뉴스 · 우리은행·SC제일은행 정보 유출 (12.17)",
+        "en": "Yonhap · Woori and SC First Bank data exposure (Dec. 17)"
+      },
+      "url": "https://www.yna.co.kr/view/AKR20261217100152002"
+    },
+    {
+      "label": {
+        "ko": "SC제일은행 · 개인정보 유출 안내",
+        "en": "SC First Bank · Data exposure notice"
+      },
+      "url": "https://www.standardchartered.co.kr/url/lms/notice/privacy/privacy_noti.html"
+    },
+    {
+      "label": {
+        "ko": "우리은행 · 전자금융 로그인 일시 중단 안내",
+        "en": "Woori Bank · Temporary ID login suspension notice"
+      },
+      "url": "https://spot.wooribank.com/pot/Dream?ARTICLE_ID=65736&__STEP=1&withyou=BPPBC0035"
     }
   ],
   "relatedContents": [
