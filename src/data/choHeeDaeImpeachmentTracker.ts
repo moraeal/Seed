@@ -15,16 +15,16 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     "en": "Chief Justice Cho’s impeachment: 588 days from the Lee judgment to the Assembly vote"
   },
   "summary": {
-    "ko": "2025년 이재명 후보 재판을 둘러싼 첫 탄핵 요구에서 2026년 국회 가결과 헌법재판소 심판까지, 사건의 흐름과 여섯 가지 소추 사유를 추적한다.",
-    "en": "From the first impeachment calls over Lee Jae-myung’s trial in 2025 to the 2026 Assembly vote and Constitutional Court proceedings, this tracker follows the timeline and six grounds."
+    "ko": "2025년 이재명 후보 재판을 둘러싼 첫 탄핵 요구부터 국회 가결과 헌법재판소 심판까지 추적한다. 12월 21일 조 대법원장 측이 답변서를 제출하고 탄핵 각하와 직무정지 효력정지를 요청했다. 이는 당사자 주장으로, 헌재 판단은 아직 나오지 않았다.",
+    "en": "This record follows the first impeachment calls over Lee Jae-myung’s trial, the Assembly vote and Constitutional Court proceedings. On December 21 Cho’s lawyers filed a response requesting dismissal and suspension of the effect of his removal from duties. These are the party’s arguments, not rulings."
   },
   "status": {
-    "ko": "헌법재판소 탄핵심판 진행",
-    "en": "Constitutional Court proceedings"
+    "ko": "답변서 제출 · 12월 29일 첫 변론준비기일 예정",
+    "en": "Response filed · First preparatory hearing set for December 29"
   },
   "openedAt": "2025-04-22",
   "publishedAt": "2026-12-15",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-23",
   "continuationEligible": false,
   "heroImage": {
     "src": "/images/briefings/judicial-independence-and-impeachment/hero.webp",
@@ -81,6 +81,33 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     "en": "Checked as of the morning of December 15, 2026 against the Assembly motion, court materials, Cho’s statement and reporting. Allegations are distinguished from established procedural events."
   },
   "timeline": [
+    {
+      "date": "2026-12-21",
+      "title": {
+        "ko": "조희대 측 답변서 제출, 각하와 직무정지 효력정지 요청",
+        "en": "Cho files response, seeks dismissal and suspension of effect"
+      },
+      "description": {
+        "ko": "조 대법원장 대리인단은 답변서를 제출하며 국회가 재판상 판단을 문제 삼아 소추권을 남용했다는 입장을 밝혔다. 각하와 직무정지 효력정지를 요청했다. 헌재 관계자는 재판관들이 답변서와 첫 변론준비기일 관련 사항을 논의했다고 밝혔다. 이는 각하 또는 효력정지 결정이 내려졌다는 뜻은 아니다. [56] [57] [58]",
+        "en": "Cho’s lawyers submitted their response, contending that the Assembly abused impeachment authority by targeting judicial decisions. They requested dismissal and suspension of the effect of his suspension from duties. A court official said the justices discussed the response and preparation for the first hearing. No ruling granting either request has been established. [56] [57] [58]"
+      },
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "아시아경제",
+            "en": "Asia Business Daily"
+          },
+          "title": {
+            "ko": "조희대 측 답변서 제출",
+            "en": "Cho’s lawyers file response"
+          },
+          "url": "https://view.asiae.co.kr/article/social-general/2026122113393051444",
+          "publishedAt": "2026-12-21",
+          "kind": "article"
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "title": {
@@ -1338,6 +1365,27 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "en": "Yonhap · Early impeachment calls"
       },
       "url": "https://www.yna.co.kr/view/AKR20250502066051001"
+    },
+    {
+      "label": {
+        "ko": "아시아경제 · 12월 21일 답변서 제출",
+        "en": "Asia Business Daily · Response filed December 21"
+      },
+      "url": "https://view.asiae.co.kr/article/social-general/2026122113393051444"
+    },
+    {
+      "label": {
+        "ko": "뉴시스 · 헌재 재판관회의·주요 쟁점 논의(12월 21일)",
+        "en": "Newsis · Constitutional Court discussion on December 21"
+      },
+      "url": "https://www.newsis.com/sokbo/new_view.htm?flag=alist_f&id=NISX20261221_0003918266"
+    },
+    {
+      "label": {
+        "ko": "연합뉴스 · 12월 22일 답변서 주요 내용",
+        "en": "Yonhap · Main arguments in Cho’s response, December 22"
+      },
+      "url": "https://www.yna.co.kr/view/AKR20261222149500004?section=society%2Fcourt-police"
     }
   ],
   "displayMode": "layered",
@@ -1356,8 +1404,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "en": "Service of the resolution suspended his duties; Justice Cheon Dae-yeop is acting chief justice."
       },
       {
-        "ko": "12월 21일 답변서 제출 기한과 29일 첫 변론준비기일이 예정돼 있습니다.",
-        "en": "A response was due December 21, with the first preparatory hearing set for December 29."
+        "ko": "12월 21일 답변서를 제출했고 29일 첫 변론준비기일이 예정돼 있습니다. [56] [57]",
+        "en": "Cho filed his response on December 21; the first preparatory hearing remains scheduled for December 29. [56] [57]"
       }
     ],
     "tracking": [
@@ -1366,8 +1414,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
         "en": "What evidence the Assembly presents for illegality and seriousness across its six grounds"
       },
       {
-        "ko": "조 대법원장이 재판 일정과 소추 사유에 대해 어떻게 답변하는가",
-        "en": "How Cho answers the allegations and explains the trial schedules"
+        "ko": "조 대법원장의 각하·직무정지 효력정지 요청에 헌재가 어떻게 판단하는가",
+        "en": "How the court responds to Cho’s requests for dismissal and suspension of the effect of his suspension from duties"
       },
       {
         "ko": "헌재가 절차를 어떻게 진행하고 사법부 독립과 국회의 탄핵소추권을 어떻게 판단하는가",
@@ -1376,6 +1424,13 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
     ]
   },
   "keyChanges": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "ko": "조 대법원장 측이 답변서를 내고 각하와 직무정지 효력정지를 요청했다. 헌재 최종 판단은 미정이다.",
+        "en": "Cho’s lawyers filed a response seeking dismissal and suspension of the effect of his suspension from duties. The court’s decision remains pending."
+      }
+    },
     {
       "date": "2026-12-14",
       "text": {
@@ -1513,8 +1568,8 @@ export const choHeeDaeImpeachmentTracker: PublicInterestWatchCase = {
             "en": "Impeachment is not removal. The Constitutional Court must determine whether Cho violated the Constitution or law in office and whether any violation was serious enough to justify removal. At least six justices must agree to remove him. [53]"
           },
           {
-            "ko": "12월 15일 오전 기준 조 대법원장 측 답변서 제출 기한은 12월 21일, 첫 변론준비기일은 12월 29일 오후 3시로 알려졌습니다. 앞으로 국회가 위법 사유를 어떤 증거로 입증하는지, 조 대법원장이 어떻게 반박하는지, 헌재가 어떤 판단을 내리는지 계속 살펴보겠습니다. [12] [13]",
-            "en": "As of the morning of December 15, Cho’s response was due December 21 and the first preparatory hearing was set for 3 p.m. December 29. SEED Voice will follow the Assembly’s evidence, Cho’s response and the court’s decision. [12] [13]"
+            "ko": "12월 21일 조 대법원장 측은 답변서를 제출했습니다. 재판상 판단을 탄핵 대상으로 삼은 소추가 위헌적이고 소추권 남용에 해당한다고 주장하면서 각하와 직무정지 효력정지를 요청했습니다. 이는 헌재 판단이 아니라 조 대법원장 측 주장입니다. 12월 29일 첫 변론준비기일이 예정돼 있습니다. [13] [56] [57] [58]",
+            "en": "Cho filed his response on December 21. His lawyers argued that targeting judicial decisions through impeachment was unconstitutional and an abuse of the Assembly’s power, requesting dismissal and suspension of the effect of his suspension from duties. These are the defense’s arguments, not the court’s findings. The first preparatory hearing remains set for December 29. [13] [56] [57] [58]"
           }
         ]
       }

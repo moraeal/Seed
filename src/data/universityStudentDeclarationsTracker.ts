@@ -15,16 +15,16 @@ export const universityStudentDeclarationsTracker: PublicInterestWatchCase = {
     "en": "The chief justice’s impeachment and a campus awakening: From posters to student assemblies and joint action"
   },
   "summary": {
-    "ko": "대법원장 탄핵소추안 가결 뒤 대학가의 시국선언이 학생총회와 전국 공동행동으로 이어졌다. 학교별 움직임과 서로 다른 목소리, 앞으로의 일정을 추적한다.",
-    "en": "After parliament impeached the chief justice, campus declarations grew into student assemblies and joint action. This tracker follows the schools, differing views and upcoming events."
+    "ko": "대법원장 탄핵소추안 가결 뒤 대학가 시국선언이 학생총회와 전국 공동행동으로 이어졌다. 12월 23일 새벽까지 보도상 9개 대학에서 규탄 결의가 가결됐다. 이날 예정된 전국 공동행동의 실제 참여와 결과는 따로 확인한다.",
+    "en": "After parliament impeached the chief justice, campus declarations grew into student assemblies and joint action. Reports through early December 23 recorded resolutions condemning the impeachment at nine universities. The actual participation and outcome of the planned nationwide action remain to be verified."
   },
   "status": {
-    "ko": "학생총회·공동행동 진행",
-    "en": "Student assemblies and joint action"
+    "ko": "9개 대학 규탄 결의 보도 · 23일 공동행동 예정",
+    "en": "Resolutions reported at nine universities · December 23 joint action planned"
   },
   "openedAt": "2026-12-10",
   "publishedAt": "2026-12-21",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-23",
   "continuationEligible": false,
   "displayMode": "layered",
   "heroImage": {
@@ -80,8 +80,8 @@ export const universityStudentDeclarationsTracker: PublicInterestWatchCase = {
     }
   ],
   "sourceBasis": {
-    "ko": "2026년 12월 21일 오전까지 공개된 대학 시국선언 자료와 언론 보도를 대조했다. 예정된 행사와 결과를 구분하고 조사 수치는 해당 응답자 기준으로 표기했다.",
-    "en": "Checked against campus statements and reporting available on the morning of December 21, 2026. Scheduled events are distinguished from outcomes; survey percentages describe respondents only."
+    "ko": "2026년 12월 23일 오전까지 공개된 대학 시국선언 자료와 언론 보도를 대조했다. 학생총회 참석 및 표결 수치는 전체 재학생이 아닌 참여자 기준이며 예정된 행사와 결과를 구분했다.",
+    "en": "Checked against campus statements and reporting available on the morning of December 23, 2026. Assembly attendance and voting figures describe participants rather than all enrolled students; planned events are distinguished from outcomes."
   },
   "narrativeOverview": {
     "title": {
@@ -228,8 +228,16 @@ export const universityStudentDeclarationsTracker: PublicInterestWatchCase = {
         },
         "paragraphs": [
           {
-            "ko": "12월 21일: 중앙대 서울·다빈치캠퍼스와 부산대 학생총회가 예고됐다. 실제 개최와 안건 처리 결과는 확인이 필요하다. 12월 22일: 서울대와 연세대가 학생총회를 열 계획이다. 12월 23일: 전국 대학 총학생회 공동행동이 신촌 집회와 국회 행진을 예고했다. · 별도 확인: 한남대의 21일 예정 학생총회는 사전 참석 신청 요건을 채우지 못해 열리지 않게 됐다. 학교 측은 이것이 학생 전체의 찬반을 뜻하지 않는다고 밝혔다. [1] [7]",
-            "en": "December 21: Assemblies were scheduled at Chung-Ang University’s Seoul and Da Vinci campuses and at Pusan National University. December 22: Seoul National University and Yonsei University planned assemblies. December 23: the joint student council action announced a rally and march. All remain plans until their outcomes are verified. Hannam University canceled its planned December 21 assembly after failing to meet advance registration requirements; its council said cancellation did not establish the student body’s view. [1] [7]"
+            "ko": "12월 21~22일 중앙대 두 캠퍼스와 부산대, 연세대 학생총회에서 탄핵소추 규탄 결의가 채택됐다. 22일에는 한국외대·경희대·서울시립대 학생회가 공동 시국선언을 했다. [9]",
+            "en": "On December 21–22, assemblies at both Chung-Ang campuses, Pusan National and Yonsei adopted resolutions condemning the impeachment. On December 22, councils from Hankuk University of Foreign Studies, Kyung Hee and the University of Seoul issued a joint declaration. [9]"
+          },
+          {
+            "ko": "22일 밤부터 23일 새벽까지 서울대·서강대·경희대·단국대·이화여대도 규탄 결의를 채택했다. 23일 오전 보도 기준으로 9개 대학이다. 한편 학생총회 결과는 해당 참여자의 결정으로, 전체 재학생의 입장으로 단정할 수 없다. [10] [11]",
+            "en": "From the evening of December 22 through early December 23, Seoul National, Sogang, Kyung Hee, Dankook and Ewha Womans adopted resolutions as well. Morning reports put the number of universities at nine. Assembly votes represent participating students, not all students. [10] [11]"
+          },
+          {
+            "ko": "23일 전국 대학 총학생회 공동행동은 신촌 집회와 국회 행진을 예고했다. 실제 개최·참석자와 후속 결정, 추가 대학 학생총회 결과는 별도로 확인할 예정이다. [6] [10]",
+            "en": "The joint student council action announced a rally in Sinchon and a march to the Assembly on December 23. Actual participation, the outcome and additional campus votes remain to be verified. [6] [10]"
           }
         ]
       },
@@ -353,9 +361,84 @@ export const universityStudentDeclarationsTracker: PublicInterestWatchCase = {
         "en": "SEED Voice: Chief Justice Cho impeachment tracker"
       },
       "url": "https://seedvoice.kr/monitoring/cho-hee-dae-impeachment-tracker-2026/"
+    },
+    {
+      "label": {
+        "ko": "연합뉴스 · 12월 22일 3개 대학 공동 시국선언 및 학생총회 경과",
+        "en": "Yonhap · Joint declaration and assembly results, December 22"
+      },
+      "url": "https://www.yna.co.kr/view/AKR20261222142600004?section=politics%2Fall"
+    },
+    {
+      "label": {
+        "ko": "연합뉴스 · 12월 23일 새벽까지 대학별 규탄 결의",
+        "en": "Yonhap · Campus resolutions through early December 23"
+      },
+      "url": "https://www.yna.co.kr/view/AKR20261222181553004"
+    },
+    {
+      "label": {
+        "ko": "국민일보 · 12월 23일 9개 대학 규탄 결의 보도",
+        "en": "Kookmin Daily · Nine campus resolutions reported December 23"
+      },
+      "url": "https://www.kmib.co.kr/article/20261223500028"
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-23",
+      "title": {
+        "ko": "서울대·서강대·경희대·단국대·이화여대도 규탄 결의",
+        "en": "Five more universities adopt resolutions condemning impeachment"
+      },
+      "description": {
+        "ko": "22일 밤부터 23일 새벽까지 서울대·서강대·경희대·단국대·이화여대 학생총회가 규탄 결의를 채택했다. 국민일보는 이로써 고려대·중앙대·부산대·연세대를 포함해 결의를 채택한 대학이 9곳이라고 전했다. 각 총회 결과는 참여자 표결이며 전체 학생 찬반을 대표하는 여론조사와는 다르다. [10] [11]",
+        "en": "From the evening of December 22 through early December 23, student assemblies at Seoul National, Sogang, Kyung Hee, Dankook and Ewha Womans universities adopted resolutions condemning the impeachment. Kookmin Daily reported nine universities had adopted resolutions, including Korea, Chung-Ang, Pusan National and Yonsei. The votes describe assembly participants, not a representative poll of every student. [10] [11]"
+      },
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "연합뉴스",
+            "en": "Yonhap"
+          },
+          "title": {
+            "ko": "서울대·서강대·경희대·단국대·이대, 탄핵소추 규탄 결의",
+            "en": "Five more universities adopt resolutions condemning impeachment"
+          },
+          "url": "https://www.yna.co.kr/view/AKR20261222181553004",
+          "publishedAt": "2026-12-23",
+          "kind": "article"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "title": {
+        "ko": "외대·경희대·시립대 공동 시국선언",
+        "en": "Hankuk, Kyung Hee and University of Seoul councils issue joint statement"
+      },
+      "description": {
+        "ko": "세 대학 총학생회가 공동 시국대회를 열어 국회와 헌법재판소에 각각 책임 있는 권한 행사와 공정한 심리를 요구했다. 중앙대 두 캠퍼스와 부산대·연세대의 학생총회 규탄 결의도 확인됐다. [9]",
+        "en": "Student councils from the three universities issued a joint declaration calling for responsible use of the Assembly’s powers and fair Constitutional Court proceedings. Resolutions at both Chung-Ang campuses, Pusan National and Yonsei were also reported. [9]"
+      },
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "연합뉴스",
+            "en": "Yonhap"
+          },
+          "title": {
+            "ko": "외대·경희대·시립대 탄핵소추규탄 시국선언",
+            "en": "Three university councils issue joint declaration"
+          },
+          "url": "https://www.yna.co.kr/view/AKR20261222142600004?section=politics%2Fall",
+          "publishedAt": "2026-12-22",
+          "kind": "article"
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "title": {
@@ -644,12 +727,16 @@ export const universityStudentDeclarationsTracker: PublicInterestWatchCase = {
       {
         "ko": "공동행동은 12월 23일 신촌 집회와 국회 행진을 예고했습니다. [6]",
         "en": "Joint action announced a December 23 rally in Sinchon and a march to the National Assembly. [6]"
+      },
+      {
+        "ko": "12월 23일 새벽까지 9개 대학의 규탄 결의 가결이 보도됐습니다. [10] [11]",
+        "en": "Resolutions at nine universities had been reported by early December 23. [10] [11]"
       }
     ],
     "tracking": [
       {
-        "ko": "21~22일 예고된 학생총회의 성립과 의결 결과",
-        "en": "Whether the student assemblies planned for December 21–22 reach quorum and what they decide"
+        "ko": "23일 이후 예정된 추가 학생총회의 성립과 의결 결과",
+        "en": "Whether additional student assemblies planned from December 23 reach quorum and what they decide"
       },
       {
         "ko": "23일 전국 공동행동의 참여 주체와 집회 결과",
@@ -662,6 +749,13 @@ export const universityStudentDeclarationsTracker: PublicInterestWatchCase = {
     ]
   },
   "keyChanges": [
+    {
+      "date": "2026-12-23",
+      "text": {
+        "ko": "서울대·서강대·경희대·단국대·이화여대의 규탄 결의가 추가돼 보도상 총 9개 대학이 결의를 채택했다.",
+        "en": "Five additional universities adopted resolutions, bringing the reported total to nine."
+      }
+    },
     {
       "date": "2026-12-20",
       "text": {

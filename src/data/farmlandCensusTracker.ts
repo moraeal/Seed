@@ -15,19 +15,19 @@ export const farmlandCensusTracker: PublicInterestWatchCase = {
     en: "Who Will Buy the 27 Percent of Farmland Flagged for Review?",
   },
   "summary": {
-    "ko": "기본조사에서 약 30만㏊가 위반 의심 대상으로 분류됐습니다. 10월 30일 농지 특별조치법안이 발의됐고, 11월 16일 농식품부와 강원도가 횡성에서 지역 설명회를 열었습니다. 현장 의견이 국회 심사에 어떻게 반영되는지, 실제 위반 확정 면적과 농지은행 매입·임대 실적을 추적합니다.",
-    "en": "Initial screening flagged about 300,000 hectares for possible violations. A special farmland bill was introduced on October 30, and the Agriculture Ministry and Gangwon Province held a regional briefing in Hoengseong on November 16. This tracker follows how lawmakers treat feedback, confirmed violations and Farmland Bank purchases and leases."
+    ko: "기본조사에서 약 30만㏊가 위반 의심 대상으로 분류됐습니다. 농지 특별조치법안은 12월 10일 농해수위, 21일 법사위를 통과했습니다. 관행적 임대차·휴경 등에 대한 3년간 처분 절차 중지는 본회의 의결과 시행을 거쳐야 합니다. 실제 위법 확정 면적과 농지은행 매입·임대 실적을 추적합니다.",
+    en: "Initial screening flagged about 300,000 hectares for possible violations. The special farmland bill cleared the agriculture committee on December 10 and the judiciary committee on December 21. A proposed three-year suspension of enforcement for customary leases and idling still depends on enactment and commencement. This tracker follows confirmed violations and Farmland Bank purchases and leases.",
   },
   "status": {
-    "ko": "농지 특별조치법안 발의 · 11월 16일 강원권 설명회 개최",
-    "en": "Special farmland bill introduced · Gangwon briefing held November 16"
+    ko: "12월 21일 법사위 통과 · 본회의 의결 대기",
+    en: "Judiciary committee approves bill December 21 · Floor vote pending",
   },
   openedAt: "2026-02-24",
   publishedAt: "2026-09-16",
-  updatedAt: "2026-11-20",
+  updatedAt: "2026-12-23",
   nextCheck: {
-    "ko": "지역 설명회에서 나온 의견과 국회 심사 반영 결과, 11월 15일까지의 임대차 특별정비 실적, 현장 확인 뒤 위법 확정 면적과 농지은행 매입·임대 실적을 확인합니다.",
-    "en": "Check feedback from the regional briefings and how lawmakers address it, results from the lease regularization period through November 15, confirmed violations after field review, and Farmland Bank purchases and leases."
+    ko: "특별조치법 본회의 의결·공포·시행과 임차농 보호 세부 기준, 11월 15일까지의 임대차 특별정비 실적, 현장 확인 뒤 위법 확정 면적, 농지은행 매입·임대 실적을 확인합니다.",
+    en: "Track the floor vote, promulgation and commencement, tenant protections, results of lease regularization through November 15, confirmed violations after field checks and Farmland Bank purchases and leases.",
   },
   heroImage: {
     src: "images/monitoring/farmland-census-tracker-hero.webp",
@@ -53,6 +53,8 @@ export const farmlandCensusTracker: PublicInterestWatchCase = {
     en: "The 27 percent figure is an administrative-screening result, not a confirmed violation rate. The final area in violation or subject to disposal may change after field review. The four-year, 100 percent illustration assumes an unchanged valuation and four annual charges after the first assessment.",
   },
   keyChanges: [
+    {"date":"2026-12-21","text":{"ko":"농지 특별조치법안이 법사위를 통과했습니다. 아직 본회의 의결과 시행은 남아 있습니다.","en":"The special farmland bill cleared the judiciary committee. A floor vote and commencement remain pending."}},
+    {"date":"2026-12-10","text":{"ko":"농해수위가 관행적 위반에 대한 행정처분 유예 법안을 의결했습니다.","en":"The agriculture committee approved a bill to defer enforcement for customary violations."}},
     {
       "date": "2026-11-16",
       "text": {
@@ -141,6 +143,7 @@ export const farmlandCensusTracker: PublicInterestWatchCase = {
     },
   ],
   timeline: [
+    {"date":"2026-12-21","title":{"ko":"농지 특별조치법안, 국회 법사위 통과","en":"Special farmland bill clears judiciary committee"},"description":{"ko":"12월 10일 농해수위 의결에 이어 21일 법사위가 특정농지등의 정비에 관한 특별조치법안을 통과시켰습니다. 농식품부는 시행 후 관행적 임대차·휴경에 대한 처분 절차가 3년간 중지되고 그 기간에 서면 임대차 계약이나 사후 전용허가 등을 통해 적법하게 정비할 수 있다고 설명했습니다. 이미 부과한 이행강제금·과태료 등은 징수 대상입니다. 본회의 의결과 공포가 남아 있으며 2027년 4월 1일은 예정 시행일입니다.","en":"Following agriculture committee approval on December 10, the judiciary committee cleared the special bill on December 21. The ministry explained that, once in force, it would suspend enforcement for customary leases and idling for three years and allow regularization through written leases or retrospective conversion permits. Charges and fines already imposed would still be collected. A floor vote and promulgation remain necessary; April 1, 2027 is the proposed commencement date."},"status":"confirmed","sources":[{"publisher":{"ko":"농림축산식품부","en":"Agriculture Ministry"},"title":{"ko":"농지 특별조치법 법사위 통과","en":"Ministry release on judiciary committee approval"},"url":"https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794762","publishedAt":"2026-12-21","kind":"document"}]},
     {
       "date": "2026-11-16",
       "title": {
@@ -707,8 +710,8 @@ export const farmlandCensusTracker: PublicInterestWatchCase = {
         en: "Are the disposal deferrals already in force?",
       },
       description: {
-        ko: "아닙니다. 정부가 9월 21일 방향을 발표했지만 처분 유예와 사후 전용 추인의 구체적 대상·절차는 특별조치법 제정이 필요합니다. 법안 문구와 국회 심사 결과를 확인해야 합니다.",
-        en: "No. The government announced the direction on September 21, but the scope and procedure for deferrals and retroactive approval require special legislation. The bill text and legislative outcome still need to be examined.",
+        ko: "아닙니다. 특별조치법안은 12월 21일 법사위를 통과했지만 본회의 의결·공포·시행이 남아 있습니다. 예정 시행일은 2027년 4월 1일입니다.",
+        en: "No. The special bill passed the judiciary committee on December 21, but the floor vote, promulgation and commencement remain pending. Its proposed commencement date is April 1, 2027.",
       },
     },
     {
@@ -843,5 +846,8 @@ export const farmlandCensusTracker: PublicInterestWatchCase = {
       },
       "url": "https://www.yna.co.kr/view/AKR20261110073100030"
     },
+    {"label":{"ko":"농림축산식품부 · 12월 21일 법사위 통과 및 특례 설명","en":"Agriculture Ministry · December 21 committee approval and proposed measures"},"url":"https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794762"},
+    {"label":{"ko":"연합뉴스 · 12월 10일 농해수위 의결","en":"Yonhap · December 10 agriculture committee vote"},"url":"https://www.yna.co.kr/view/AKR20261210104300001?section=politics%2Fall"},
+    {"label":{"ko":"농민신문(농사로) · 12월 21일 법사위 통과","en":"Nongmin Shinmun via Nongsaro · December 21 judiciary committee approval"},"url":"https://www.nongsaro.go.kr/portal/ps/psx/psxs/newsMainView.ps?menuId=PS65437&newsSeqNo=149755"},
   ],
 };
