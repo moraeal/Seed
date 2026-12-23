@@ -15,16 +15,16 @@ export const socialEconomyFrameworkLawTracker: PublicInterestWatchCase = {
     "en": "Twelve years of social economy legislation: From repeated lapses to a framework Act"
   },
   "summary": {
-    "ko": "유승민의 2014년 첫 발의에서 2026년 공포까지, 재발의·폐기·공청회와 관련 보도의 흐름을 한 기록에 모았습니다. 법은 공포됐지만 아직 시행 전입니다. 11월 2일 경기도의회에서는 시행에 대비한 조례 정비를 논의했습니다. 최신 기록부터 지원 통합, 자생력, 공공구매와 시행령의 쟁점을 확인합니다.",
-    "en": "From Yoo Seung-min's first framework proposal in 2014 to promulgation in 2026, this record brings together successive bills, lapses, hearings and reporting. The Act has been promulgated but is not yet in force. On November 2, Gyeonggi provincial council members and stakeholders discussed preparing local ordinances. Follow the latest developments in policy coordination, self-reliance, public purchasing and implementing rules."
+    ko: "유승민의 2014년 첫 발의에서 2026년 공포까지, 재발의·폐기·공청회의 흐름을 추적합니다. 11월 30일 행정안전부는 사회연대경제기본법 시행령안을 입법예고했습니다. 법은 공포됐지만 아직 일반 시행 전이며 시행령안도 확정되지 않았습니다. 지원 통합, 자생력, 공공구매와 시행령의 쟁점을 확인합니다.",
+    en: "From Yoo Seung-min’s first framework proposal in 2014 to promulgation in 2026, this tracker records successive bills, lapses and hearings. On November 30 the Ministry of the Interior and Safety opened its proposed implementing decree for public consultation. Neither general commencement of the Act nor finalization of the decree has occurred. Follow policy coordination, self-reliance, public purchasing and the implementing rules.",
   },
   "status": {
-    "ko": "공포 완료 · 2027년 3월 시행 준비",
-    "en": "Promulgated · Preparing for commencement in March 2027"
+    ko: "11월 30일 시행령안 입법예고 · 2027년 1월 11일까지 의견수렴",
+    en: "Draft implementing decree published November 30 · Consultation through January 11, 2027",
   },
   "openedAt": "2014-04-30",
   "publishedAt": "2026-11-01",
-  "updatedAt": "2026-11-06",
+  "updatedAt": "2026-12-23",
   "sourceBasis": {
     "ko": "2026년 11월 1일까지 법제처·정부 입법정보·국회도서관·공개 의안 목록과 당시 보도를 대조했고, 11월 2일 경기도의회 논의는 의회 보도자료를 추가로 확인했습니다. 첫 발의와 시행일은 공식 기록을 우선했습니다. 일부 22대 세부 심사일은 국회 데이터를 재가공한 공개 목록에 근거합니다. 모든 관련 기사를 전수 수집한 목록은 아닙니다.",
     "en": "Official law and legislative information, Assembly Library records, bill lists and reporting were checked through November 1, 2026; the November 2 Gyeonggi discussion was added from the provincial council's release. Official records take priority for filing and commencement dates. Some detailed 22nd Assembly procedural dates rely on republished Assembly data. This is not an exhaustive index of every news article."
@@ -84,6 +84,7 @@ export const socialEconomyFrameworkLawTracker: PublicInterestWatchCase = {
     }
   ],
   "keyChanges": [
+    {"date":"2026-11-30","text":{"ko":"행안부가 시행령 제정안을 입법예고했습니다. 예고기간은 2027년 1월 11일까지이며 최종 시행령은 아닙니다.","en":"The ministry published a draft decree for consultation through January 11, 2027. It is not the final decree."}},
     {"date": "2026-11-02", "text": {"ko": "경기도의회에 따르면 11월 2일 이기대 도의원과 사회연대경제 당사자 조직, 경기도사회적경제원 관계자들이 기본법 시행에 대비한 경기도 자치법규 정비 방안을 논의했습니다. 이는 의견을 나눈 단계이며 조례 제정이나 예산 확정을 뜻하지 않습니다. 실제 조례안과 지원 대상·공공구매 기준, 예산 심의 결과를 이어서 확인합니다.", "en": "According to the Gyeonggi Provincial Council, lawmaker Lee Gi-dae, representatives of social and solidarity economy organizations and the provincial social economy agency met on November 2 to discuss local ordinance changes ahead of the Act’s commencement. This was a discussion, not the enactment of an ordinance or approval of a budget. The text of any proposal, eligibility rules, public purchasing criteria and budget deliberations remain to be checked."}},
     {
       "date": "2026-10-30",
@@ -101,6 +102,7 @@ export const socialEconomyFrameworkLawTracker: PublicInterestWatchCase = {
     }
   ],
   "timeline": [
+    {"date":"2026-11-30","title":{"ko":"사회연대경제기본법 시행령 제정안 입법예고","en":"Draft implementing decree released for public consultation"},"description":{"ko":"행정안전부 공고 제2026-1495호는 기본·시행계획 수립과 평가, 발전위원회 구성·운영, 사회연대금융, 조직 육성·지원에 관한 위임 사항을 규정하기 위한 시행령안을 공개했습니다. 의견수렴은 2027년 1월 11일까지 진행됩니다. 입법예고안은 확정 시행령이나 예산 집행 결과가 아닙니다.","en":"Ministry notice No. 2026-1495 released proposed implementing rules covering plans and evaluation, the development committee, social finance, and support for social and solidarity economy organizations. Public consultation runs through January 11, 2027. The proposal is not a finalized decree or evidence of expenditure."},"status":"confirmed","sources":[{"publisher":{"ko":"법제처 · 행정안전부","en":"Ministry of Government Legislation · Ministry of the Interior and Safety"},"title":{"ko":"사회연대경제기본법 시행령 제정령안 입법예고","en":"Draft implementing decree consultation"},"url":"https://moleg.kr/lawinfo/makingInfo.mo?cptOfiOrgCd=&currentPage=1&edYdFmt=&keyField=&keyWord=&lawCd=0&lawSeq=89716&lawType=TYPE5&lsClsCd=&mid=a10104010000&pageCnt=10&stYdFmt=","publishedAt":"2026-11-30","kind":"document"}]},
     {"date": "2026-11-02", "title": {"ko": "경기도의회, 기본법 시행 대비 조례 정비 논의", "en": "Gyeonggi council discusses local ordinance preparation"}, "description": {"ko": "경기도의회에 따르면 11월 2일 이기대 도의원과 사회연대경제 당사자 조직, 경기도사회적경제원 관계자들이 기본법 시행에 대비한 경기도 자치법규 정비 방안을 논의했습니다. 이는 의견을 나눈 단계이며 조례 제정이나 예산 확정을 뜻하지 않습니다. 실제 조례안과 지원 대상·공공구매 기준, 예산 심의 결과를 이어서 확인합니다.", "en": "According to the Gyeonggi Provincial Council, lawmaker Lee Gi-dae, representatives of social and solidarity economy organizations and the provincial social economy agency met on November 2 to discuss local ordinance changes ahead of the Act’s commencement. This was a discussion, not the enactment of an ordinance or approval of a budget. The text of any proposal, eligibility rules, public purchasing criteria and budget deliberations remain to be checked."}, "change": {"ko": "지방 차원 후속 논의 개시·조례 제정은 미확인", "en": "Local follow-up discussion; ordinance not yet enacted"}, "status": "new", "sources": [{"publisher": {"ko": "경기도의회", "en": "Gyeonggi Provincial Council"}, "title": {"ko": "사회연대경제기본법 시행 대비 경기도 조례 정비 정담회", "en": "Discussion of Gyeonggi ordinance preparation for the framework Act"}, "url": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/298846", "publishedAt": "2026-11-03", "kind": "document"}]},
     {
       "date": "2026-10-29",
@@ -1889,7 +1891,8 @@ export const socialEconomyFrameworkLawTracker: PublicInterestWatchCase = {
         "en": "Hankyoreh — Coalition urges governing party to enact the framework law (December 6, 2021)"
       },
       "url": "https://v.daum.net/v/20211206144606228"
-    }
+    },
+    {"label":{"ko":"법제처 · 사회연대경제기본법 시행령 제정령안 입법예고 (2026.11.30)","en":"Ministry of Government Legislation · Proposed implementing decree (Nov. 30, 2026)"},"url":"https://moleg.kr/lawinfo/makingInfo.mo?cptOfiOrgCd=&currentPage=1&edYdFmt=&keyField=&keyWord=&lawCd=0&lawSeq=89716&lawType=TYPE5&lsClsCd=&mid=a10104010000&pageCnt=10&stYdFmt="},
   ],
   "confirmedFacts": [
     {
