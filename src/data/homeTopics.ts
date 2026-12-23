@@ -6,6 +6,7 @@ import { hotIssueColumnTrackerSlugs } from "./columns";
 const homeTopicGroups: Record<string, string[]> = {
   "basic-society-panel": ["/columns/basic-society-citizens-panel-2026", "/columns/welfare-exit-risk-work-and-fairness"],
   "chief-justice-impeachment": [
+  "/columns/retirement-of-86-generation-civic-era-2026",
   "/seed-language/habitus-and-citizenship",
   "/columns/answer-the-students-voices",
   "/columns/citizens-who-defended-parliament-say-stop",

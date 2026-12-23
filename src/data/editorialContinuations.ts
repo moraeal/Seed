@@ -1102,6 +1102,7 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
 };
 
 export function hasEditorialContinuation(kind: EditorialContentKind, slug: string) {
+  if (kind === "column" && slug === "retirement-of-86-generation-civic-era-2026") return true;
   if (kind === "column" && slug === "beyond-industrialization-democratization-citizenization-2026") return true;
   if (kind === "column" && slug === "mbc-basic-income-population-competition-2026") return true;
   if (kind === "column" && slug === "basic-society-citizens-panel-2026") return true;
@@ -1183,6 +1184,19 @@ export function hasEditorialContinuation(kind: EditorialContentKind, slug: strin
 }
 
 export function getEditorialContinuation(kind: EditorialContentKind, slug: string, language: Language): EditorialContinuation | undefined {
+  if (kind === "column" && slug === "retirement-of-86-generation-civic-era-2026") return language === "ko" ? {
+    href: "/columns/beyond-industrialization-democratization-citizenization-2026",
+    title: "산업화와 민주화를 넘어 시민화의 시대로",
+    relationship: "시민화의 시대",
+    reason: "청년들의 자발적인 헌정질서 수호를 산업화와 민주화 이후 우리가 나아갈 시민화의 과제와 함께 살펴봅니다.",
+    listHref: "/columns", listLabel: "칼럼 전체 보기",
+  } : {
+    href: "/columns/beyond-industrialization-democratization-citizenization-2026",
+    title: "Beyond Industrialization and Democratization: Toward an Era of Civic Formation",
+    relationship: "THE CIVIC ERA",
+    reason: "Read about the civic formation that follows Korea's industrialization and democratization, in light of the students' independent defense of constitutional order.",
+    listHref: "/columns", listLabel: "All columns",
+  };
   if (kind === "column" && slug === "beyond-industrialization-democratization-citizenization-2026") return language === "ko" ? {
     href: "/columns/citizens-grow-not-indoctrinated-2026",
     title: "시민은 자라는 것이다, 의식화의 대상이 아니다",
