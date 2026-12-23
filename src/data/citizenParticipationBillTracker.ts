@@ -1296,5 +1296,61 @@ export const citizenParticipationBillTracker: PublicInterestWatchCase = {
       },
       "url": "https://www.socialimpactnews.net/news/articleViewAmp.html?idxno=8416"
     }
+  ],
+  narrativeOverview: {
+  "title": {
+    "ko": "한눈에 읽는 사건의 흐름",
+    "en": "The story from the beginning"
+  },
+  "sections": [
+    {
+      "heading": {
+        "ko": "① 대선 협약에서 국정과제로",
+        "en": "1. From campaign agreement to government agenda"
+      },
+      "paragraphs": [
+        {
+          "ko": "시민이 정책에 참여할 권리를 어떻게 보장할 것인가. 2025년 5월 시민사회단체들과 이재명 대선본부가 맺은 정책협약에는 시민의회와 시민사회 관련 기본법, 위원회 설치 등이 담겼습니다. 같은 해 정부 국정과제에도 시민참여와 숙의, 민주시민교육 등을 담당할 위원회 설치가 포함됐습니다. [10] [3]",
+          "en": "How should citizens be able to participate in policymaking? A May 2025 agreement between civic networks and Lee Jae-myung’s presidential campaign included a citizens’ assembly, framework legislation and a committee. A government agenda later that year included a committee covering participation, deliberation and civic education. [10] [3]"
+        },
+        {
+          "ko": "12월에는 국가시민참여위원회 설립을 위한 시민사회추진위가 출범했고, 이달 말 이해식 의원 등이 시민참여기본법안을 발의했습니다. 정부와 시민사회가 준비에 관여했지만 국회에 제출된 형식은 정부안이 아닌 의원발의 법안입니다. [17] [16]",
+          "en": "In December, a civic coalition was formed to pursue a national participation commission. At the end of the month, Lee Hae-sik and colleagues introduced the bill. Although government and civic actors had helped prepare it, it was submitted as a lawmakers’ bill, not a government bill. [17] [16]"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "ko": "② 위원회 심사와 제정 촉구",
+        "en": "2. Committee review and calls for passage"
+      },
+      "paragraphs": [
+        {
+          "ko": "법안은 2026년 1월 행정안전위원회에 회부됐고 3월 10일 상정된 뒤 법안심사소위로 넘어갔습니다. 국회 전문위원은 참여권 보장이라는 취지에 타당한 면이 있다고 보면서 기존 기구·사업과 기능이 겹칠 가능성을 함께 지적했습니다. 소위 회부는 위원회 통과를 뜻하지 않습니다. [15] [2]",
+          "en": "The bill was referred to the Public Administration and Security Committee in January 2026, taken up on March 10 and sent to a subcommittee. An Assembly specialist found merit in protecting participation rights while warning of overlap with existing bodies and programs. Referral did not mean committee approval. [15] [2]"
+        },
+        {
+          "ko": "정부는 상임위를 방문해 법 제정을 설명했고, 추진단체들은 9월 국회 앞 기자회견과 11월 4일 국회 기자회견에서 연내 제정과 위원회 설치를 요구했습니다. 정부의 목표와 단체의 요구는 국회의 실제 의결과 구별해야 합니다. [3] [6]",
+          "en": "Government officials visited the committee to make the case for legislation. Advocacy groups called for passage and a commission at rallies in September and at an Assembly press conference on November 4. A government target or campaign demand is not an Assembly decision. [3] [6]"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "ko": "③ 참여를 넓히는가, 참여를 관리하는가",
+        "en": "3. More participation or more control over it?"
+      },
+      "paragraphs": [
+        {
+          "ko": "핵심은 위원회가 만들어지는지에만 있지 않습니다. 위원을 누가 선정하고, 정부와 다른 의견을 가진 시민이나 작은 모임도 참여할 수 있는지, 지원조직의 권한과 예산이 어떻게 통제되는지가 중요합니다.",
+          "en": "The central question is not simply whether a commission is created. It is who appoints its members, whether dissenting citizens and small groups can participate, and how the powers and funding of support bodies are supervised."
+        },
+        {
+          "ko": "국회 비용추계서의 2027~2031년 추가 재정소요 15억 7,700만 원은 일부 항목만 계산한 수치입니다. 사무국과 지원센터 등 예측이 어려운 부분이 빠져 있어 전체 사업비로 볼 수 없습니다. 씨앗은 심사 결과와 위원 인선·지원 기준을 계속 확인하겠습니다. 이 해설은 기존 추적 기록의 2026년 11월 20일 갱신 내용을 기준으로 합니다. [11]",
+          "en": "The Assembly budget estimate of KRW 1.577 billion in additional spending for 2027–2031 covers only selected items. It excludes hard-to-estimate items including a secretariat and support centers, so it is not the total cost. SEED will follow deliberations, appointments and support criteria. This account uses the tracker’s record updated November 20, 2026. [11]"
+        }
+      ]
+    }
   ]
+}
 };

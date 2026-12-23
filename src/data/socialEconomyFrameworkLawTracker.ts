@@ -2017,5 +2017,61 @@ export const socialEconomyFrameworkLawTracker: PublicInterestWatchCase = {
         "en": "Read the related analysis of civic autonomy, fair competition and fiscal responsibility."
       }
     }
+  ],
+  narrativeOverview: {
+  "title": {
+    "ko": "한눈에 읽는 사건의 흐름",
+    "en": "The story from the beginning"
+  },
+  "sections": [
+    {
+      "heading": {
+        "ko": "① 2014년 첫 발의, 세 차례 국회에서 폐기",
+        "en": "1. A first proposal in 2014 and repeated lapses"
+      },
+      "paragraphs": [
+        {
+          "ko": "사회적기업과 협동조합 등 사회적경제를 하나의 틀에서 지원하자는 논의는 오래됐습니다. 2014년 유승민 당시 새누리당 의원이 통합 기본법을 처음 발의했고, 이후 여러 정당에서 비슷한 법안을 냈습니다. [11]",
+          "en": "Debate over a common framework for social enterprises, cooperatives and other social-economy organizations is longstanding. In 2014 Yoo Seung-min of the then ruling Saenuri Party introduced the first comprehensive framework bill, followed by proposals from other parties. [11]"
+        },
+        {
+          "ko": "그러나 19대부터 21대 국회까지 법안은 임기 만료로 폐기됐습니다. 지원을 통합할 필요성과 함께 국가 지원이 조직의 자율성, 일반 기업과의 형평성에 미칠 영향도 논의됐습니다. [3] [11]",
+          "en": "The bills nevertheless lapsed at the end of the 19th, 20th and 21st assemblies. Debate considered the case for coordinated support alongside questions about independence from the state and fairness to other enterprises. [3] [11]"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "ko": "② 사회연대경제기본법으로 통과",
+        "en": "2. Passage as the Social Solidarity Economy Framework Act"
+      },
+      "paragraphs": [
+        {
+          "ko": "22대 국회에서 관련 법안이 다시 발의됐고, 2026년 3월 행정안전위원회가 여러 안을 통합한 대안을 의결했습니다. 4월 법사위 심사를 거쳐 8월 20일 본회의를 통과했고, 9월 15일 사회연대경제기본법이 공포됐습니다. [13] [2] [1]",
+          "en": "Several bills returned in the 22nd Assembly. In March 2026, the Public Administration and Security Committee approved a consolidated substitute. After judiciary committee review in April, the Assembly passed it on August 20; the Social Solidarity Economy Framework Act was promulgated on September 15. [13] [2] [1]"
+        },
+        {
+          "ko": "정부는 본회의 통과에 앞서 6월 관계부처 합동 발전계획을 발표했습니다. 돌봄·주거·에너지·농어촌 등 생활 분야를 중심으로 정책을 추진하겠다는 계획입니다. 법의 공포와 개별 사업의 실제 시행·성과는 구분해 살펴야 합니다. [12]",
+          "en": "Before the floor vote, ministries announced a joint development plan in June covering areas such as care, housing, energy and rural communities. Promulgation of a law is distinct from implementation and results of individual programs. [12]"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "ko": "③ 다음 질문은 자생력과 공정한 경쟁",
+        "en": "3. The next test: independence and fair competition"
+      },
+      "paragraphs": [
+        {
+          "ko": "법이 만들어졌다고 논쟁이 끝난 것은 아닙니다. 지원 대상을 누가 정하고 공공구매와 정책금융이 어떤 기준으로 배분되는지에 따라 현장의 결과는 달라집니다. 사회적 목적만으로 지원의 효과가 저절로 입증되는 것도 아닙니다.",
+          "en": "The law does not end the debate. Outcomes depend on who qualifies for support and how procurement and policy finance are allocated. A social purpose alone does not establish that a subsidy works."
+        },
+        {
+          "ko": "2026년 11월 경기도의회에서는 법 시행에 대비한 자치법규 정비가 논의됐습니다. 논의가 곧 조례나 예산 확정은 아닙니다. 씨앗은 시행령과 지역 조례, 공공구매 기준 및 실제 성과를 확인하겠습니다. 이 해설은 기존 기사에 반영된 2026년 11월까지의 기록을 바탕으로 합니다.",
+          "en": "In November 2026, Gyeonggi provincial councillors discussed local rules in preparation for implementation. Discussion did not itself enact an ordinance or approve a budget. SEED will follow the implementing decree, local rules, procurement criteria and results. This account is based on the tracker’s record through November 2026."
+        }
+      ]
+    }
   ]
+}
 };
