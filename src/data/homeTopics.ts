@@ -110,6 +110,7 @@ const homeTopicGroups: Record<string, string[]> = {
     "/columns/wealth-crosses-borders-inheritance-tax",
   ],
   "prosecution-service-abolition-tracker": [
+    "/columns/public-security-rule-2026",
     "/columns/toward-a-police-state-2026",
     "/columns/pspd-prosecution-reform-state-power-watch-2026",
     "/columns/who-watches-power-now-2026",

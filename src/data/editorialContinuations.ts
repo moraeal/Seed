@@ -1696,5 +1696,20 @@ export function getEditorialContinuation(kind: EditorialContentKind, slug: strin
     reason: "Read how American domestic politics and diplomacy affect Korean interests.",
     listHref: "/columns", listLabel: "All columns",
   };
+  if (kind === "column" && slug === "public-security-rule-2026") return language === "ko" ? {
+    href: "/columns/toward-a-police-state-2026",
+    title: "경찰국가로 가려는가",
+    relationship: "수사권력과 시민의 자유",
+    reason: "검찰청 폐지 이후 수사권력의 집중과 견제 장치가 시민의 자유에 어떤 영향을 주는지 앞선 칼럼과 함께 살펴봅니다.",
+    listHref: "/columns",
+    listLabel: "칼럼 전체 보기",
+  } : {
+    href: "/columns/toward-a-police-state-2026",
+    title: "Are We Heading Toward a Police State?",
+    relationship: "INVESTIGATIVE POWER AND CIVIC FREEDOM",
+    reason: "Read the preceding column on how the concentration of investigative authority and its safeguards affect civic freedom after abolition of the prosecution service.",
+    listHref: "/columns",
+    listLabel: "All columns",
+  };
   return getBaseEditorialContinuation(kind, slug, language);
 }
