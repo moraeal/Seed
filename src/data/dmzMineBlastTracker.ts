@@ -15,16 +15,16 @@ export const dmzMineBlastTracker: PublicInterestWatchCase = {
     "en": "Three soldiers injured in DMZ blasts: What has emerged since September 21?"
   },
   "summary": {
-  "ko": "지뢰폭발 이후의 대응이 남북 군사회담 제안과 유엔 안보리 서한 공방으로 이어졌습니다. 국방부는 10월 23일 회담을 제안했고 북한은 25일 맞서한으로 책임을 부인했습니다. 합참의 조사결과와 북한의 주장을 구분하면서 지뢰 제거·보호장비·위험근무수당·부상 장병 지원을 함께 추적합니다.",
-  "en": "The response to the mine blasts now includes proposed military talks and competing letters to the UN Security Council. Seoul proposed talks on October 23; Pyongyang rejected responsibility in an October 25 letter. This tracker distinguishes investigation findings from North Korean claims while following clearance, protective equipment, hazard pay and support for injured troops."
-},
+    "ko": "DMZ 지뢰폭발 이후 대응, 조사 결과와 부상 장병 지원을 추적합니다. 12월 14일 국방부는 전상 인정 관련 의무조사 보류가 규정에 따른 조치라고 설명했습니다. 실제 치료·재활, 전상 심사 결과와 유공자 등록 등 후속 지원을 확인합니다.",
+    "en": "This tracker follows the response, findings and support for troops injured in the DMZ explosion. On December 14 the Defense Ministry said that postponement of a medical examination for recognition was consistent with the regulation. Treatment, rehabilitation, official recognition and follow-up support remain under review."
+  },
   "status": {
-  "ko": "10월 25일 안보리 맞서한·군사회담 제안 이후 대응 추적",
-  "en": "October 25 counter-letter · Following the response to proposed military talks"
-},
+    "ko": "12월 14일 국방부, 의무조사 보류 관련 설명",
+    "en": "Defense Ministry explains deferred medical examination December 14"
+  },
   "openedAt": "2026-09-21",
   "publishedAt": "2026-09-21",
-  "updatedAt": "2026-10-28",
+  "updatedAt": "2026-12-23",
   "continuationEligible": false,
   "heroImage": {
     "src": "/images/news/dmz-blast-investigation-timeline-2026.webp",
@@ -43,32 +43,48 @@ export const dmzMineBlastTracker: PublicInterestWatchCase = {
   },
   "snapshot": {
     "conclusion": {
-  "ko": "북한 외무성은 10월 6일 우리 군의 최종 조사결과를 자작극이라고 주장하며 매설 책임을 부인했습니다. 지뢰 제거 과정에서 자신들의 영토를 침범하면 강력히 대응하겠다고 위협했습니다. 이는 북한의 주장으로, 현장 지뢰와 파편 감정을 근거로 한 합참의 5일 최종 판단과 구분해 기록합니다.",
-  "en": "On October 6, North Korea’s Foreign Ministry rejected South Korea’s final findings as fabricated and threatened a strong response if clearance entered territory it claims. This is North Korea’s position, recorded separately from the Joint Chiefs’ October 5 attribution based on physical mines and forensic evidence."
-},
+      "ko": "12월 14일 국방부는 부상 장병의 치료·지원이 정상적으로 진행 중이며 의무조사 보류는 규정에 따른 절차라고 설명했습니다. 실제 전상 인정, 재활과 후속 지원 결과는 계속 확인합니다.",
+      "en": "On December 14 the Defense Ministry stated that treatment and support were continuing normally and the medical examination was deferred under applicable rules. Actual recognition, rehabilitation and follow-up support remain under review."
+    },
     "keyFacts": [
-{
-  "ko": "북한은 10월 25일 안보리 의장에게 서한을 보내 지뢰폭발 책임을 부인했습니다. 한국은 앞서 22일 현지시간 서한으로 조사결과를 설명하고 사과를 촉구했습니다. 북한의 주장은 합참의 현장조사 결과와 구분합니다. [21](https://www.newsis.com/view/NISX20261026_0003840884)",
-  "en": "North Korea sent a letter to the Security Council president on October 25 rejecting responsibility. South Korea had submitted its findings and sought an apology on October 22 local time. Pyongyang’s claims remain distinct from the Joint Chiefs’ field-investigation findings. [21](https://www.newsis.com/view/NISX20261026_0003840884)"
-},
-      { "ko": "10월 19일 보도에 따르면 수색대대원과 공병 EHCT는 특수지 근무수당을 받지만 별도의 위험근무수당 지급 대상이 아닙니다. 지뢰 제거 EOD와 제도 적용이 다르며, 전체 수당이 0원이라는 뜻은 아닙니다.", "en": "October 19 reporting says reconnaissance and engineer EHCT troops receive special-area pay but lack a separate hazardous-duty allowance granted to EOD personnel. This does not mean all of their allowances are zero." },
-      { "ko": "10월 11일 보도에서 사고 부대의 지뢰탐지·제거 로봇 2대가 사고 현장에 투입되지 않았다는 사실과, 수풀·추가 지뢰위험을 이유로 든 군의 설명이 확인됐습니다. 장비 투입 가능성과 사고 예방 효과는 별도 검증이 필요합니다.", "en": "An October 11 report said the unit did not deploy its two mine-detection robots at the blast site. The military cited vegetation and additional mine hazards. Practical deployability and any preventive effect remain unproven." },
-  {
-    "ko": "북한 외무성은 10월 6일 우리 군의 최종 조사결과를 자작극이라고 주장하며 매설 책임을 부인했습니다. 지뢰 제거 과정에서 자신들의 영토를 침범하면 강력히 대응하겠다고 위협했습니다. 이는 북한의 주장으로, 현장 지뢰와 파편 감정을 근거로 한 합참의 5일 최종 판단과 구분해 기록합니다.",
-    "en": "On October 6, North Korea’s Foreign Ministry rejected South Korea’s final findings as fabricated and threatened a strong response if clearance entered territory it claims. This is North Korea’s position, recorded separately from the Joint Chiefs’ October 5 attribution based on physical mines and forensic evidence."
-  },
-  {
-    "ko": "합참은 5일 최종 조사결과 발표에서 북한군이 MDL 이남에 지뢰를 매설한 것으로 추정되는 지역이 여러 곳이며, 침범 구간은 지역별로 다르고 평균 20여m라고 설명했습니다. 자유아시아방송이 6일 이 설명을 보도했습니다. 이번 사고 지점의 10여m와 전체 추정 구간의 평균 20여m는 서로 다른 지표입니다. 추가 지역의 확인과 제거 전후 안전조치를 계속 점검합니다.",
-    "en": "At its October 5 briefing, the Joint Chiefs said several areas were suspected of containing North Korean mines south of the MDL, with incursions varying by location and averaging about 20 meters. RFA reported the account on October 6. The roughly 10-meter distance at the accident site and the average across suspected incursions are different measures. Further verification and safety measures before and after clearance remain under scrutiny."
-  },
-  {
-    "ko": "9월 29일 합동 현장조사에서 북한군 수지 반보병지뢰가 추가로 발견됐고 폭발·발견 지점은 MDL 이남 10여m로 확인됐습니다.",
-    "en": "A joint site investigation found another North Korean plastic-bodied antipersonnel mine on September 29; the blast and discovery sites were about 10 meters south of the MDL."
-  }
-],
+      {
+        "ko": "국방부의 12월 14일 보도정정 자료와 15일 후속 보도에서 의무조사 보류에 대한 군의 설명이 확인됐습니다.",
+        "en": "The ministry’s December 14 response and December 15 reporting confirm the military’s explanation for the deferred examination."
+      },
+      {
+        "ko": "북한은 10월 25일 안보리 의장에게 서한을 보내 지뢰폭발 책임을 부인했습니다. 한국은 앞서 22일 현지시간 서한으로 조사결과를 설명하고 사과를 촉구했습니다. 북한의 주장은 합참의 현장조사 결과와 구분합니다. [21](https://www.newsis.com/view/NISX20261026_0003840884)",
+        "en": "North Korea sent a letter to the Security Council president on October 25 rejecting responsibility. South Korea had submitted its findings and sought an apology on October 22 local time. Pyongyang’s claims remain distinct from the Joint Chiefs’ field-investigation findings. [21](https://www.newsis.com/view/NISX20261026_0003840884)"
+      },
+      {
+        "ko": "10월 19일 보도에 따르면 수색대대원과 공병 EHCT는 특수지 근무수당을 받지만 별도의 위험근무수당 지급 대상이 아닙니다. 지뢰 제거 EOD와 제도 적용이 다르며, 전체 수당이 0원이라는 뜻은 아닙니다.",
+        "en": "October 19 reporting says reconnaissance and engineer EHCT troops receive special-area pay but lack a separate hazardous-duty allowance granted to EOD personnel. This does not mean all of their allowances are zero."
+      },
+      {
+        "ko": "10월 11일 보도에서 사고 부대의 지뢰탐지·제거 로봇 2대가 사고 현장에 투입되지 않았다는 사실과, 수풀·추가 지뢰위험을 이유로 든 군의 설명이 확인됐습니다. 장비 투입 가능성과 사고 예방 효과는 별도 검증이 필요합니다.",
+        "en": "An October 11 report said the unit did not deploy its two mine-detection robots at the blast site. The military cited vegetation and additional mine hazards. Practical deployability and any preventive effect remain unproven."
+      },
+      {
+        "ko": "북한 외무성은 10월 6일 우리 군의 최종 조사결과를 자작극이라고 주장하며 매설 책임을 부인했습니다. 지뢰 제거 과정에서 자신들의 영토를 침범하면 강력히 대응하겠다고 위협했습니다. 이는 북한의 주장으로, 현장 지뢰와 파편 감정을 근거로 한 합참의 5일 최종 판단과 구분해 기록합니다.",
+        "en": "On October 6, North Korea’s Foreign Ministry rejected South Korea’s final findings as fabricated and threatened a strong response if clearance entered territory it claims. This is North Korea’s position, recorded separately from the Joint Chiefs’ October 5 attribution based on physical mines and forensic evidence."
+      },
+      {
+        "ko": "합참은 5일 최종 조사결과 발표에서 북한군이 MDL 이남에 지뢰를 매설한 것으로 추정되는 지역이 여러 곳이며, 침범 구간은 지역별로 다르고 평균 20여m라고 설명했습니다. 자유아시아방송이 6일 이 설명을 보도했습니다. 이번 사고 지점의 10여m와 전체 추정 구간의 평균 20여m는 서로 다른 지표입니다. 추가 지역의 확인과 제거 전후 안전조치를 계속 점검합니다.",
+        "en": "At its October 5 briefing, the Joint Chiefs said several areas were suspected of containing North Korean mines south of the MDL, with incursions varying by location and averaging about 20 meters. RFA reported the account on October 6. The roughly 10-meter distance at the accident site and the average across suspected incursions are different measures. Further verification and safety measures before and after clearance remain under scrutiny."
+      },
+      {
+        "ko": "9월 29일 합동 현장조사에서 북한군 수지 반보병지뢰가 추가로 발견됐고 폭발·발견 지점은 MDL 이남 10여m로 확인됐습니다.",
+        "en": "A joint site investigation found another North Korean plastic-bodied antipersonnel mine on September 29; the blast and discovery sites were about 10 meters south of the MDL."
+      }
+    ],
     "tracking": [
-      { "ko": "수색대대·공병 EHCT에 위험근무수당을 추가 지급하도록 국방부·육군이 규정을 검토하는가", "en": "Whether the Defense Ministry and Army change hazardous-duty pay eligibility for reconnaissance and EHCT personnel" },
-      { "ko": "KR1 로봇을 실제 DMZ 수풀·급경사지에서 활용할 수 있는지 현장 검증 결과가 공개되는가", "en": "Whether tests disclose KR1 robot usability in actual DMZ vegetation and terrain" },
+      {
+        "ko": "수색대대·공병 EHCT에 위험근무수당을 추가 지급하도록 국방부·육군이 규정을 검토하는가",
+        "en": "Whether the Defense Ministry and Army change hazardous-duty pay eligibility for reconnaissance and EHCT personnel"
+      },
+      {
+        "ko": "KR1 로봇을 실제 DMZ 수풀·급경사지에서 활용할 수 있는지 현장 검증 결과가 공개되는가",
+        "en": "Whether tests disclose KR1 robot usability in actual DMZ vegetation and terrain"
+      },
       {
         "ko": "추가 지뢰 제거 범위와 작전 전후 안전 확인, 유엔사 공조는 어떻게 이뤄지는가",
         "en": "How further clearance, safety checks and UN Command coordination are carried out"
@@ -84,20 +100,27 @@ export const dmzMineBlastTracker: PublicInterestWatchCase = {
     ]
   },
   "keyChanges": [
-{
-  "date": "2026-10-25",
-  "text": {
-    "ko": "북한, 안보리에 맞서한 보내 지뢰 조사결과 부인",
-    "en": "North Korea rejects mine findings in Security Council letter"
-  }
-},
-{
-  "date": "2026-10-23",
-  "text": {
-    "ko": "국방부, MDL 확인·군통신선 복원 위한 군사회담 제안",
-    "en": "Ministry proposes talks on the MDL and military communications"
-  }
-},
+    {
+      "date": "2026-12-14",
+      "text": {
+        "ko": "국방부는 부상 장병 의무조사 보류가 규정에 따른 조치라고 설명했습니다. 심사·등록 완료는 미확인입니다.",
+        "en": "The Defense Ministry said postponement of medical examinations followed the rules. Completion of recognition or registration is unverified."
+      }
+    },
+    {
+      "date": "2026-10-25",
+      "text": {
+        "ko": "북한, 안보리에 맞서한 보내 지뢰 조사결과 부인",
+        "en": "North Korea rejects mine findings in Security Council letter"
+      }
+    },
+    {
+      "date": "2026-10-23",
+      "text": {
+        "ko": "국방부, MDL 확인·군통신선 복원 위한 군사회담 제안",
+        "en": "Ministry proposes talks on the MDL and military communications"
+      }
+    },
     {
       "date": "2026-10-19",
       "text": {
@@ -112,20 +135,20 @@ export const dmzMineBlastTracker: PublicInterestWatchCase = {
         "en": "A report said the unit had two mine-detection robots but did not use them at the September 21 blast site because of dense vegetation and suspected mines, raising questions about practical operating limits and mission risk assessment."
       }
     },
-{
-  "date": "2026-10-06",
-  "text": {
-  "ko": "북한, 최종 조사결과 부인하고 제거 작전 대응 위협",
-  "en": "North Korea rejects final findings and threatens a response to clearance"
-}
-},
-{
-  "date": "2026-10-05",
-  "text": {
-  "ko": "사고 지역 외에도 MDL 이남 지뢰 매설 추정 지역 확인",
-  "en": "Other suspected minefields identified south of the MDL"
-}
-},
+    {
+      "date": "2026-10-06",
+      "text": {
+        "ko": "북한, 최종 조사결과 부인하고 제거 작전 대응 위협",
+        "en": "North Korea rejects final findings and threatens a response to clearance"
+      }
+    },
+    {
+      "date": "2026-10-05",
+      "text": {
+        "ko": "사고 지역 외에도 MDL 이남 지뢰 매설 추정 지역 확인",
+        "en": "Other suspected minefields identified south of the MDL"
+      }
+    },
     {
       "date": "2026-10-05",
       "text": {
@@ -236,144 +259,211 @@ export const dmzMineBlastTracker: PublicInterestWatchCase = {
     }
   ],
   "timeline": [
-{
-  "date": "2026-10-25",
-  "title": {
-    "ko": "북한, 안보리에 맞서한 보내 지뢰 조사결과 부인",
-    "en": "North Korea rejects mine findings in Security Council letter"
-  },
-  "description": {
-    "ko": "북한은 10월 25일 안보리 의장에게 서한을 보내 지뢰폭발 책임을 부인했습니다. 한국은 앞서 22일 현지시간 서한으로 조사결과를 설명하고 사과를 촉구했습니다. 북한의 주장은 합참의 현장조사 결과와 구분합니다. [21](https://www.newsis.com/view/NISX20261026_0003840884)",
-    "en": "North Korea sent a letter to the Security Council president on October 25 rejecting responsibility. South Korea had submitted its findings and sought an apology on October 22 local time. Pyongyang’s claims remain distinct from the Joint Chiefs’ field-investigation findings. [21](https://www.newsis.com/view/NISX20261026_0003840884)"
-  },
-  "status": "response",
-  "sources": [
     {
-      "publisher": {
-        "ko": "뉴시스",
-        "en": "Newsis"
-      },
+      "date": "2026-12-14",
       "title": {
-        "ko": "북한, 유엔 안보리 의장에 맞서한 (2026.10.26)",
-        "en": "North Korea sends counter-letter to Security Council president (Oct. 26, 2026)"
+        "ko": "국방부, 부상 장병 의무조사 보류 설명",
+        "en": "Defense Ministry explains postponement of medical examination"
       },
-      "url": "https://www.newsis.com/view/NISX20261026_0003840884",
-      "publishedAt": "2026-10-26",
-      "kind": "article"
-    }
-  ]
-},
-{
-  "date": "2026-10-23",
-  "title": {
-    "ko": "국방부, MDL 확인·군통신선 복원 위한 군사회담 제안",
-    "en": "Ministry proposes talks on the MDL and military communications"
-  },
-  "description": {
-    "ko": "국방부는 군사분계선 위치를 상호 확인하고 군통신선을 복원하며 우발충돌을 막기 위한 남북 군사당국회담을 제안했습니다. 회담 제안과 실제 개최·북한의 수락 여부는 구분해 추적합니다. [20](https://www.mk.co.kr/news/politics/12184397)",
-    "en": "The ministry proposed inter-Korean military talks to clarify the Military Demarcation Line, restore communications and prevent accidental clashes. The proposal is tracked separately from acceptance or an actual meeting. [20](https://www.mk.co.kr/news/politics/12184397)"
-  },
-  "status": "confirmed",
-  "sources": [
+      "description": {
+        "ko": "언론은 부상 장병의 전상 인정을 위한 의무조사 착수 여부를 문제 삼았습니다. 국방부는 14일 보도정정 자료에서 치료와 지원은 규정에 따라 진행 중이며 의학적으로 필요할 경우 본인 동의를 받아 의무조사를 보류할 수 있다고 설명했습니다. 전상 인정과 국가유공자 등록의 완료 여부는 별도로 확인할 사안입니다.",
+        "en": "Media reports questioned whether the medical examination for formal recognition of injured troops had begun. In a December 14 response, the Defense Ministry stated that care and support were proceeding under the regulations and that medically necessary postponements could occur with the individual’s consent. Formal recognition and registration as veterans-affairs beneficiaries remain to be verified."
+      },
+      "status": "response",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "국방부",
+            "en": "Defense Ministry"
+          },
+          "title": {
+            "ko": "부상 장병 치료와 지원 관련 보도정정 자료",
+            "en": "Response concerning treatment and support for injured troops"
+          },
+          "url": "https://m.korea.kr/briefing/actuallyView.do?newsId=148977951&pWise=mMain&pWiseMain=L4",
+          "publishedAt": "2026-12-14",
+          "kind": "document"
+        }
+      ]
+    },
     {
-      "publisher": {
-        "ko": "매일경제",
-        "en": "Maeil Business Newspaper"
-      },
+      "date": "2026-10-25",
       "title": {
-        "ko": "국방부, 남북 군사회담 제안 (2026.10.23)",
-        "en": "Defense Ministry proposes inter-Korean military talks (Oct. 23, 2026)"
+        "ko": "북한, 안보리에 맞서한 보내 지뢰 조사결과 부인",
+        "en": "North Korea rejects mine findings in Security Council letter"
       },
-      "url": "https://www.mk.co.kr/news/politics/12184397",
-      "publishedAt": "2026-10-23",
-      "kind": "article"
-    }
-  ]
-},
+      "description": {
+        "ko": "북한은 10월 25일 안보리 의장에게 서한을 보내 지뢰폭발 책임을 부인했습니다. 한국은 앞서 22일 현지시간 서한으로 조사결과를 설명하고 사과를 촉구했습니다. 북한의 주장은 합참의 현장조사 결과와 구분합니다. [21](https://www.newsis.com/view/NISX20261026_0003840884)",
+        "en": "North Korea sent a letter to the Security Council president on October 25 rejecting responsibility. South Korea had submitted its findings and sought an apology on October 22 local time. Pyongyang’s claims remain distinct from the Joint Chiefs’ field-investigation findings. [21](https://www.newsis.com/view/NISX20261026_0003840884)"
+      },
+      "status": "response",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "뉴시스",
+            "en": "Newsis"
+          },
+          "title": {
+            "ko": "북한, 유엔 안보리 의장에 맞서한 (2026.10.26)",
+            "en": "North Korea sends counter-letter to Security Council president (Oct. 26, 2026)"
+          },
+          "url": "https://www.newsis.com/view/NISX20261026_0003840884",
+          "publishedAt": "2026-10-26",
+          "kind": "article"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-23",
+      "title": {
+        "ko": "국방부, MDL 확인·군통신선 복원 위한 군사회담 제안",
+        "en": "Ministry proposes talks on the MDL and military communications"
+      },
+      "description": {
+        "ko": "국방부는 군사분계선 위치를 상호 확인하고 군통신선을 복원하며 우발충돌을 막기 위한 남북 군사당국회담을 제안했습니다. 회담 제안과 실제 개최·북한의 수락 여부는 구분해 추적합니다. [20](https://www.mk.co.kr/news/politics/12184397)",
+        "en": "The ministry proposed inter-Korean military talks to clarify the Military Demarcation Line, restore communications and prevent accidental clashes. The proposal is tracked separately from acceptance or an actual meeting. [20](https://www.mk.co.kr/news/politics/12184397)"
+      },
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "매일경제",
+            "en": "Maeil Business Newspaper"
+          },
+          "title": {
+            "ko": "국방부, 남북 군사회담 제안 (2026.10.23)",
+            "en": "Defense Ministry proposes inter-Korean military talks (Oct. 23, 2026)"
+          },
+          "url": "https://www.mk.co.kr/news/politics/12184397",
+          "publishedAt": "2026-10-23",
+          "kind": "article"
+        }
+      ]
+    },
     {
       "date": "2026-10-11",
-      "title": { "ko": "지뢰탐지·제거 로봇 보유했지만 사고 현장 미투입 보도", "en": "Mine-clearance robots reportedly not used at the blast site" },
+      "title": {
+        "ko": "지뢰탐지·제거 로봇 보유했지만 사고 현장 미투입 보도",
+        "en": "Mine-clearance robots reportedly not used at the blast site"
+      },
       "description": {
         "ko": "조선일보가 사고 부대의 KR1 지뢰탐지·제거 로봇 2대 보유 사실과 사고 당시 미투입 사유를 보도했습니다. 군은 사고 인근의 높은 수풀과 추가 지뢰 위험 때문에 사람이 접근로를 확보해야 하는 상황이었다고 설명했습니다. 로봇을 투입했더라면 사고를 막았을 것이라는 결론이 확인된 것은 아닙니다. 실제 작전 조건에서의 장비 운용 가능성과 사전 위험평가가 후속 검증 과제입니다.",
         "en": "Reporting said the unit possessed two KR1 mine-detection/clearance robots but did not use them at the site. The military cited tall vegetation and further mine hazards that required opening an access route. Whether robots could have prevented the incident has not been established; their field limitations and the operation's prior risk assessment warrant review."
       },
-      "change": { "ko": "도입된 무인 지뢰제거 장비의 현장 활용 여부가 안전 쟁점으로 부상", "en": "Field usability of procured unmanned mine-clearance equipment comes under scrutiny" },
+      "change": {
+        "ko": "도입된 무인 지뢰제거 장비의 현장 활용 여부가 안전 쟁점으로 부상",
+        "en": "Field usability of procured unmanned mine-clearance equipment comes under scrutiny"
+      },
       "status": "new",
-      "sources": [{ "publisher": { "ko": "주간조선·조선일보", "en": "Weekly Chosun / Chosun Ilbo" }, "title": { "ko": "2700억 들인 지뢰제거 로봇, 정작 DMZ 사고 현장선 못 썼다는데", "en": "Mine-clearance robots not deployed at the DMZ blast site" }, "url": "https://www.chosun.com/politics/2026/10/11/3JIMW37CNVBPHL4TAILAHJ2O2A/", "publishedAt": "2026-10-11", "kind": "article" }]
+      "sources": [
+        {
+          "publisher": {
+            "ko": "주간조선·조선일보",
+            "en": "Weekly Chosun / Chosun Ilbo"
+          },
+          "title": {
+            "ko": "2700억 들인 지뢰제거 로봇, 정작 DMZ 사고 현장선 못 썼다는데",
+            "en": "Mine-clearance robots not deployed at the DMZ blast site"
+          },
+          "url": "https://www.chosun.com/politics/2026/10/11/3JIMW37CNVBPHL4TAILAHJ2O2A/",
+          "publishedAt": "2026-10-11",
+          "kind": "article"
+        }
+      ]
     },
     {
       "date": "2026-10-19",
-      "title": { "ko": "지뢰 탐지·수색로 개척 장병, 별도 위험근무수당 지급 대상 제외", "en": "Separate hazardous-duty allowance excludes some DMZ path-opening troops" },
+      "title": {
+        "ko": "지뢰 탐지·수색로 개척 장병, 별도 위험근무수당 지급 대상 제외",
+        "en": "Separate hazardous-duty allowance excludes some DMZ path-opening troops"
+      },
       "description": {
         "ko": "유용원 의원실 자료를 인용한 10월 19일 보도에 따르면 DMZ 신규 수색로 개척 수색대대원과 공병 위험성 폭발물 개척팀(EHCT)은 간부 월 9만원·병사 월 4만5천원 수준의 특수지 근무수당을 받지만 별도 위험근무수당 대상은 아닙니다. 지뢰를 직접 처리하는 폭발물처리반(EOD)은 위험근무수당 대상입니다. 따라서 '전체 수당 0원'이 아니라 '별도 위험근무수당 미지급'으로 구분해야 합니다. 육군은 수색대대 지급 확대를 건의했으나 보도 시점에 공병 EHCT는 건의 대상에서 빠져 있었다고 전해졌습니다.",
         "en": "According to October 19 reporting citing lawmaker Yoo Yong-won, reconnaissance troops and engineer EHCT personnel opening new DMZ paths receive monthly special-area allowances of KRW 90,000 for officers/NCOs and KRW 45,000 for enlisted troops, but are not covered by the additional hazardous-duty allowance available to EOD mine-disposal personnel. This is not zero total compensation; the gap concerns a distinct hazard-pay category. The Army reportedly sought eligibility for reconnaissance personnel, but not yet EHCT."
       },
-      "change": { "ko": "지뢰 사고 대응 쟁점이 부상 장병 치료에서 현장 위험수당·보호제도의 사각지대로 확대", "en": "Scrutiny widens from treatment to hazard-pay eligibility and protective duties" },
+      "change": {
+        "ko": "지뢰 사고 대응 쟁점이 부상 장병 치료에서 현장 위험수당·보호제도의 사각지대로 확대",
+        "en": "Scrutiny widens from treatment to hazard-pay eligibility and protective duties"
+      },
       "status": "new",
-      "sources": [{ "publisher": { "ko": "조선일보", "en": "Chosun Ilbo" }, "title": { "ko": "목숨 걸렸지만…지뢰밭 통로 개척 위험수당은 0원", "en": "DMZ path-opening troops excluded from distinct hazardous-duty pay" }, "url": "https://www.chosun.com/politics/diplomacy-defense/2026/10/19/7T3RJNFEOFF3JOLPFMDMKEBMTY/", "publishedAt": "2026-10-19", "kind": "article" }]
+      "sources": [
+        {
+          "publisher": {
+            "ko": "조선일보",
+            "en": "Chosun Ilbo"
+          },
+          "title": {
+            "ko": "목숨 걸렸지만…지뢰밭 통로 개척 위험수당은 0원",
+            "en": "DMZ path-opening troops excluded from distinct hazardous-duty pay"
+          },
+          "url": "https://www.chosun.com/politics/diplomacy-defense/2026/10/19/7T3RJNFEOFF3JOLPFMDMKEBMTY/",
+          "publishedAt": "2026-10-19",
+          "kind": "article"
+        }
+      ]
     },
-{
-  "date": "2026-10-06",
-  "title": {
-    "ko": "북한, 최종 조사결과 부인하고 제거 작전 대응 위협",
-    "en": "North Korea rejects final findings and threatens a response to clearance"
-  },
-  "description": {
-    "ko": "북한 외무성은 10월 6일 우리 군의 최종 조사결과를 자작극이라고 주장하며 매설 책임을 부인했습니다. 지뢰 제거 과정에서 자신들의 영토를 침범하면 강력히 대응하겠다고 위협했습니다. 이는 북한의 주장으로, 현장 지뢰와 파편 감정을 근거로 한 합참의 5일 최종 판단과 구분해 기록합니다.",
-    "en": "On October 6, North Korea’s Foreign Ministry rejected South Korea’s final findings as fabricated and threatened a strong response if clearance entered territory it claims. This is North Korea’s position, recorded separately from the Joint Chiefs’ October 5 attribution based on physical mines and forensic evidence."
-  },
-  "change": {
-    "ko": "북한 외무성은 10월 6일 우리 군의 최종 조사결과를 자작극이라고 주장하며 매설 책임을 부인했습니다. 지뢰 제거 과정에서 자신들의 영토를 침범하면 강력히 대응하겠다고 위협했습니다. 이는 북한의 주장으로, 현장 지뢰와 파편 감정을 근거로 한 합참의 5일 최종 판단과 구분해 기록합니다.",
-    "en": "On October 6, North Korea’s Foreign Ministry rejected South Korea’s final findings as fabricated and threatened a strong response if clearance entered territory it claims. This is North Korea’s position, recorded separately from the Joint Chiefs’ October 5 attribution based on physical mines and forensic evidence."
-  },
-  "status": "response",
-  "sources": [
     {
-      "publisher": {
-        "ko": "연합뉴스",
-        "en": "Yonhap"
-      },
+      "date": "2026-10-06",
       "title": {
-        "ko": "北 “韓, 자작극으로 지뢰폭발 책임전가…영토침범시 즉각 대응”",
-        "en": "North Korea rejects mine-blast findings and threatens a response to territorial intrusion"
+        "ko": "북한, 최종 조사결과 부인하고 제거 작전 대응 위협",
+        "en": "North Korea rejects final findings and threatens a response to clearance"
       },
-      "url": "https://www.yna.co.kr/amp/view/AKR20261006187551504",
-      "publishedAt": "2026-10-06",
-      "kind": "article"
-    }
-  ]
-},
-{
-  "date": "2026-10-05",
-  "title": {
-    "ko": "사고 지역 외에도 MDL 이남 지뢰 매설 추정 지역 확인",
-    "en": "Other suspected minefields identified south of the MDL"
-  },
-  "description": {
-    "ko": "합참은 5일 최종 조사결과 발표에서 북한군이 MDL 이남에 지뢰를 매설한 것으로 추정되는 지역이 여러 곳이며, 침범 구간은 지역별로 다르고 평균 20여m라고 설명했습니다. 자유아시아방송이 6일 이 설명을 보도했습니다. 이번 사고 지점의 10여m와 전체 추정 구간의 평균 20여m는 서로 다른 지표입니다. 추가 지역의 확인과 제거 전후 안전조치를 계속 점검합니다.",
-    "en": "At its October 5 briefing, the Joint Chiefs said several areas were suspected of containing North Korean mines south of the MDL, with incursions varying by location and averaging about 20 meters. RFA reported the account on October 6. The roughly 10-meter distance at the accident site and the average across suspected incursions are different measures. Further verification and safety measures before and after clearance remain under scrutiny."
-  },
-  "change": {
-    "ko": "합참은 5일 최종 조사결과 발표에서 북한군이 MDL 이남에 지뢰를 매설한 것으로 추정되는 지역이 여러 곳이며, 침범 구간은 지역별로 다르고 평균 20여m라고 설명했습니다. 자유아시아방송이 6일 이 설명을 보도했습니다. 이번 사고 지점의 10여m와 전체 추정 구간의 평균 20여m는 서로 다른 지표입니다. 추가 지역의 확인과 제거 전후 안전조치를 계속 점검합니다.",
-    "en": "At its October 5 briefing, the Joint Chiefs said several areas were suspected of containing North Korean mines south of the MDL, with incursions varying by location and averaging about 20 meters. RFA reported the account on October 6. The roughly 10-meter distance at the accident site and the average across suspected incursions are different measures. Further verification and safety measures before and after clearance remain under scrutiny."
-  },
-  "status": "confirmed",
-  "sources": [
+      "description": {
+        "ko": "북한 외무성은 10월 6일 우리 군의 최종 조사결과를 자작극이라고 주장하며 매설 책임을 부인했습니다. 지뢰 제거 과정에서 자신들의 영토를 침범하면 강력히 대응하겠다고 위협했습니다. 이는 북한의 주장으로, 현장 지뢰와 파편 감정을 근거로 한 합참의 5일 최종 판단과 구분해 기록합니다.",
+        "en": "On October 6, North Korea’s Foreign Ministry rejected South Korea’s final findings as fabricated and threatened a strong response if clearance entered territory it claims. This is North Korea’s position, recorded separately from the Joint Chiefs’ October 5 attribution based on physical mines and forensic evidence."
+      },
+      "change": {
+        "ko": "북한 외무성은 10월 6일 우리 군의 최종 조사결과를 자작극이라고 주장하며 매설 책임을 부인했습니다. 지뢰 제거 과정에서 자신들의 영토를 침범하면 강력히 대응하겠다고 위협했습니다. 이는 북한의 주장으로, 현장 지뢰와 파편 감정을 근거로 한 합참의 5일 최종 판단과 구분해 기록합니다.",
+        "en": "On October 6, North Korea’s Foreign Ministry rejected South Korea’s final findings as fabricated and threatened a strong response if clearance entered territory it claims. This is North Korea’s position, recorded separately from the Joint Chiefs’ October 5 attribution based on physical mines and forensic evidence."
+      },
+      "status": "response",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "연합뉴스",
+            "en": "Yonhap"
+          },
+          "title": {
+            "ko": "北 “韓, 자작극으로 지뢰폭발 책임전가…영토침범시 즉각 대응”",
+            "en": "North Korea rejects mine-blast findings and threatens a response to territorial intrusion"
+          },
+          "url": "https://www.yna.co.kr/amp/view/AKR20261006187551504",
+          "publishedAt": "2026-10-06",
+          "kind": "article"
+        }
+      ]
+    },
     {
-      "publisher": {
-        "ko": "자유아시아방송",
-        "en": "Radio Free Asia"
-      },
+      "date": "2026-10-05",
       "title": {
-        "ko": "MDL 이남 지뢰 매설 지역 수곳…2년 안에 철책·지뢰지대 구축 마무리 예상",
-        "en": "Several suspected North Korean minefields identified south of the MDL"
+        "ko": "사고 지역 외에도 MDL 이남 지뢰 매설 추정 지역 확인",
+        "en": "Other suspected minefields identified south of the MDL"
       },
-      "url": "https://www.rfa.org/korean/in-focus/2026/10/06/north-korea-border-mines-multiple-sites-found/",
-      "publishedAt": "2026-10-06",
-      "kind": "article"
-    }
-  ]
-},
+      "description": {
+        "ko": "합참은 5일 최종 조사결과 발표에서 북한군이 MDL 이남에 지뢰를 매설한 것으로 추정되는 지역이 여러 곳이며, 침범 구간은 지역별로 다르고 평균 20여m라고 설명했습니다. 자유아시아방송이 6일 이 설명을 보도했습니다. 이번 사고 지점의 10여m와 전체 추정 구간의 평균 20여m는 서로 다른 지표입니다. 추가 지역의 확인과 제거 전후 안전조치를 계속 점검합니다.",
+        "en": "At its October 5 briefing, the Joint Chiefs said several areas were suspected of containing North Korean mines south of the MDL, with incursions varying by location and averaging about 20 meters. RFA reported the account on October 6. The roughly 10-meter distance at the accident site and the average across suspected incursions are different measures. Further verification and safety measures before and after clearance remain under scrutiny."
+      },
+      "change": {
+        "ko": "합참은 5일 최종 조사결과 발표에서 북한군이 MDL 이남에 지뢰를 매설한 것으로 추정되는 지역이 여러 곳이며, 침범 구간은 지역별로 다르고 평균 20여m라고 설명했습니다. 자유아시아방송이 6일 이 설명을 보도했습니다. 이번 사고 지점의 10여m와 전체 추정 구간의 평균 20여m는 서로 다른 지표입니다. 추가 지역의 확인과 제거 전후 안전조치를 계속 점검합니다.",
+        "en": "At its October 5 briefing, the Joint Chiefs said several areas were suspected of containing North Korean mines south of the MDL, with incursions varying by location and averaging about 20 meters. RFA reported the account on October 6. The roughly 10-meter distance at the accident site and the average across suspected incursions are different measures. Further verification and safety measures before and after clearance remain under scrutiny."
+      },
+      "status": "confirmed",
+      "sources": [
+        {
+          "publisher": {
+            "ko": "자유아시아방송",
+            "en": "Radio Free Asia"
+          },
+          "title": {
+            "ko": "MDL 이남 지뢰 매설 지역 수곳…2년 안에 철책·지뢰지대 구축 마무리 예상",
+            "en": "Several suspected North Korean minefields identified south of the MDL"
+          },
+          "url": "https://www.rfa.org/korean/in-focus/2026/10/06/north-korea-border-mines-multiple-sites-found/",
+          "publishedAt": "2026-10-06",
+          "kind": "article"
+        }
+      ]
+    },
     {
       "date": "2026-10-05",
       "title": {
@@ -922,14 +1012,14 @@ export const dmzMineBlastTracker: PublicInterestWatchCase = {
     "en": "The final finding attributes deliberate placement to North Korea. “More than 12 months earlier” is the UN Command assessment reported by the Joint Chiefs, not an exact planting date. Intent specifically to target this patrol and the scope of command responsibility require separate evidence."
   },
   "confirmedFacts": [
-{
-  "ko": "북한 외무성은 10월 6일 우리 군의 최종 조사결과를 자작극이라고 주장하며 매설 책임을 부인했습니다. 지뢰 제거 과정에서 자신들의 영토를 침범하면 강력히 대응하겠다고 위협했습니다. 이는 북한의 주장으로, 현장 지뢰와 파편 감정을 근거로 한 합참의 5일 최종 판단과 구분해 기록합니다.",
-  "en": "On October 6, North Korea’s Foreign Ministry rejected South Korea’s final findings as fabricated and threatened a strong response if clearance entered territory it claims. This is North Korea’s position, recorded separately from the Joint Chiefs’ October 5 attribution based on physical mines and forensic evidence."
-},
-{
-  "ko": "합참은 5일 최종 조사결과 발표에서 북한군이 MDL 이남에 지뢰를 매설한 것으로 추정되는 지역이 여러 곳이며, 침범 구간은 지역별로 다르고 평균 20여m라고 설명했습니다. 자유아시아방송이 6일 이 설명을 보도했습니다. 이번 사고 지점의 10여m와 전체 추정 구간의 평균 20여m는 서로 다른 지표입니다. 추가 지역의 확인과 제거 전후 안전조치를 계속 점검합니다.",
-  "en": "At its October 5 briefing, the Joint Chiefs said several areas were suspected of containing North Korean mines south of the MDL, with incursions varying by location and averaging about 20 meters. RFA reported the account on October 6. The roughly 10-meter distance at the accident site and the average across suspected incursions are different measures. Further verification and safety measures before and after clearance remain under scrutiny."
-},
+    {
+      "ko": "북한 외무성은 10월 6일 우리 군의 최종 조사결과를 자작극이라고 주장하며 매설 책임을 부인했습니다. 지뢰 제거 과정에서 자신들의 영토를 침범하면 강력히 대응하겠다고 위협했습니다. 이는 북한의 주장으로, 현장 지뢰와 파편 감정을 근거로 한 합참의 5일 최종 판단과 구분해 기록합니다.",
+      "en": "On October 6, North Korea’s Foreign Ministry rejected South Korea’s final findings as fabricated and threatened a strong response if clearance entered territory it claims. This is North Korea’s position, recorded separately from the Joint Chiefs’ October 5 attribution based on physical mines and forensic evidence."
+    },
+    {
+      "ko": "합참은 5일 최종 조사결과 발표에서 북한군이 MDL 이남에 지뢰를 매설한 것으로 추정되는 지역이 여러 곳이며, 침범 구간은 지역별로 다르고 평균 20여m라고 설명했습니다. 자유아시아방송이 6일 이 설명을 보도했습니다. 이번 사고 지점의 10여m와 전체 추정 구간의 평균 20여m는 서로 다른 지표입니다. 추가 지역의 확인과 제거 전후 안전조치를 계속 점검합니다.",
+      "en": "At its October 5 briefing, the Joint Chiefs said several areas were suspected of containing North Korean mines south of the MDL, with incursions varying by location and averaging about 20 meters. RFA reported the account on October 6. The roughly 10-meter distance at the accident site and the average across suspected incursions are different measures. Further verification and safety measures before and after clearance remain under scrutiny."
+    },
     {
       "ko": "21일 수색로 개척 중 두 번의 폭발로 장병 3명이 다쳤습니다.",
       "en": "Two blasts injured three soldiers during the September 21 route-clearing operation."
@@ -1026,9 +1116,9 @@ export const dmzMineBlastTracker: PublicInterestWatchCase = {
     }
   ],
   "nextCheck": {
-  "ko": "북한의 10월 6일 대응 위협 뒤 추가 제거 작전과 유엔사 협의, 다른 매설 추정 지역의 안전 확보, 부상 장병 재활 지원, KR1 로봇 현장 활용 가능성과 사전 위험평가, 수색대대·EHCT 위험근무수당 지급대상 보완 여부",
-  "en": "Further clearance and UN Command coordination; safety at suspected minefields; injured troops’ rehabilitation; KR1 robot field-use criteria and pre-mission risk assessment; and whether hazardous-duty pay is extended to reconnaissance and EHCT personnel"
-},
+    "ko": "북한의 10월 6일 대응 위협 뒤 추가 제거 작전과 유엔사 협의, 다른 매설 추정 지역의 안전 확보, 부상 장병 재활 지원, KR1 로봇 현장 활용 가능성과 사전 위험평가, 수색대대·EHCT 위험근무수당 지급대상 보완 여부",
+    "en": "Further clearance and UN Command coordination; safety at suspected minefields; injured troops’ rehabilitation; KR1 robot field-use criteria and pre-mission risk assessment; and whether hazardous-duty pay is extended to reconnaissance and EHCT personnel"
+  },
   "relatedContents": [
     {
       "href": "/news/dmz-security-command-failure",
@@ -1064,20 +1154,20 @@ export const dmzMineBlastTracker: PublicInterestWatchCase = {
     }
   ],
   "sources": [
-{
-  "label": {
-    "ko": "연합뉴스 · 北 “韓, 자작극으로 지뢰폭발 책임전가…영토침범시 즉각 대응”",
-    "en": "Yonhap · North Korea rejects mine-blast findings and threatens a response to territorial intrusion"
-  },
-  "url": "https://www.yna.co.kr/amp/view/AKR20261006187551504"
-},
-{
-  "label": {
-    "ko": "자유아시아방송 · MDL 이남 지뢰 매설 지역 수곳…2년 안에 철책·지뢰지대 구축 마무리 예상",
-    "en": "Radio Free Asia · Several suspected North Korean minefields identified south of the MDL"
-  },
-  "url": "https://www.rfa.org/korean/in-focus/2026/10/06/north-korea-border-mines-multiple-sites-found/"
-},
+    {
+      "label": {
+        "ko": "연합뉴스 · 北 “韓, 자작극으로 지뢰폭발 책임전가…영토침범시 즉각 대응”",
+        "en": "Yonhap · North Korea rejects mine-blast findings and threatens a response to territorial intrusion"
+      },
+      "url": "https://www.yna.co.kr/amp/view/AKR20261006187551504"
+    },
+    {
+      "label": {
+        "ko": "자유아시아방송 · MDL 이남 지뢰 매설 지역 수곳…2년 안에 철책·지뢰지대 구축 마무리 예상",
+        "en": "Radio Free Asia · Several suspected North Korean minefields identified south of the MDL"
+      },
+      "url": "https://www.rfa.org/korean/in-focus/2026/10/06/north-korea-border-mines-multiple-sites-found/"
+    },
     {
       "label": {
         "ko": "뉴스핌 · 합참 최종 조사결과·현장 지뢰 발견과 감정",
@@ -1197,19 +1287,33 @@ export const dmzMineBlastTracker: PublicInterestWatchCase = {
       },
       "url": "https://seedvoice.kr/news/dmz-blast-investigation-timeline-2026"
     },
-{
-  "label": {
-    "ko": "국방부, 남북 군사회담 제안 (2026.10.23)",
-    "en": "Defense Ministry proposes inter-Korean military talks (Oct. 23, 2026)"
-  },
-  "url": "https://www.mk.co.kr/news/politics/12184397"
-},
-{
-  "label": {
-    "ko": "북한, 유엔 안보리 의장에 맞서한 (2026.10.26)",
-    "en": "North Korea sends counter-letter to Security Council president (Oct. 26, 2026)"
-  },
-  "url": "https://www.newsis.com/view/NISX20261026_0003840884"
-}
+    {
+      "label": {
+        "ko": "국방부, 남북 군사회담 제안 (2026.10.23)",
+        "en": "Defense Ministry proposes inter-Korean military talks (Oct. 23, 2026)"
+      },
+      "url": "https://www.mk.co.kr/news/politics/12184397"
+    },
+    {
+      "label": {
+        "ko": "북한, 유엔 안보리 의장에 맞서한 (2026.10.26)",
+        "en": "North Korea sends counter-letter to Security Council president (Oct. 26, 2026)"
+      },
+      "url": "https://www.newsis.com/view/NISX20261026_0003840884"
+    },
+    {
+      "label": {
+        "ko": "국방부 · 12월 14일 부상 장병 치료·지원 설명",
+        "en": "Defense Ministry · December 14 response on treatment and support"
+      },
+      "url": "https://m.korea.kr/briefing/actuallyView.do?newsId=148977951&pWise=mMain&pWiseMain=L4"
+    },
+    {
+      "label": {
+        "ko": "뉴시스 · 12월 15일 의무조사 보류 관련 보도",
+        "en": "Newsis · December 15 reporting on the deferred examination"
+      },
+      "url": "https://www.newsis.com/view/NISX20261215_0003909676"
+    }
   ]
 };
