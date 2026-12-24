@@ -17,8 +17,8 @@ export const democracyCitizensColumn: SeedColumn = {
   "summary": "정권이 바뀌었는데도 그들의 기준은 바뀌지 않았다. 전국 32개 대학 총학생회의 시국선언에서 나는 민주화의 시대와 시민화의 시대를 가르는 역사적 경계선을 본다.",
   "author": "작은씨앗",
   "heroImage": {
-    "src": "images/columns/democracy-belongs-to-citizens-2026/hero.webp",
-    "alt": "국회의사당 앞에서 시민이 든 한 장의 선언문이 거대한 돌주먹을 가르는 상징화",
+    "src": "images/columns/democracy-belongs-to-citizens-2026/declaration.webp",
+    "alt": "국회의사당 앞에서 두 손으로 들어 올린 시국선언문에 거대한 돌주먹이 부딪혀 갈라지는 모습",
     "caption": "학생들이 권력을 향해 들어 올린 한 장의 시국선언문.",
     "credit": "AI 이미지",
     "sourceUrl": ""
@@ -224,7 +224,7 @@ export const democracyCitizensEnglish: ColumnTranslation = {
   "summary": "The government changed. The students’ standard held. In the declaration by 32 university student councils, I see a turning point in Korea’s democratic history.",
   "author": "Little Seed",
   "heroImage": {
-    "alt": "A declaration held aloft splits a stone fist outside Korea’s National Assembly",
+    "alt": "Two hands raise a printed student declaration against a giant cracking stone fist outside Korea’s National Assembly",
     "caption": "A single sheet of paper held up to those in power.",
     "credit": "AI image"
   },
