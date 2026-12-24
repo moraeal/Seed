@@ -25,10 +25,10 @@ export const recliningSeats: SeedColumn = {
     "sourceUrl": ""
   },
   "inlineImage": {
-    "alt": "등받이 조절 버튼에 손을 뻗는 승객",
+    "alt": "고속버스 좌석 팔걸이의 등받이 조절 버튼을 누르는 승객의 손",
     "caption": "두 사람이 사용할 공간을 바꾸는 버튼은 앞사람에게만 있다.",
     "credit": "AI 이미지",
-    "src": "images/columns/citizens-dilemma-07/button.webp",
+    "src": "images/columns/citizens-dilemma-07/button-photo.webp",
     "sourceUrl": ""
   },
   "displayInlineImage": false,
@@ -185,10 +185,10 @@ export const recliningSeats: SeedColumn = {
   ],
   "additionalImages": [
     {
-      "alt": "등받이 조절 버튼에 손을 뻗는 승객",
+      "alt": "고속버스 좌석 팔걸이의 등받이 조절 버튼을 누르는 승객의 손",
       "caption": "두 사람이 사용할 공간을 바꾸는 버튼은 앞사람에게만 있다.",
       "credit": "AI 이미지",
-      "src": "images/columns/citizens-dilemma-07/button.webp",
+      "src": "images/columns/citizens-dilemma-07/button-photo.webp",
       "sourceUrl": "",
       "afterSection": 3
     },
@@ -215,7 +215,7 @@ export const recliningSeatsEnglish: ColumnTranslation = {
     "credit": "AI image"
   },
   "inlineImage": {
-    "alt": "A hand reaches for a recline button",
+    "alt": "A coach passenger presses the recline button on the seat armrest",
     "caption": "Only the passenger in front controls the space both people use.",
     "credit": "AI image"
   },
@@ -360,7 +360,7 @@ export const recliningSeatsEnglish: ColumnTranslation = {
   ],
   "additionalImages": [
     {
-      "alt": "A hand reaches for a recline button",
+      "alt": "A coach passenger presses the recline button on the seat armrest",
       "caption": "Only the passenger in front controls the space both people use.",
       "credit": "AI image"
     },
