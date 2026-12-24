@@ -755,6 +755,18 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
       listHref: "/monitoring/public-interest", listLabel: "All Public Interest Watch articles",
     },
   },
+  "column:citizens-reclaim-freedom-03-restaurant-suspension": {
+    ko: {
+      href: "/columns/citizens-reclaim-freedom-02-presidential-office-assembly", title: "대통령 집무실 앞 100미터, 경찰은 어떤 이유로 집회를 막았나",
+      relationship: "시민이 되찾은 자유 ②", reason: "경찰의 집회 금지통고를 뒤집은 시민의 이야기를 함께 읽고, 국가가 자유를 제한하는 근거와 범위를 살펴봅니다.",
+      listHref: "/series/citizens-reclaim-freedom", listLabel: "시민이 되찾은 자유 전체 보기",
+    },
+    en: {
+      href: "/columns/citizens-reclaim-freedom-02-presidential-office-assembly", title: "Why Did Police Bar a March Within 100 Meters of South Korea’s Presidential Office?",
+      relationship: "Freedoms Citizens Reclaim ②", reason: "Read how citizens overturned a police ban on a march, and examine the grounds and limits of state restrictions on freedom.",
+      listHref: "/series/citizens-reclaim-freedom", listLabel: "Freedoms Citizens Reclaim",
+    },
+  },
   "column:citizens-reclaim-freedom-02-presidential-office-assembly": {
     ko: {
       href: "/columns/citizens-reclaim-freedom-01-expense-receipts", title: "업무추진비 11억 원, 시민은 카드전표를 볼 수 있습니까",

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="650" viewBox="0 0 1120 650" font-family="Noto Sans KR, Noto Sans CJK KR, NanumGothic, Arial, sans-serif">
+<rect width="1120" height="650" fill="#f8f8f3"/>
+<rect width="1120" height="10" fill="#185b4c"/>
+<text x="50" y="77" font-size="43" font-weight="700" fill="#193b35">청소년 주류 제공 영업정지 기준의 변화</text>
+<text x="52" y="122" font-size="29" font-weight="500" fill="#586962">2024년 4월 19일 개정</text>
+<rect x="50" y="165" width="1020" height="64" rx="8" fill="#dbeae3"/>
+<text x="72" y="208" font-size="31" font-weight="700" fill="#193b35">위반 횟수</text>
+<text x="250" y="208" font-size="31" font-weight="700" fill="#193b35">개정 전</text>
+<text x="815" y="208" font-size="31" font-weight="700" fill="#193b35">개정 후</text>
+<path d="M50 330H1070" stroke="#d4ddd6" stroke-width="2"/>
+<rect x="790" y="242" width="280" height="72" rx="6" fill="#e9f3ec"/>
+<text x="72" y="290" font-size="35" font-weight="600" fill="#193b35">1차</text>
+<text x="250" y="290" font-size="38" font-weight="500" fill="#6a5146">2개월</text>
+<text x="815" y="290" font-size="41" font-weight="700" fill="#145f47">7일</text>
+<path d="M50 432H1070" stroke="#d4ddd6" stroke-width="2"/>
+<rect x="790" y="344" width="280" height="72" rx="6" fill="#e9f3ec"/>
+<text x="72" y="392" font-size="35" font-weight="600" fill="#193b35">2차</text>
+<text x="250" y="392" font-size="38" font-weight="500" fill="#6a5146">3개월</text>
+<text x="815" y="392" font-size="41" font-weight="700" fill="#145f47">1개월</text>
+<path d="M50 534H1070" stroke="#d4ddd6" stroke-width="2"/>
+<rect x="790" y="446" width="280" height="72" rx="6" fill="#e9f3ec"/>
+<text x="72" y="494" font-size="35" font-weight="600" fill="#193b35">3차</text>
+<text x="250" y="494" font-size="30" font-weight="500" fill="#6a5146">영업허가 취소 또는 폐쇄</text>
+<text x="815" y="494" font-size="41" font-weight="700" fill="#145f47">2개월</text>
+<text x="50" y="608" font-size="23" font-weight="500" fill="#536760">출처: 식품위생법 시행규칙 별표 23 · 식약처, 2024.4.19.</text>
+</svg>
