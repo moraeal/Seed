@@ -1102,7 +1102,7 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
 };
 
 export function hasEditorialContinuation(kind: EditorialContentKind, slug: string) {
-  if (kind === "column" && slug === "retirement-of-86-generation-civic-era-2026") return true;
+  if (kind === "column" && (slug === "retirement-of-86-generation-civic-era-2026" || slug === "democracy-belongs-to-citizens-2026")) return true;
   if (kind === "column" && slug === "beyond-industrialization-democratization-citizenization-2026") return true;
   if (kind === "column" && slug === "mbc-basic-income-population-competition-2026") return true;
   if (kind === "column" && slug === "basic-society-citizens-panel-2026") return true;
@@ -1184,7 +1184,7 @@ export function hasEditorialContinuation(kind: EditorialContentKind, slug: strin
 }
 
 export function getEditorialContinuation(kind: EditorialContentKind, slug: string, language: Language): EditorialContinuation | undefined {
-  if (kind === "column" && slug === "retirement-of-86-generation-civic-era-2026") return language === "ko" ? {
+  if (kind === "column" && (slug === "retirement-of-86-generation-civic-era-2026" || slug === "democracy-belongs-to-citizens-2026")) return language === "ko" ? {
     href: "/columns/beyond-industrialization-democratization-citizenization-2026",
     title: "산업화와 민주화를 넘어 시민화의 시대로",
     relationship: "시민화의 시대",
