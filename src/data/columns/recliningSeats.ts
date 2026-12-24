@@ -18,10 +18,10 @@ export const recliningSeats: SeedColumn = {
   "readMinutes": 9,
   "summary": "등받이를 끝까지 젖힐 수 있도록 만든 의자, 끝까지 젖혀도 된다는 뜻일까?",
   "heroImage": {
-    "alt": "고속버스에서 의자를 젖히고 잠든 승객과 뒷자리에서 책을 읽는 승객",
-    "caption": "앞사람은 잠을 청하고 뒷사람은 책을 읽는다.",
+    "alt": "고속버스에서 앞좌석을 젖힌 승객과 좁아진 공간에서 책을 움켜쥔 뒷좌석 승객",
+    "caption": "앞사람이 등받이를 젖히자 뒷사람의 무릎과 책을 둘 공간이 좁아진다.",
     "credit": "AI 이미지",
-    "src": "images/columns/citizens-dilemma-07/hero.webp",
+    "src": "images/columns/citizens-dilemma-07/hero-photo.webp",
     "sourceUrl": ""
   },
   "inlineImage": {
@@ -210,8 +210,8 @@ export const recliningSeatsEnglish: ColumnTranslation = {
   "summary": "The seat goes all the way back. Does that mean I’m entitled to take it there?",
   "author": "Little Seed",
   "heroImage": {
-    "alt": "A sleeping coach passenger reclines toward a reader seated behind them",
-    "caption": "One passenger wants to sleep. The other wants to read.",
+    "alt": "A coach passenger reclines while the reader behind has little room for their knees and book",
+    "caption": "When the front passenger reclines, the person behind has less room for their knees and book.",
     "credit": "AI image"
   },
   "inlineImage": {
