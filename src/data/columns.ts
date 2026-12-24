@@ -194,6 +194,7 @@ export const hotIssueColumnSlugs = new Set([
 ]);
 
 export const publicInterestColumnSlugs = new Set([
+  citizensReclaimFreedomRestaurant.slug,
   citizensReclaimFreedomAssembly.slug,
   uljuPayments.slug,
   "household-net-wealth-distribution-2026",
