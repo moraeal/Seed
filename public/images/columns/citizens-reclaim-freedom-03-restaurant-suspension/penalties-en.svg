@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="650" viewBox="0 0 1120 650" font-family="Noto Sans KR, Noto Sans CJK KR, NanumGothic, Arial, sans-serif">
+<rect width="1120" height="650" fill="#f8f8f3"/>
+<rect width="1120" height="10" fill="#185b4c"/>
+<text x="50" y="77" font-size="40" font-weight="700" fill="#193b35">Penalties for serving alcohol to minors</text>
+<text x="52" y="122" font-size="29" font-weight="500" fill="#586962">South Korea · revised April 19, 2024</text>
+<rect x="50" y="165" width="1020" height="64" rx="8" fill="#dbeae3"/>
+<text x="72" y="208" font-size="31" font-weight="700" fill="#193b35">Offense</text>
+<text x="250" y="208" font-size="31" font-weight="700" fill="#193b35">Before revision</text>
+<text x="815" y="208" font-size="31" font-weight="700" fill="#193b35">After revision</text>
+<path d="M50 330H1070" stroke="#d4ddd6" stroke-width="2"/>
+<rect x="790" y="242" width="280" height="72" rx="6" fill="#e9f3ec"/>
+<text x="72" y="290" font-size="35" font-weight="600" fill="#193b35">First</text>
+<text x="250" y="290" font-size="38" font-weight="500" fill="#6a5146">2 months</text>
+<text x="815" y="290" font-size="41" font-weight="700" fill="#145f47">7 days</text>
+<path d="M50 432H1070" stroke="#d4ddd6" stroke-width="2"/>
+<rect x="790" y="344" width="280" height="72" rx="6" fill="#e9f3ec"/>
+<text x="72" y="392" font-size="35" font-weight="600" fill="#193b35">Second</text>
+<text x="250" y="392" font-size="38" font-weight="500" fill="#6a5146">3 months</text>
+<text x="815" y="392" font-size="41" font-weight="700" fill="#145f47">1 month</text>
+<path d="M50 534H1070" stroke="#d4ddd6" stroke-width="2"/>
+<rect x="790" y="446" width="280" height="72" rx="6" fill="#e9f3ec"/>
+<text x="72" y="494" font-size="35" font-weight="600" fill="#193b35">Third</text>
+<text x="250" y="494" font-size="30" font-weight="500" fill="#6a5146">License revocation or closure</text>
+<text x="815" y="494" font-size="41" font-weight="700" fill="#145f47">2 months</text>
+<text x="50" y="608" font-size="23" font-weight="500" fill="#536760">Source: Food Sanitation Act Enforcement Rule, Appendix 23; MFDS.</text>
+</svg>
