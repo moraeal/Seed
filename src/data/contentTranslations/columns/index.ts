@@ -1,3 +1,4 @@
+import { recliningSeatsEnglish } from "../../columns/recliningSeats";
 import { democracyCitizensEnglish } from "../../columns/democracyCitizensColumn";
 import { generation86CivicEraEnglish } from "../../columns/generation86CivicEraColumn";
 import { publicSecurityRuleEnglish } from "../../columns/publicSecurityRuleColumn";
@@ -192,6 +193,7 @@ import { issue43 } from "./issue43";
 import type { ColumnTranslation } from "../types";
 
 export const columnTranslations: Record<number, ColumnTranslation> = {
+  193: recliningSeatsEnglish,
   192: democracyCitizensEnglish,
   191: generation86CivicEraEnglish,
   190: publicSecurityRuleEnglish,
