@@ -1,3 +1,4 @@
+import { professionalDutyEnglish } from "../../columns/professionalDuty";
 import { rememberChoiEnglish } from "../../columns/rememberChoi";
 import { clinicLaboratoryFeeReformEnglish } from "../../columns/clinicLaboratoryFeeReformColumn";
 import { seedThoughtCitizensReturnEnglish } from "../../columns/seedThoughtCitizensReturnColumn";
@@ -198,6 +199,7 @@ import type { ColumnTranslation } from "../types";
 
 export const columnTranslations: Record<number, ColumnTranslation> = {
   196: clinicLaboratoryFeeReformEnglish,
+  198: professionalDutyEnglish,
   197: rememberChoiEnglish,
   195: seedThoughtCitizensReturnEnglish,
   194: citizensReclaimFreedomRestaurantEnglish,

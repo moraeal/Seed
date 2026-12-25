@@ -36,7 +36,7 @@ const homeTopicGroups: Record<string, string[]> = {
     "/columns/nameless-citizens-democracy-2026",
   ],
   "social-economy-framework-law": ["/monitoring/social-economy-framework-law-tracker", "/briefings/social-solidarity-economy-law-conservative-silence"],
-  "public-service-devotion-conviction": ["/columns/emergency-room-warrant-defensive-medicine-2026", "/columns/politics-abandon-devotion-conviction-2026", "/columns/politics-cruel-to-devoted-public-servants-2026"],
+  "public-service-devotion-conviction": ["/columns/democracy-and-professional-duty-2026", "/columns/emergency-room-warrant-defensive-medicine-2026", "/columns/politics-abandon-devotion-conviction-2026", "/columns/politics-cruel-to-devoted-public-servants-2026"],
   "atr-legislative-accountability": ["/columns/atr-taxpayer-movement-06-legislative-vote-accountability"],
   "moon-alliance-curse-2026": ["/columns/moon-chung-in-dangerous-alliance-security-view-2026"],
   "china-industry-series-2026": ["/columns/merkel-china-industrial-dependence-2026", "/columns/china-korea-industry-beyond-pro-anti-slogans-2026", "/columns/china-business-freedom-industrial-security-limited-state-2026"],

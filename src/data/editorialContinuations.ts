@@ -867,6 +867,10 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
     "listLabel": "All columns"
   }
 },
+  "column:democracy-and-professional-duty-2026": {
+    "ko": { "href": "/columns/politics-abandon-devotion-conviction-2026", "title": "헌신과 소신을 버리라는 정치, 정말 나라 망하게 할 셈인가", "relationship": "전문가의 소신과 시민의 안전", "reason": "누군가를 돕기 위해 나섰던 사람들이 다음번엔 망설이게 되는 이유를 앞선 칼럼에서 짚었습니다.", "listHref": "/columns", "listLabel": "칼럼 전체 보기" },
+    "en": { "href": "/columns/politics-abandon-devotion-conviction-2026", "title": "Politics That Tells People to Abandon Dedication and Conviction—Does It Mean to Ruin the Country?", "relationship": "Professional judgment and public safety", "reason": "Why might people who stepped up to help someone hesitate the next time they are needed?", "listHref": "/columns", "listLabel": "All columns" }
+  },
   "column:remembering-choi-un-ho": {
     "ko": { "href": "/columns/democracy-belongs-to-citizens-2026", "title": "민주주의는 그런 것이 아니다!", "relationship": "시민과 헌정질서", "reason": "권력을 쥔 정당이 바뀌어도 시민이 지켜야 할 민주주의의 원칙을 짚어봅니다.", "listHref": "/columns", "listLabel": "칼럼 전체 보기" },
     "en": { "href": "/columns/democracy-belongs-to-citizens-2026", "title": "This Is Not Democracy!", "relationship": "Citizens and the Constitution", "reason": "What principles should citizens defend even as political power changes hands?", "listHref": "/columns", "listLabel": "All columns" }

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="en" width="1000" height="654" viewBox="0 0 1000 654" role="img" aria-labelledby="heading desc">
+<title id="heading">Police reports of alleged distortion of the law</title>
+<desc id="desc">From March 12 through October 12, 2026, of 1,162 cases, 885 were closed or otherwise disposed of, 34 transferred and 243 under investigation. None had been referred to prosecutors.</desc>
+<rect width="1000" height="654" fill="#f8f7f2"/>
+<rect width="1000" height="9" fill="#18564e"/>
+<g font-family="'Noto Sans KR','Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif" fill="#162f38">
+<text x="55" y="80" font-size="41" font-weight="750">Alleged distortion of the law</text>
+<text x="55" y="132" font-size="32" fill="#536465">March 12 – October 12, 2026</text>
+<line x1="55" x2="945" y1="158" y2="158" stroke="#c8d1cf" stroke-width="2"/>
+<text x="55" y="213" font-size="34" font-weight="650">Cases reported</text>
+<text x="524" y="213" font-size="34" font-weight="650">Referred to prosecutors</text>
+<text x="51" y="307" font-size="92" font-weight="800" fill="#114e47">1,162</text>
+<text x="519" y="307" font-size="92" font-weight="800" fill="#a73629">0</text>
+<rect x="55.00" y="349" width="677.84" height="51" fill="#17615c"/>
+<rect x="732.84" y="349" width="26.04" height="51" fill="#c08938"/>
+<rect x="758.88" y="349" width="186.12" height="51" fill="#334c72"/>
+<rect x="55" y="437" width="28" height="28" fill="#17615c"/><text x="105" y="464" font-size="35" font-weight="540">Closed or otherwise disposed of</text><text x="945" y="464" text-anchor="end" font-size="37" font-weight="700">885</text>
+<rect x="55" y="498" width="28" height="28" fill="#c08938"/><text x="105" y="525" font-size="35" font-weight="540">Transferred</text><text x="945" y="525" text-anchor="end" font-size="37" font-weight="700">34</text>
+<rect x="55" y="559" width="28" height="28" fill="#334c72"/><text x="105" y="586" font-size="35" font-weight="540">Under investigation</text><text x="945" y="586" text-anchor="end" font-size="37" font-weight="700">243</text>
+</g></svg>
