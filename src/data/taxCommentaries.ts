@@ -1,3 +1,4 @@
+import { fuelPriceCapCompensation2026 } from "./fuelPriceCapCompensation2026";
 import { noMoreTaxWallet2026 } from "./noMoreTaxWallet2026";
 import { localSubsidyRecovery2026 } from "./localSubsidyRecovery2026";
 import { cardCreditDecember } from "./cardCreditDecember";
@@ -66,6 +67,7 @@ export type TaxCommentary = {
 };
 
 export const taxCommentaries: TaxCommentary[] = [
+  fuelPriceCapCompensation2026,
   noMoreTaxWallet2026,
   localSubsidyRecovery2026,
   cardCreditDecember,
