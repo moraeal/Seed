@@ -867,6 +867,24 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
     "listLabel": "All columns"
   }
 },
+  "column:military-morale-and-command-responsibility-2026": {
+    "ko": {
+      "href": "/columns/military-academy-political-control-2026",
+      "title": "군의 뿌리까지 정권의 손에 넣으려는가",
+      "relationship": "군의 전문성과 정치적 중립",
+      "reason": "사관학교 통합과 총장 인사가 장교 교육에 어떤 영향을 미칠지 짚었다.",
+      "listHref": "/columns",
+      "listLabel": "칼럼 전체 보기"
+    },
+    "en": {
+      "href": "/columns/military-academy-political-control-2026",
+      "title": "Will Those in Power Seize the Military at Its Roots?",
+      "relationship": "Military professionalism and political neutrality",
+      "reason": "How might academy integration and the choice of superintendents affect the education of future officers?",
+      "listHref": "/columns",
+      "listLabel": "All columns"
+    }
+  },
   "column:democracy-and-professional-duty-2026": {
     "ko": { "href": "/columns/politics-abandon-devotion-conviction-2026", "title": "헌신과 소신을 버리라는 정치, 정말 나라 망하게 할 셈인가", "relationship": "전문가의 소신과 시민의 안전", "reason": "누군가를 돕기 위해 나섰던 사람들이 다음번엔 망설이게 되는 이유를 앞선 칼럼에서 짚었습니다.", "listHref": "/columns", "listLabel": "칼럼 전체 보기" },
     "en": { "href": "/columns/politics-abandon-devotion-conviction-2026", "title": "Politics That Tells People to Abandon Dedication and Conviction—Does It Mean to Ruin the Country?", "relationship": "Professional judgment and public safety", "reason": "Why might people who stepped up to help someone hesitate the next time they are needed?", "listHref": "/columns", "listLabel": "All columns" }
