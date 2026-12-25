@@ -1,4 +1,4 @@
-import type { LocalizedText, PublicInterestWatchCase } from "./publicInterestWatch";
+import type { LocalizedText, PublicInterestWatchCase, WatchTimelineEntry } from "./publicInterestWatch";
 import { lhReformColumn } from "./columns/lhReformColumn";
 import { issue13 as lhReformEnglish } from "./contentTranslations/columns/issue13";
 
@@ -12,6 +12,7 @@ export type ReformMediaArticle = {
   publishedAt: string;
   thumbnailSrc: string;
   thumbnailAlt: LocalizedText;
+  isChart?: boolean;
 };
 
 export type PublicInstitutionReformTask = {
@@ -31,6 +32,7 @@ export type PublicInstitutionReformTask = {
   costStatus: LocalizedText;
   updatedAt: string;
   media: ReformMediaArticle;
+  updates?: WatchTimelineEntry[];
 };
 
 export const reformLensLabels: Record<ReformLens | "all", LocalizedText> = {
@@ -48,6 +50,73 @@ export const reformStageLabels: Record<ReformStage, LocalizedText> = {
   implementation: { ko: "시행 준비", en: "Implementation" },
   verified: { ko: "결과 검증", en: "Outcome verification" },
 };
+
+const lhSeptemberReport: ReformMediaArticle = {
+  outlet: { ko: "연합인포맥스", en: "Yonhap Infomax" },
+  title: { ko: "LH 노조 ‘174조 부채, 정책성…분리 아닌 재정 지원이 해법’", en: "LH union calls KRW 174 trillion debt policy-driven and opposes split" },
+  url: "https://news.einfomax.co.kr/news/articleView.html?idxno=4435437",
+  publishedAt: "2026-09-17",
+  thumbnailSrc: "images/monitoring/public-institution-reform/lh-split-infomax-20260917.jpg",
+  thumbnailAlt: { ko: "LH 분리 방침에 반대하는 공공부문 노동조합 기자회견", en: "Public-sector union press conference opposing the LH split" },
+};
+
+const lhDecemberReport: ReformMediaArticle = {
+  outlet: { ko: "한국경제", en: "The Korea Economic Daily" },
+  title: { ko: "쪼개지는 LH…200조 부채 배분·주택공급 재원이 난제", en: "Proposed LH split raises questions over liabilities and housing finance" },
+  url: "https://www.hankyung.com/article/2026122523611",
+  publishedAt: "2026-12-25",
+  isChart: true,
+  thumbnailSrc: "https://img.hankyung.com/photo/202612/AA.46849436.1.jpg",
+  thumbnailAlt: { ko: "한국경제가 정리한 LH 분리 구상과 부채·착공 물량 전망", en: "The Korea Economic Daily’s chart of the proposed LH split, projected liabilities and planned housing starts" },
+};
+
+const lhBudgetReport = "https://nabo.go.kr/board/file/down.do?fid=33319627#page=167";
+const lhResearchList = "https://www.nars.go.kr/report/list.do?cmsCode=CM0043";
+const lhBriefing = "https://www.mt.co.kr/estate/2026/12/14/2026121414042445106";
+
+const lhUpdates: WatchTimelineEntry[] = [
+  {
+    date: "2026-12-25",
+    title: { ko: "LH 분리 세부안, 2027년 초 발표 전망", en: "Land ministry expected to outline the split in early 2027" },
+    change: { ko: "두 공사가 나눠 맡을 부채와 새집을 지을 자금이 쟁점으로 떠올랐습니다.", en: "Financing new construction and dividing existing liabilities are central to the proposal." },
+    description: {
+      ko: "한국경제는 국토교통부가 2027년 초 분리 계획을 내놓을 예정이라고 보도했습니다. 임대주택 출자금이 자산공사로 넘어가면 개발공사가 채권을 발행해 조달할 수 있는 돈이 줄어들 수 있습니다. 두 공사의 부채 분담액은 아직 정해지지 않았습니다.",
+      en: "The Korea Economic Daily reported that the land ministry expects to issue its plan in early 2027. Transferring rental housing capital to the asset manager could limit how much the developer can borrow by issuing bonds. How much each company would owe remains open.",
+    },
+    status: "new",
+    sources: [{ ...lhDecemberReport, publisher: lhDecemberReport.outlet, kind: "article" }],
+  },
+  {
+    date: "2026-12-22",
+    title: { ko: "국회입법조사처, 공급 책임과 재원부터 정할 것을 제안", en: "Assembly researchers call for a financing plan and clear responsibilities" },
+    description: {
+      ko: "국회입법조사처는 주택을 짓는 곳과 관리하는 곳이 달라지면 인수 시점과 하자보수 책임을 두고 이견이 생길 수 있다고 짚었습니다. 개발이익이 줄어도 임대주택을 관리할 재원을 마련하자고 제안했습니다.[11]",
+      en: "The National Assembly Research Service warned of possible disputes over handover dates and repairs if different firms build and manage rental homes. It recommended securing money for upkeep even when development profits fall.[11]",
+    },
+    status: "confirmed",
+    sources: [{ kind: "document", publisher: { ko: "국회입법조사처", en: "National Assembly Research Service" }, title: { ko: "NARS 현안분석 제452호 · LH 개혁의 쟁점과 과제", en: "NARS Current Issues Analysis No. 452 on LH reform" }, url: lhResearchList, publishedAt: "2026-12-22" }],
+  },
+  {
+    date: "2026-12-14",
+    title: { ko: "LH 사장, 연내에는 기본 원칙만 나올 것으로 예상", en: "LH president expects only broad principles by year-end" },
+    description: {
+      ko: "이성훈 LH 사장은 기자간담회에서 국토부가 여러 분리 방안의 장단점을 검토하고 있다고 설명했습니다. 구체안 발표가 임박한 상황은 아니어서 당장 공급에 차질이 생기지는 않을 것으로 봤습니다.",
+      en: "LH President Lee Seong-hoon told reporters that the ministry was weighing several models. With no detailed plan imminent, he expected no immediate disruption to housing supply.",
+    },
+    status: "response",
+    sources: [{ kind: "article", publisher: { ko: "머니투데이", en: "MoneyToday" }, title: { ko: "이성훈 “LH 분사안 연내 어렵다…검토 아직 부족”", en: "LH chief says plans are unlikely to be finalized this year" }, url: lhBriefing, publishedAt: "2026-12-14" }],
+  },
+  {
+    date: "2026-09-17",
+    title: { ko: "LH 노조, 공공임대 공급에 따른 재정 지원 요구", en: "LH union calls for public funding for rental housing" },
+    description: {
+      ko: "LH 노조는 당시 약 174조 원으로 거론된 부채를 정부의 주택 공급 정책을 수행하며 쌓인 빚으로 보고 재정 지원을 요구했습니다. 분리 원칙은 발표됐지만 두 법인의 정확한 명칭, 자금이전 구조, 부채와 임대주택 자산 배분은 확정되지 않았습니다.",
+      en: "The union attributed the roughly 174 trillion won in liabilities cited at the time to government housing mandates and called for fiscal support. The split principle was public, but final names, transfer rules and the allocation of liabilities and rental assets remained open.",
+    },
+    status: "response",
+    sources: [{ ...lhSeptemberReport, publisher: lhSeptemberReport.outlet, kind: "article" }],
+  },
+];
 
 export const publicInstitutionReformTasks: PublicInstitutionReformTask[] = [
   {
@@ -131,41 +200,35 @@ export const publicInstitutionReformTasks: PublicInstitutionReformTask[] = [
   },
   {
     id: "lh-split",
-    title: { ko: "LH를 개발·건설과 주거복지·자산관리로 분리", en: "Splitting LH between development and housing-welfare functions" },
-    shortTitle: { ko: "LH 기능 분리", en: "LH functional split" },
+    title: { ko: "LH를 둘로 나누면, 임대주택 적자는 누가 메우나", en: "If LH splits in two, who covers the losses on rental homes?" },
+    shortTitle: { ko: "LH 분리와 주택 공급 재원", en: "Financing housing after an LH split" },
     reformType: { ko: "1개 공사 → 2개 공사 구상", en: "One corporation → proposed two" },
     stage: "follow-up",
     lenses: ["tax", "housing", "region-jobs"],
     institutions: { ko: "한국토지주택공사(LH)", en: "Korea Land and Housing Corporation (LH)" },
-    plannedStructure: { ko: "개발·건설 법인과 주거복지·자산관리 법인", en: "A development-construction company and a housing-welfare asset manager" },
+    plannedStructure: { ko: "주택도시개발공사와 주택도시자산공사(각각 가칭)", en: "A housing developer and an asset manager, both provisionally named" },
     governmentPromise: {
-      ko: "개발 실행력과 주거복지 운영을 분리해 주택 공급 속도와 책임성을 높이겠다는 구상입니다.",
-      en: "The government says separating development from welfare management will accelerate housing supply and clarify responsibility.",
+      ko: "한 공사는 택지를 개발하고 집을 짓고, 다른 공사는 임대주택을 관리하고 토지를 비축합니다. 정부는 이렇게 나누면 집을 더 빨리 공급하고 주거복지 서비스도 개선할 수 있다고 봅니다.",
+      en: "One company would develop land and build homes. The other would manage rental homes and hold land in reserve. The government expects this division to speed up construction and improve services for tenants.",
     },
     confirmed: {
-      ko: "분리 원칙은 발표됐지만 두 법인의 정확한 명칭, 자금이전 구조, 부채와 임대주택 자산 배분은 확정되지 않았습니다.",
-      en: "The split principle is public, but the final entities, cash-transfer mechanism, debt allocation and rental-housing assets remain unsettled.",
+      ko: "정부는 개발이익 일부를 주택도시기금에 따로 쌓아 임대주택 사업에 쓰는 방안을 제시했습니다. 12월 25일 한국경제는 국토부가 2027년 초 세부안을 발표할 예정이라고 전했습니다. 부채를 어떻게 나눌지는 아직 정해지지 않았습니다.",
+      en: "The government has proposed earmarking a share of development profits for rental housing through the Housing and Urban Fund. On December 25, The Korea Economic Daily reported that details were expected in early 2027. The allocation of liabilities remains open.",
     },
     unresolved: [
-      { ko: "약 174조 원으로 거론되는 부채의 귀속 기준", en: "Criteria for allocating debt reported at about KRW 174 trillion" },
-      { ko: "개발이익을 주거복지 재원으로 이전하는 방식", en: "How development gains will finance housing welfare" },
-      { ko: "분리가 실제 착공·입주 속도를 높이는지", en: "Whether the split actually accelerates construction and occupancy" },
+      { ko: "두 공사가 각각 떠안을 차입금과 돌려줘야 할 임대보증금", en: "How much each company would owe lenders and tenants with refundable deposits" },
+      { ko: "개발이익이 모자랄 때 임대주택 수선비와 운영비를 댈 곳", en: "Who would pay for repairs and operations if development profits fall short" },
+      { ko: "지구별 착공·입주 일정과 지연 시 책임질 기관", en: "Construction and move-in dates by district, and who would answer for delays" },
     ],
     citizenImpact: {
-      ko: "분할 뒤에도 개발이익과 주거복지 비용은 연결됩니다. 시민에게 중요한 것은 법인 수가 아니라 부채와 공급 지연의 책임이 더 선명해지는가입니다.",
-      en: "Development income and welfare costs remain connected after a split. The public test is whether responsibility for debt and delayed supply becomes clearer, not the number of corporate boxes.",
+      ko: "살던 집의 전세 계약이 끝나는 날에 맞춰 공공주택에 들어가려는 가족에게는 한 달도 긴 시간입니다. 집을 짓는 공사와 넘겨받을 공사가 하자보수 책임을 놓고 다투면 그동안 이 가족은 어디서 살아야 합니까?",
+      en: "A month matters to a family whose lease ends on the day it expects to move into public housing. If the builder and the future landlord disagree over repairs and delay the handover, where will the family live in the meantime?",
     },
     lawStatus: { ko: "LH법 등 제도 정비 필요", en: "The LH Act and related rules require revision" },
-    costStatus: { ko: "분할·전산·자산이전 비용 미공개", en: "Split, systems and asset-transfer costs not disclosed" },
-    updatedAt: "2026-09-17",
-    media: {
-      outlet: { ko: "연합인포맥스", en: "Yonhap Infomax" },
-      title: { ko: "LH 노조 ‘174조 부채, 정책성…분리 아닌 재정 지원이 해법’", en: "LH union calls KRW 174 trillion debt policy-driven and opposes split" },
-      url: "https://news.einfomax.co.kr/news/articleView.html?idxno=4435437",
-      publishedAt: "2026-09-17",
-      thumbnailSrc: "images/monitoring/public-institution-reform/lh-split-infomax-20260917.jpg",
-      thumbnailAlt: { ko: "LH 분리 방침에 반대하는 공공부문 노동조합 기자회견", en: "Public-sector union press conference opposing the LH split" },
-    },
+    costStatus: { ko: "부채 배분·손실 보전액 미정", en: "Liability shares and loss coverage pending" },
+    updatedAt: "2026-12-25",
+    media: lhDecemberReport,
+    updates: lhUpdates,
   },
   {
     id: "ports-four",
@@ -295,13 +358,49 @@ export const publicInstitutionReformTracker: PublicInterestWatchCase = {
   eyebrow: { ko: "공공기관 개혁·시민 부담", en: "Public-sector reform · Civic cost" },
   title: { ko: "공공기관 109, 정말 줄어드나", en: "Will Korea's 109-entity public-sector reduction really happen?" },
   summary: {
-    ko: "정부는 공공기관 109개 감축을 내걸었습니다. 씨앗은 기관 숫자보다 통합비용과 부채, 전기·가스요금, 주택 공급, 지역의 결정권이 실제로 어떻게 달라지는지 추적합니다.",
-    en: "The government has announced a net reduction of 109 public entities. SEED tracks what happens to merger costs, debt, utility bills, housing supply and regional authority—not just the headline count.",
+    ko: "공공기관을 109개 줄이겠다는 정부가 발전 5사는 하나로 합치고 LH는 둘로 나누겠다고 했습니다. 코레일 자회사 5곳은 이미 3곳으로 합쳤습니다. LH가 나뉘면 누가 임대주택 적자를 메우고, 무슨 돈으로 약속한 집을 제때 지을까요?",
+    en: "South Korea plans to cut the number of public institutions by 109, merging five power producers and splitting its public housing corporation, LH, in two. Korail has already consolidated five subsidiaries into three. Who would cover rental losses and finance new homes on schedule after an LH split?",
   },
-  status: { ko: "한국발전 로드맵·자회사 통합 후속 추적", en: "Power-merger roadmap · Subsidiary follow-up under watch" },
+  status: { ko: "LH 분리안 · 부채와 공급 재원 추적", en: "Proposed LH split · Housing finance" },
   publishedAt: "2026-09-21",
-  updatedAt: "2026-09-30",
+  updatedAt: "2026-12-26",
+  narrativeOverview: {
+    title: { ko: "공공기관 개편의 흐름", en: "How the reform has unfolded" },
+    sections: [
+      {
+        heading: { ko: "109개 감축, 어디까지 왔나", en: "How far has Korea got towards its target of 109 fewer institutions?" },
+        paragraphs: [
+          {
+            ko: "9월 3일 정부가 발표한 109개는 앞으로 줄이겠다는 목표입니다. 정부는 발전 5사를 하나로, 항만공사 4곳을 하나로 합치고 석유공사와 가스공사도 통합하겠다고 했습니다. 공공기관의 지방 이전도 함께 추진합니다.[3][5]",
+            en: "On September 3, the government set a target of 109 fewer public institutions once reform is complete. It proposed separate mergers for five power producers, four port authorities and two oil and gas companies to reduce duplication. It also plans to move more agencies out of the capital region.[3][5]",
+          },
+          {
+            ko: "발전 5사는 2027년 10월 통합법인 출범을 목표로 잡았습니다. 코레일은 9월 23일 자회사 5곳을 3곳으로 합쳐 운영을 시작했습니다. 운영비는 얼마나 줄었을까요? 기차를 타는 시민은 무엇이 더 편해졌을까요?[1][2]",
+            en: "The five power producers are targeting October 2027 for the launch of a single company. Korail began operating three subsidiaries in place of five on September 23. A target date and a completed merger mark different stages. Neither tells passengers how much was saved or how service improved.[1][2]",
+          },
+        ],
+      },
+      {
+        heading: { ko: "17년 전에는 왜 LH로 합쳤을까요?", en: "Why were the land and housing agencies merged 17 years ago?" },
+        paragraphs: [
+          {
+            ko: "2009년 10월 한국토지공사와 대한주택공사를 합친 이유 중 하나는 택지를 팔아 번 돈으로 임대주택 적자를 메우자는 것이었습니다. 2021년 직원들의 신도시 땅 투기 사태로 분리 논의가 본격화됐고, 2026년 9월 정부는 주택 공급을 앞당기겠다며 개발과 주거복지를 나누는 안을 내놨습니다.[6][7]",
+            en: "One reason Korea merged its land and housing agencies in October 2009 was to use land-sale proceeds to cover losses on rental housing. A land speculation scandal involving LH employees revived calls for a split in 2021. In September 2026 the government proposed separating development from housing welfare to speed up supply.[6][7]",
+          },
+          {
+            ko: "앞으로는 개발공사가 벌어들인 이익의 일부를 주택도시기금을 거쳐 자산공사에 보내겠다는 구상입니다. 그런데 LH가 택지를 팔 때보다 직접 집까지 지어 분양할 때 돈을 회수하는 데 더 오래 걸립니다. 그사이 다음 지구의 토지 보상비와 공사비는 어디서 마련할까요?[6][7]",
+            en: "Under the proposal, some development profits would flow to the asset manager through the Housing and Urban Fund. But when LH builds and sells the homes itself, it waits longer to recover its investment than when it sells a site. In the meantime, how will it pay landowners and start work in the next district?[6][7]",
+          },
+          {
+            ko: "2025년 말 LH 부채는 173조 7천억 원이었습니다. 정부의 중장기 재무관리계획은 2026년 197조 5천억 원, 2030년 372조 8천억 원으로 전망했습니다. 두 전망치의 차이인 175조 3천억 원은 LH 전체의 예상 부채 증가분입니다. 조직을 나누는 데 드는 비용은 따로 계산해야 합니다.[7][8]",
+            en: "LH reported 173.7 trillion won in liabilities at the end of 2025. The government projects 197.5 trillion won for 2026 and 372.8 trillion won for 2030. The difference of 175.3 trillion won is the projected increase across LH. The cost of splitting the company requires a separate estimate.[7][8]",
+          },
+        ],
+      },
+    ],
+  },
   keyChanges: [
+    ...lhUpdates.filter(({ date }) => date > "2026-09-23").map(({ date, description }) => ({ date, text: description })),
     {
       date: "2026-09-23",
       text: {
@@ -317,14 +416,15 @@ export const publicInstitutionReformTracker: PublicInterestWatchCase = {
       },
     },
   ],
-  timeline: [
+  timeline: ([
+    ...lhUpdates,
     {
-      date: "2026-09-03",
-      title: { ko: "정부, 공공기관 109개 순감축 방침 발표", en: "Government announces a target to reduce public entities by 109" },
-      description: { ko: "제11차 공공기관운영위원회에서 기능개혁 추진방안을 의결했습니다. 전략적 구조개혁 15개, 유사·중복기능 통합 11개, 자회사·소규모기관 통합 83개를 합쳐 109개 순감축을 목표로 제시했습니다. 발표한 목표와 실제 감축을 구분합니다.", en: "The Public Institution Management Committee approved a restructuring plan targeting 109 net entity reductions: 15 through strategic reform, 11 through consolidation of overlapping functions and 83 through subsidiary and small-entity consolidation. This was a target, not a completed result." },
-      change: { ko: "109개 순감축 목표의 구조와 대상 공개", en: "Details of the 109-entity reduction target announced" },
+      date: "2026-09-23",
+      title: { ko: "코레일 자회사 5곳, 3개 전문회사로 통합 운영", en: "Five Korail subsidiaries begin operating as three specialist firms" },
+      description: { ko: "정부는 코레일 자회사 5곳의 3개 전문회사 통합 운영 개시를 발표했습니다. 고객서비스·유통물류·유지관리로 기능을 재편한 사실은 확인됐지만 실제 통합비용과 절감액, 서비스 개선 효과까지 확정된 것은 아닙니다.", en: "The government said five Korail subsidiaries began operating as three specialist companies covering customer services, retail-logistics and maintenance. Their reorganization is confirmed, but verified cost savings and service improvements are not yet established." },
+      change: { ko: "전체 개혁안 중 철도 자회사 통합 단계 일부 시행", en: "A rail-subsidiary component moves from planning to operation" },
       status: "confirmed",
-      sources: [{ publisher: { ko: "대한민국 정책브리핑", en: "Government policy portal" }, title: { ko: "공공기관 기능개혁 추진방안", en: "Public institution functional restructuring plan" }, url: "https://www.korea.kr/news/policyNewsView.do?newsId=148971154", publishedAt: "2026-09-03", kind: "document" }],
+      sources: [{ publisher: { ko: "대한민국 정책브리핑", en: "Government policy portal" }, title: { ko: "코레일 자회사 통합 완료 보도자료", en: "Korail subsidiary consolidation completed" }, url: "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156783024", publishedAt: "2026-09-23", kind: "document" }],
     },
     {
       date: "2026-09-04",
@@ -335,17 +435,17 @@ export const publicInstitutionReformTracker: PublicInterestWatchCase = {
       sources: [{ publisher: { ko: "대한민국 정책브리핑", en: "Government policy portal" }, title: { ko: "발전공기업 5사 통합 로드맵", en: "Roadmap for merging five public power generators" }, url: "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156780268", publishedAt: "2026-09-04", kind: "document" }],
     },
     {
-      date: "2026-09-23",
-      title: { ko: "코레일 자회사 5곳, 3개 전문회사로 통합 운영", en: "Five Korail subsidiaries begin operating as three specialist firms" },
-      description: { ko: "정부는 코레일 자회사 5곳의 3개 전문회사 통합 운영 개시를 발표했습니다. 고객서비스·유통물류·유지관리로 기능을 재편한 사실은 확인됐지만 실제 통합비용과 절감액, 서비스 개선 효과까지 확정된 것은 아닙니다.", en: "The government said five Korail subsidiaries began operating as three specialist companies covering customer services, retail-logistics and maintenance. Their reorganization is confirmed, but verified cost savings and service improvements are not yet established." },
-      change: { ko: "전체 개혁안 중 철도 자회사 통합 단계 일부 시행", en: "A rail-subsidiary component moves from planning to operation" },
+      date: "2026-09-03",
+      title: { ko: "정부, 공공기관 109개 순감축 방침 발표", en: "Government announces a target to reduce public entities by 109" },
+      description: { ko: "제11차 공공기관운영위원회에서 기능개혁 추진방안을 의결했습니다. 전략적 구조개혁 15개, 유사·중복기능 통합 11개, 자회사·소규모기관 통합 83개를 합쳐 109개 순감축을 목표로 제시했습니다. 발표한 목표와 실제 감축을 구분합니다.", en: "The Public Institution Management Committee approved a restructuring plan targeting 109 net entity reductions: 15 through strategic reform, 11 through consolidation of overlapping functions and 83 through subsidiary and small-entity consolidation. This was a target, not a completed result." },
+      change: { ko: "109개 순감축 목표의 구조와 대상 공개", en: "Details of the 109-entity reduction target announced" },
       status: "confirmed",
-      sources: [{ publisher: { ko: "대한민국 정책브리핑", en: "Government policy portal" }, title: { ko: "코레일 자회사 통합 완료 보도자료", en: "Korail subsidiary consolidation completed" }, url: "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156783024", publishedAt: "2026-09-23", kind: "document" }],
+      sources: [{ publisher: { ko: "대한민국 정책브리핑", en: "Government policy portal" }, title: { ko: "공공기관 기능개혁 추진방안", en: "Public institution functional restructuring plan" }, url: "https://www.korea.kr/news/policyNewsView.do?newsId=148971154", publishedAt: "2026-09-03", kind: "document" }],
     },
-  ],
+  ] satisfies WatchTimelineEntry[]).sort((a, b) => b.date.localeCompare(a.date)),
   sourceBasis: {
-    ko: "2026년 9월 3일 제11차 공공기관운영위원회에서 의결된 정부 합동 기능개혁 방안, 9월 4일 발전공기업 통합 로드맵과 각 부처 후속 발표를 기준으로 언론 원문에서 시민 생활에 미칠 쟁점을 교차 확인했습니다. 109는 단순 대상기관 수가 아니라 정부가 제시한 순감축 목표입니다.",
-    en: "This tracker starts from the government-wide reform plan approved by the 11th Public Institution Management Committee on September 3, 2026, the power-generator merger roadmap released on September 4, and subsequent ministry announcements, then cross-checks original media reporting. The figure 109 is a net reduction target, not a simple count of affected institutions.",
+    ko: "LH의 2025년 말 부채는 결산 기준이며, 2026년과 2030년 수치는 정부 계획에 담긴 전망입니다. 2026년 9월 3일 제11차 공공기관운영위원회에서 의결된 정부 합동 기능개혁 방안, 9월 4일 발전공기업 통합 로드맵과 각 부처 후속 발표를 기준으로 언론 원문에서 시민 생활에 미칠 쟁점을 교차 확인했습니다. 109는 단순 대상기관 수가 아니라 정부가 제시한 순감축 목표입니다.",
+    en: "LH’s 2025 liabilities are year-end results. The figures for 2026 and 2030 are government projections. This tracker starts from the government-wide reform plan approved by the 11th Public Institution Management Committee on September 3, 2026, the power-generator merger roadmap released on September 4, and subsequent ministry announcements, then cross-checks original media reporting. The figure 109 is a net reduction target, not a simple count of affected institutions.",
   },
   heroImage: {
     src: "images/monitoring/public-institution-reform/public-institution-reform-109-hero.webp",
@@ -354,6 +454,7 @@ export const publicInstitutionReformTracker: PublicInterestWatchCase = {
     credit: { ko: "AI 이미지", en: "AI-generated image by SEED VOICE" },
   },
   confirmedFacts: [
+    { ko: "2026~2030년 LH의 수도권 건설형 공공주택 착공 목표는 49만 7천 가구입니다. 착공 이후 실제 입주까지 걸리는 시간도 함께 살핍니다.", en: "LH aims to start construction on 497,000 public homes in the capital region over 2026–2030. We will also track how long it takes for residents to move in." },
     { ko: "코레일 자회사 5곳은 2026년 9월 23일부터 고객서비스·유통물류·유지관리 3개 전문회사 체제로 운영을 시작했습니다.", en: "Five Korail subsidiaries began operating as three specialist companies for customer service, retail-logistics and maintenance on September 23, 2026." },
     { ko: "발전 5사 통합법인은 정부 직접출자 회사가 아니라 한전 100% 자회사로 계획됐으며, 정부의 공식 출범 목표일은 2027년 10월 1일입니다.", en: "The planned five-generator merger entity is a wholly owned KEPCO subsidiary rather than a directly state-owned company, with an official target launch date of October 1, 2027." },
     { ko: "정부가 제시한 감축 목표는 전략적 구조개혁 15개, 유사·중복기능 일원화 11개, 자회사·소규모기관 통합 83개로 합계 109개입니다.", en: "The reduction target consists of 15 entities under strategic restructuring, 11 under overlapping-function consolidation and 83 subsidiaries or small bodies." },
@@ -361,6 +462,7 @@ export const publicInstitutionReformTracker: PublicInterestWatchCase = {
     { ko: "핵심 통합·분리 과제의 법률 개정, 자산·부채 승계, 통합비용은 대부분 후속 결정이 필요합니다.", en: "Most major tasks still require legislation and decisions on assets, debt and implementation costs." },
   ],
   questions: [
+    { ko: "LH가 맡은 지구마다 처음 약속한 입주일과 실제 입주일은 얼마나 차이가 나는가", en: "How far apart are the original and actual move-in dates in each LH district?" },
     { ko: "통합과 분할에 드는 총비용은 얼마이며 정부가 말한 절감액보다 작은가", en: "Will total restructuring cost be lower than the savings claimed by government?" },
     { ko: "전기·가스·철도·항만 요금과 주택 공급이 실제로 개선되는가", en: "Will electricity, gas, rail, port charges and housing supply actually improve?" },
     { ko: "기관이 줄어든 뒤 자회사·기금·민간위탁으로 기능과 인력이 다시 늘어나지 않는가", en: "Will functions and staffing reappear through subsidiaries, funds or outsourcing after the headline reduction?" },
@@ -371,8 +473,8 @@ export const publicInstitutionReformTracker: PublicInterestWatchCase = {
     { ko: "공공요금·주택 공급·지역 일자리처럼 시민이 체감할 결과를 개편 전후 같은 기준으로 공개합니다.", en: "Report pre- and post-reform outcomes using consistent measures for tariffs, housing and regional jobs." },
   ],
   nextCheck: {
-    ko: "발전공기업 통합준비위원회 구성과 특별법 제출, 코레일 통합비용·절감액과 10대 서비스의 실제 이행, 정부의 세부 기관 명단, 핵심 5개 과제의 통합·분할 비용 공개 여부를 확인합니다.",
-    en: "Next checks: formation of the power-generator merger committee and filing of the special law; Korail merger costs, savings and delivery of the ten service measures; the detailed institution list; and cost disclosure for the five priority reforms.",
+    ko: "LH 분리 세부안이 나오면 두 공사의 부채와 임대보증금, 해마다 임대주택에 지원할 금액을 먼저 살핍니다. 수도권 건설형 공공주택 49만 7천 가구 착공 목표(2026~2030년)는 지구별 착공 실적과 입주일로 확인합니다.[11] 발전공기업 통합준비위원회 구성과 특별법 제출, 코레일 통합비용·절감액과 10대 서비스의 실제 이행, 정부의 세부 기관 명단, 핵심 5개 과제의 통합·분할 비용 공개 여부를 확인합니다.",
+    en: "When LH’s plan is released, we will check how the companies would divide liabilities, including refundable deposits, and the annual funding for rental housing. We will compare LH’s 2026–2030 target of 497,000 public housing starts in the capital region with district-level starts and move-in dates.[11] We will also track formation of the power-generator merger committee and filing of the special law; Korail merger costs, savings and delivery of the ten service measures; the detailed institution list; and cost disclosure for the five priority reforms.",
   },
   sources: [
     {
@@ -394,6 +496,34 @@ export const publicInstitutionReformTracker: PublicInterestWatchCase = {
     {
       label: { ko: "행정안전부 — 행정·공공기관 이전 및 기능개혁 기자회견 (2026.09.04)", en: "Interior ministry briefing on relocation and reform (Sep. 4, 2026)" },
       url: "https://www.mois.go.kr/video/bbs/type019/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000255&nttId=129276&searchCode1=A04",
+    },
+    {
+      label: { ko: "한국경제 · 쪼개지는 LH…200조 부채 배분·주택공급 재원이 난제 (2026.12.25, 12.26 수정)", en: "The Korea Economic Daily · Financing housing and allocating debt after an LH split (Dec. 25, 2026, updated Dec. 26)" },
+      url: lhDecemberReport.url,
+    },
+    {
+      label: { ko: "연합뉴스 · LH 두 공사 분리안과 주택도시기금 운용 구상 (2026.09.03)", en: "Yonhap News Agency · The proposed LH split and the Housing and Urban Fund (Sep. 3, 2026)" },
+      url: "https://www.yna.co.kr/view/AKR20260903091700003",
+    },
+    {
+      label: { ko: "국회예산정책처 · 2027년도 예산안 재정총량 분석, 158쪽 부채 전망표 (2026.10)", en: "National Assembly Budget Office · Fiscal aggregates in the 2027 budget proposal, p. 158, projected liabilities (Oct. 2026)" },
+      url: lhBudgetReport,
+    },
+    {
+      label: { ko: "연합인포맥스 · LH 노조의 재정 지원 요구 (2026.09.17)", en: "Yonhap Infomax · LH union calls for public funding (Sep. 17, 2026)" },
+      url: lhSeptemberReport.url,
+    },
+    {
+      label: { ko: "국회입법조사처 · 「LH 개혁의 쟁점과 과제」, NARS 현안분석 제452호 (2026.12.22, 연구보고서 목록)", en: "National Assembly Research Service · Issues in LH reform, No. 452 (Dec. 22, 2026, reports index)" },
+      url: lhResearchList,
+    },
+    {
+      label: { ko: "뉴스에프엔 · 국회입법조사처 보고서의 공급 목표와 재원 분석 (2026.12.23)", en: "News FN · Housing targets and financing in the Assembly research report (Dec. 23, 2026)" },
+      url: "https://newsfn.co.kr/View.aspx?No=4370872",
+    },
+    {
+      label: { ko: "머니투데이 · 이성훈 LH 사장 기자간담회 (2026.12.14)", en: "MoneyToday · Press briefing by LH President Lee Seong-hoon (Dec. 14, 2026)" },
+      url: lhBriefing,
     },
   ],
   continuationEligible: false,
