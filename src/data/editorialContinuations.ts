@@ -867,6 +867,10 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
     "listLabel": "All columns"
   }
 },
+  "column:clinic-laboratory-fee-reform-2027": {
+    "ko": { "href": "/columns/neighborhood-clinics-patient-care-laboratory-reform-2026", "title": "동네의원을 어렵게 하면서 국민 건강을 지킬 수 있나", "relationship": "동네의료와 시민", "reason": "정부의 최종 시행안에 앞서 동네 진료실의 현장과 의료 접근성을 살펴본 글입니다.", "listHref": "/civic-life", "listLabel": "시민생활 전체 보기" },
+    "en": { "href": "/columns/neighborhood-clinics-patient-care-laboratory-reform-2026", "title": "Can We Protect Public Health While Squeezing Neighborhood Clinics?", "relationship": "Local medicine and citizens", "reason": "Read the earlier column on local clinical practice and access to care before final implementation.", "listHref": "/civic-life", "listLabel": "All Civic Life articles" }
+  },
   "column:seed-thought-14-where-citizens-return": {
     "ko": { "href": "/columns/seed-thought-13-small-questions-civic-action", "title": "생활의 작은 질문이 시민운동이 될 때", "relationship": "씨앗을 만든 생각", "reason": "시민의 생활 속 질문이 어떻게 공동체의 문제로 자라는지 앞선 글에서 살펴봅니다.", "listHref": "/series/seed-thought", "listLabel": "씨앗을 만든 생각 전체 보기" },
     "en": { "href": "/columns/seed-thought-13-small-questions-civic-action", "title": "When Small Questions Become Civic Action", "relationship": "The Ideas Behind SEED VOICE", "reason": "Return to the previous essay on how personal concerns become shared civic questions.", "listHref": "/series/seed-thought", "listLabel": "The Ideas Behind SEED VOICE" }

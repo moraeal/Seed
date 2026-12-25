@@ -151,7 +151,7 @@ export const clinicLaboratoryFeeReformEnglish: ColumnTranslation = {
       "paragraphs": [
         "Imagine a patient returns to a neighborhood gynecology clinic to hear the results of a biopsy. The doctor reads the report and explains what the lesion is and whether treatment at a larger hospital is necessary. The doctor's work continues long after the laboratory has finished its part.",
         "On January 1, the way money moves through this process will change substantially. The separate management fee of 10% of the test fee will disappear. The government says it wants more transparent settlement and better testing quality. How will conditions change in the local consulting room that citizens actually visit?",
-        "On December 19, in [Can We Protect Public Health While Undermining Neighborhood Clinics?](/columns/neighborhood-clinics-patient-care-laboratory-reform-2026/), Seed Voice examined this issue through [Dr. Jeong Seon-hwa’s original account](/original/jeong-seon-hwa-clinic-2026.html). The reform discussed then is now close to taking effect. The Ministry of Health and Welfare amended its notice on December 24 for implementation in the new year. [1] [3] [4] [5]"
+        "On December 19, in [Can We Protect Public Health While Squeezing Neighborhood Clinics?](/columns/neighborhood-clinics-patient-care-laboratory-reform-2026/), Seed Voice examined this issue through [Dr. Jeong Seon-hwa’s original account](/original/jeong-seon-hwa-clinic-2026.html). The reform discussed then is now close to taking effect. The Ministry of Health and Welfare amended its notice on December 24 for implementation in the new year. [1] [3] [4] [5]"
       ]
     },
     {
