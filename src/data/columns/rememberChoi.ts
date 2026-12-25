@@ -19,10 +19,10 @@ export const rememberChoiColumn: SeedColumn = {
     "sourceUrl": ""
   },
   "inlineImage": {
-    "alt": "겨울 저녁 서울 거리를 함께 걷는 대학생들",
+    "alt": "겨울 저녁 남색과 자주색 과잠을 입고 서울 거리를 행진하는 대학생들",
     "caption": "12월 23일 대학생들은 신촌에서 여의도 국회까지 걸었다.",
     "credit": "AI 이미지",
-    "src": "images/columns/remembering-choi-un-ho/body.webp",
+    "src": "images/columns/remembering-choi-un-ho/students-in-varsity-jackets.webp",
     "sourceUrl": ""
   },
   "sections": [
@@ -131,10 +131,10 @@ export const rememberChoiColumn: SeedColumn = {
       "contain": true
     },
     {
-      "alt": "겨울 저녁 서울 거리를 함께 걷는 대학생들",
+      "alt": "겨울 저녁 남색과 자주색 과잠을 입고 서울 거리를 행진하는 대학생들",
       "caption": "12월 23일 대학생들은 신촌에서 여의도 국회까지 걸었다.",
       "credit": "AI 이미지",
-      "src": "images/columns/remembering-choi-un-ho/body.webp",
+      "src": "images/columns/remembering-choi-un-ho/students-in-varsity-jackets.webp",
       "sourceUrl": "",
       "afterSection": 3
     }
@@ -171,10 +171,10 @@ export const rememberChoiEnglish: ColumnTranslation = {
     "credit": "AI image"
   },
   "inlineImage": {
-    "alt": "University students walking together through Seoul on a winter evening",
+    "alt": "University students in navy and burgundy varsity jackets marching through Seoul on a winter evening",
     "caption": "On December 23, students marched from Sinchon to the National Assembly in Yeouido.",
     "credit": "AI image",
-    "src": "images/columns/remembering-choi-un-ho/body.webp"
+    "src": "images/columns/remembering-choi-un-ho/students-in-varsity-jackets.webp"
   },
   "sections": [
     {
@@ -277,10 +277,10 @@ export const rememberChoiEnglish: ColumnTranslation = {
       "credit": "Seed Voice graphic"
     },
     {
-      "alt": "University students walking together through Seoul on a winter evening",
+      "alt": "University students in navy and burgundy varsity jackets marching through Seoul on a winter evening",
       "caption": "On December 23, students marched from Sinchon to the National Assembly in Yeouido.",
       "credit": "AI image",
-      "src": "images/columns/remembering-choi-un-ho/body.webp"
+      "src": "images/columns/remembering-choi-un-ho/students-in-varsity-jackets.webp"
     }
   ],
   "sourceNote": "Choi’s words are translated from excerpts in the reports below.",
