@@ -867,6 +867,10 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
     "listLabel": "All columns"
   }
 },
+  "column:remembering-choi-un-ho": {
+    "ko": { "href": "/columns/democracy-belongs-to-citizens-2026", "title": "민주주의는 그런 것이 아니다!", "relationship": "시민과 헌정질서", "reason": "권력을 쥔 정당이 바뀌어도 시민이 지켜야 할 민주주의의 원칙을 짚어봅니다." },
+    "en": { "href": "/columns/democracy-belongs-to-citizens-2026", "title": "This Is Not Democracy!", "relationship": "Citizens and the Constitution", "reason": "What principles should citizens defend even as political power changes hands?" }
+  },
   "column:clinic-laboratory-fee-reform-2027": {
     "ko": { "href": "/columns/neighborhood-clinics-patient-care-laboratory-reform-2026", "title": "동네의원을 어렵게 하면서 국민 건강을 지킬 수 있나", "relationship": "동네의료와 시민", "reason": "정부의 최종 시행안에 앞서 동네 진료실의 현장과 의료 접근성을 살펴본 글입니다.", "listHref": "/civic-life", "listLabel": "시민생활 전체 보기" },
     "en": { "href": "/columns/neighborhood-clinics-patient-care-laboratory-reform-2026", "title": "Can We Protect Public Health While Squeezing Neighborhood Clinics?", "relationship": "Local medicine and citizens", "reason": "Read the earlier column on local clinical practice and access to care before final implementation.", "listHref": "/civic-life", "listLabel": "All Civic Life articles" }
