@@ -1205,6 +1205,19 @@ export function hasEditorialContinuation(kind: EditorialContentKind, slug: strin
 }
 
 export function getEditorialContinuation(kind: EditorialContentKind, slug: string, language: Language): EditorialContinuation | undefined {
+  if (kind === "briefing" && slug === "telemedicine-patient-guide-2026") return language === "ko" ? {
+    href: "/briefings/health-insurance-state-support-144-percent-citizen-cost-2026",
+    title: "건강보험 국고지원 20% 기준, 예산은 14.4%…내 보험료는 어떻게 되나",
+    relationship: "의료비와 시민의 선택",
+    reason: "진료 방법을 선택하는 일과 함께 건강보험 재정이 시민의 의료비에 미치는 영향을 살펴봅니다.",
+    listHref: "/briefings", listLabel: "브리핑 전체 보기",
+  } : {
+    href: "/briefings/health-insurance-state-support-144-percent-citizen-cost-2026",
+    title: "Health insurance funding: a 20% benchmark and a 14.4% budget",
+    relationship: "HEALTHCARE COSTS AND CIVIC CHOICE",
+    reason: "Explore how health insurance funding can affect the cost of care for households.",
+    listHref: "/briefings", listLabel: "All briefings",
+  };
   if (kind === "column" && (slug === "retirement-of-86-generation-civic-era-2026" || slug === "democracy-belongs-to-citizens-2026")) return language === "ko" ? {
     href: "/columns/beyond-industrialization-democratization-citizenization-2026",
     title: "산업화와 민주화를 넘어 시민화의 시대로",

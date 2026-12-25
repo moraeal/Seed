@@ -1,3 +1,4 @@
+import { telemedicineEnglish } from "../telemedicineBriefing";
 import { government24AiEnglish } from "../government24AiBriefing";
 import { livelihoodCreditEnglish } from "../livelihoodCreditBriefing";
 import { ticketScalpingEnglish } from "../ticketScalpingBriefing";
@@ -48,6 +49,7 @@ import { youthRentCredit2026Translation } from "./youthRentCredit2026";
 import { farmlandRetirementTranslation } from "./briefingFarmlandRetirement";
 
 export const briefingTranslations: Record<string, BriefingTranslation> = {
+  "telemedicine-patient-guide-2026": telemedicineEnglish,
   "government24-ai-secretary-citizen-guide-2026": government24AiEnglish,
   "livelihood-credit-loan-not-grant-2026": livelihoodCreditEnglish,
   "ticket-scalping-rules-reporting-2026": ticketScalpingEnglish,
