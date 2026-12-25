@@ -2,7 +2,7 @@ import type { TaxCommentary } from "./taxCommentaries";
 
 export const fuelPriceCapCompensation2026: TaxCommentary = {
   "slug": "fuel-price-cap-compensation-ledger-2026",
-  "relatedPolicySlug": "fuel-tax-cut-extended-november-2026",
+  "relatedPolicySlug": "fuel-price-cap-compensation-2026",
   "date": "2026-12-25",
   "readMinutes": 10,
   "heroSrc": "images/tax/fuel-price-cap-compensation-ledger-2026/hero.webp",
