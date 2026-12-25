@@ -230,20 +230,16 @@ export const clinicLaboratoryFeeReformEnglish: ColumnTranslation = {
   },
   "additionalImages": [
     {
-      "afterSection": 2,
       "src": "images/columns/clinic-laboratory-fee-reform-2027/flow-en.svg",
       "alt": "Comparison of prior outsourced test fee and new allocation",
       "caption": "The separate 10% fee ends as basic and conditional shares are allocated within the test fee.",
-      "credit": "Seed Voice diagram",
-      "sourceUrl": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795342&pWise=mSub&pWiseSub=C1",
-      "contain": true
+      "credit": "Seed Voice diagram"
     },
     {
       "src": "images/columns/clinic-laboratory-fee-reform-2027/body.webp",
       "alt": "Laboratory technician handling samples at an external testing facility",
       "caption": "Sample handling and explanation require the time and accountability of medical staff.",
-      "credit": "AI image",
-      "afterSection": 4
+      "credit": "AI image"
     }
   ],
   "sourceLabels": [
