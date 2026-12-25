@@ -161,7 +161,7 @@ export const seedThoughtCitizensReturnColumn: SeedColumn = {
 export const seedThoughtCitizensReturnEnglish: ColumnTranslation = {
   "title": "How Do We Make a Place Citizens Can Return To?",
   "subtitle": "The Ideas Behind SEED VOICE ⑭ · What kind of ground helps citizens grow?",
-  "author": "Little Seed",
+  "author": "Small Seed",
   "summary": "If we accept citizens' questions but never return an answer, will they come back? Citizens need a place to ask, hear responses, revise their views and speak again.",
   "heroImage": {
     "alt": "A citizen returning to a neighborhood gathering place, with neighbors inside",
@@ -196,7 +196,7 @@ export const seedThoughtCitizensReturnEnglish: ColumnTranslation = {
     {
       "title": "",
       "paragraphs": [
-        "In the previous essay, [When Small Questions of Everyday Life Become Civic Action](/columns/seed-thought-13-small-questions-civic-action), we considered two people crossing the same street. The green light that gives one person plenty of time leaves the other feeling rushed.",
+        "In the previous essay, [When Small Questions Become Civic Action](/columns/seed-thought-13-small-questions-civic-action), we considered two people crossing the same street. The green light that gives one person plenty of time leaves the other feeling rushed.",
         "Imagine that a resident who uses that crossing sends a message to SEED VOICE. In addition to describing a difficulty of their own, the resident mentions an older neighbor who crosses with a cane. A week later, the resident comes back. What became of the story they sent?",
         "They may want to know whether an article was published, whether the responsible authority responded, or whether they can add something they forgot to mention. If they can find no trace of what happened next, will they write to us again?",
         "In previous essays, we explored how a SEED citizen grows. Now let us consider the ground in which that citizen can take root."
