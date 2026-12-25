@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 660" role="img"><title>검체검사 보상, 100을 어떻게 배분하나</title><rect width="1024" height="660" fill="#f7f9f6"/>
+<text x="52" y="64" text-anchor="start" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="36" fill="#172b27" font-weight="800">검체검사 보상, 100을 어떻게 배분하나</text>
+<text x="52" y="102" text-anchor="start" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="21" fill="#47605a" font-weight="500">검사 종류별 수가 배분 예시 · 2027년 1월 1일 적용</text>
+<rect x="52" y="137" width="920" height="119" rx="12" fill="#ffffff" stroke="#d8e2dc"/><rect x="52" y="137" width="12" height="119" rx="6" fill="#28624c"/>
+<text x="82" y="175" text-anchor="start" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="26" fill="#172b27" font-weight="700">기존</text>
+<text x="82" y="212" text-anchor="start" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="25" fill="#172b27" font-weight="500">검사료 100 + 위탁검사관리료 10</text>
+<text x="82" y="240" text-anchor="start" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="19" fill="#47605a" font-weight="500">의원이 일괄 수령한 뒤 검사기관과 정산</text>
+<text x="942" y="174" text-anchor="end" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="20" fill="#27644f" font-weight="700">2026년까지</text>
+<rect x="52" y="274" width="920" height="119" rx="12" fill="#ffffff" stroke="#d8e2dc"/><rect x="52" y="274" width="12" height="119" rx="6" fill="#28624c"/>
+<text x="82" y="312" text-anchor="start" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="26" fill="#172b27" font-weight="700">진단·핵의학 검사</text>
+<text x="82" y="349" text-anchor="start" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="25" fill="#172b27" font-weight="500">기본: 의원 25 · 검사기관 45</text>
+<text x="82" y="377" text-anchor="start" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="19" fill="#47605a" font-weight="500">조건부: 의원 최대 10 · 검사기관 최대 20</text>
+<text x="942" y="311" text-anchor="end" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="20" fill="#27644f" font-weight="700">2027년부터</text>
+<rect x="52" y="411" width="920" height="119" rx="12" fill="#ffffff" stroke="#d8e2dc"/><rect x="52" y="411" width="12" height="119" rx="6" fill="#28624c"/>
+<text x="82" y="449" text-anchor="start" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="26" fill="#172b27" font-weight="700">병리검사</text>
+<text x="82" y="486" text-anchor="start" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="25" fill="#172b27" font-weight="500">기본: 의원 10 · 검사기관 80</text>
+<text x="82" y="514" text-anchor="start" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="19" fill="#47605a" font-weight="500">조건부: 의원·검사기관 각 최대 5</text>
+<text x="942" y="448" text-anchor="end" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="20" fill="#27644f" font-weight="700">2027년부터</text>
+<text x="52" y="585" text-anchor="start" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="19" fill="#526a61" font-weight="500">자료: 보건복지부 2026년 12월 24일 건정심 발표. 기존 추가 10%는 폐지됩니다.</text>
+<text x="52" y="616" text-anchor="start" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="19" fill="#526a61" font-weight="500">실제 수가·조건과 종전 정산액에 따라 수입·환자 부담은 달라집니다.</text>
+</svg>
