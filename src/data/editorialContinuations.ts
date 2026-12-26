@@ -467,6 +467,10 @@ const realEstateCitizenFreedomContinuation: Record<Language, EditorialContinuati
 };
 
 const novemberReadingLinks: Record<string, Record<Language, EditorialContinuation>> = {
+  "column:sewol-seven-hours-muan-two-years": {
+    "ko": {"href":"/columns/remembering-choi-un-ho","title":"고 최운호 씨의 뜻을 지키는 일","relationship":"추모와 시민의 책임","reason":"최운호 씨가 생전에 당원들에게 전하려 했던 말을 돌아봅니다.","listHref":"/columns","listLabel":"칼럼 전체 보기"},
+    "en": {"href":"/columns/remembering-choi-un-ho","title":"Honoring What Choi Un-ho Asked of Us","relationship":"Remembrance and civic responsibility","reason":"Read the message Choi Un-ho wanted his fellow party members to hear.","listHref":"/columns","listLabel":"All columns"}
+  },
   "briefing:government24-ai-secretary-citizen-guide-2026": {
     ko: { href: "/seed-language/ai-and-citizens-2026", title: "AI와 시민", relationship: "AI와 시민의 선택", reason: "행정서비스를 편하게 이용하면서 판단과 선택은 시민에게 남겨야 하는 까닭을 이어서 살펴봅니다.", listHref: "/briefings", listLabel: "브리핑 전체 보기" },
     en: { href: "/seed-language/ai-and-citizens-2026", title: "AI and Citizens", relationship: "AI and citizen choice", reason: "Explore why citizens must retain judgment and choice even when AI makes public services easier.", listHref: "/briefings", listLabel: "All briefings" },

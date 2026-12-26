@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 810" width="1440" height="810" role="img" aria-labelledby="title" lang="en">
+<title id="title">Muan families are still waiting for answers</title>
+<rect width="1440" height="810" fill="#f7f7f1"/>
+<rect width="1440" height="12" fill="#145951"/>
+<g font-family="Pretendard, Noto Sans KR, Noto Sans CJK KR, Malgun Gothic, Arial, sans-serif" font-weight="500">
+<text x="72" y="86" font-size="31" font-weight="700" fill="#11655d" letter-spacing="1.1">2026   /   TWO YEARS SINCE THE JEJU AIR CRASH</text>
+<text x="68" y="172" font-size="59" font-weight="800" fill="#132f36" letter-spacing="-1.5">Muan families are still waiting for answers</text>
+<path d="M72 222H1368 M72 706H1368" stroke="#819b94" stroke-width="2"/>
+<path d="M366 282V522" stroke="#187566" stroke-width="5"/><path d="M366 522V642" stroke="#187566" stroke-dasharray="9 11" stroke-width="5"/>
+<g transform="translate(0 282)">
+<text x="75" y="16" fill="#116459" font-weight="700" font-size="46">May 18</text>
+<circle cx="366" cy="0" r="14" fill="#187566" stroke="#187566" stroke-width="5"/>
+<text x="424" y="16" font-size="44" letter-spacing="-0.8" fill="#132f36">President Lee calls for full disclosure</text>
+</g>
+<g transform="translate(0 402)">
+<text x="75" y="16" fill="#116459" font-weight="700" font-size="46">Dec 7</text>
+<circle cx="366" cy="0" r="14" fill="#187566" stroke="#187566" stroke-width="5"/>
+<text x="424" y="16" font-size="44" letter-spacing="-0.8" fill="#132f36">Investigators give families a factual account</text>
+</g>
+<g transform="translate(0 522)">
+<text x="75" y="16" fill="#116459" font-weight="700" font-size="46">Dec 14</text>
+<circle cx="366" cy="0" r="14" fill="#187566" stroke="#187566" stroke-width="5"/>
+<text x="424" y="16" font-size="44" letter-spacing="-0.8" fill="#132f36">Families ask for the evidence in writing</text>
+</g>
+<g transform="translate(0 642)">
+<text x="75" y="16" fill="#116459" font-weight="700" font-size="46">Dec 29</text>
+<circle cx="366" cy="0" r="14" fill="#f7f7f1" stroke="#187566" stroke-width="5"/>
+<text x="424" y="16" font-size="44" letter-spacing="-0.8" fill="#132f36">Families’ memorial scheduled for 9:03 a.m.</text>
+</g>
+<text x="72" y="769" font-size="28" fill="#415e5c">Sources   Office of the President, Newsis, The Hankyoreh, YTN</text><text x="1368" y="769" text-anchor="end" font-size="29" font-weight="800" fill="#10564f">SEED VOICE</text>
+</g></svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 810" width="1440" height="810" role="img" aria-labelledby="title" lang="ko">
+<title id="title">무안공항, 유족들이 기다린 답</title>
+<rect width="1440" height="810" fill="#f7f7f1"/>
+<rect width="1440" height="12" fill="#145951"/>
+<g font-family="Pretendard, Noto Sans KR, Noto Sans CJK KR, Malgun Gothic, Arial, sans-serif" font-weight="500">
+<text x="72" y="86" font-size="31" font-weight="700" fill="#11655d" letter-spacing="1.1">2026년   /   제주항공 여객기 참사 2주기</text>
+<text x="68" y="172" font-size="68" font-weight="800" fill="#132f36" letter-spacing="-1.5">무안공항, 유족들이 기다린 답</text>
+<path d="M72 222H1368 M72 706H1368" stroke="#819b94" stroke-width="2"/>
+<path d="M366 282V522" stroke="#187566" stroke-width="5"/><path d="M366 522V642" stroke="#187566" stroke-dasharray="9 11" stroke-width="5"/>
+<g transform="translate(0 282)">
+<text x="75" y="16" fill="#116459" font-weight="700" font-size="46">5월 18일</text>
+<circle cx="366" cy="0" r="14" fill="#187566" stroke="#187566" stroke-width="5"/>
+<text x="424" y="16" font-size="49" letter-spacing="-0.8" fill="#132f36">대통령, 조사 내용의 투명한 공개 당부</text>
+</g>
+<g transform="translate(0 402)">
+<text x="75" y="16" fill="#116459" font-weight="700" font-size="46">12월 7일</text>
+<circle cx="366" cy="0" r="14" fill="#187566" stroke="#187566" stroke-width="5"/>
+<text x="424" y="16" font-size="49" letter-spacing="-0.8" fill="#132f36">사고조사위, 유족에게 사실정보 전달</text>
+</g>
+<g transform="translate(0 522)">
+<text x="75" y="16" fill="#116459" font-weight="700" font-size="46">12월 14일</text>
+<circle cx="366" cy="0" r="14" fill="#187566" stroke="#187566" stroke-width="5"/>
+<text x="424" y="16" font-size="49" letter-spacing="-0.8" fill="#132f36">유족, 공문으로 조사 자료 보완 요청</text>
+</g>
+<g transform="translate(0 642)">
+<text x="75" y="16" fill="#116459" font-weight="700" font-size="46">12월 29일</text>
+<circle cx="366" cy="0" r="14" fill="#f7f7f1" stroke="#187566" stroke-width="5"/>
+<text x="424" y="16" font-size="49" letter-spacing="-0.8" fill="#132f36">유족 주관 기억식 예정 · 오전 9시 3분</text>
+</g>
+<text x="72" y="769" font-size="28" fill="#415e5c">자료   청와대 5.18  ·  뉴시스 12.19  ·  한겨레 12.21  ·  YTN 12.27</text><text x="1368" y="769" text-anchor="end" font-size="29" font-weight="800" fill="#10564f">씨앗의 소리</text>
+</g></svg>
