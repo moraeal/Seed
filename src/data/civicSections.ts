@@ -43,6 +43,7 @@ export function getCivicSectionForArticle(path: string) {
 // Assess every new article under CONTENT_PUBLISHING_RULES.md §14 and add
 // suitable stories here in the same publishing update, regardless of category.
 export const civicLifeArticlePaths = [
+  "/monitoring/tax/commentary/new-leap-fund-debt-purchase-price-2026",
   "/columns/donation-accountability-2026",
   "/columns/democracy-and-professional-duty-2026",
   "/columns/remembering-choi-un-ho",
