@@ -8,7 +8,7 @@ export const communityChestOversightColumn: SeedColumn = {
   "author": "작은씨앗",
   "readMinutes": 12,
   "title": "사랑의열매, 시민은 돈만 내면 그만인가",
-  "subtitle": "사랑의온도탑은 소수점까지, 시민참여위원회가 공개한 회의 주요 내용은 매번 두 줄",
+  "subtitle": "사랑의온도탑은 소수점까지, 중앙회가 공개한 시민참여위원회 회의 주요 내용은 매번 두 줄",
   "summary": "지난해 사랑의열매가 모은 돈은 9,864억 원이다. 처음 문을 두드린 단체의 신뢰는 누가 어떻게 재는가. 기부자와 도움받는 주민에게 돈을 나눌 권한도 주자.",
   "topicIds": [
     "civil-society",
@@ -82,7 +82,7 @@ export const communityChestOversightColumn: SeedColumn = {
     {
       "title": "사랑의열매 배지를 단 언론에 묻는다",
       "paragraphs": [
-        "어제 씨앗의 소리는 [「불성실 기부금단체 33곳 공개…선한 목적은 장부를 대신할 수 없다」](/columns/donation-accountability-2026)에서 기부금을 받은 단체의 책임을 물었다. 오늘은 장부를 쓰기 전에 누가 돈을 나눌 곳을 정하는지 묻고 싶다.",
+        "지난 26일 씨앗의 소리는 [「불성실 기부금단체 33곳 공개…선한 목적은 장부를 대신할 수 없다」](/columns/donation-accountability-2026)에서 기부금을 받은 단체의 책임을 물었다. 오늘은 장부를 쓰기 전에 누가 돈을 나눌 곳을 정하는지 묻고 싶다.",
         "기부할 때 꼭 사랑의열매를 거칠 이유는 없다. 그런데 왜 독점 얘기를 하는가.",
         "사회복지공동모금회법은 법정 공동모금사업을 관장할 법인을 하나 두고 시·도에 그 지회를 두게 했다. 이 모금회는 언론기관을 모금창구로 지정하고 언론기관 명의로 모금계좌까지 개설할 수 있다.[6]",
         "올겨울에도 신문사들은 한국신문협회, 공동모금회와 함께 성금을 모은다고 알렸다. 시민들이 동네에 세운 재단 가운데 몇 곳이나 이만한 도움을 받겠는가.[7]",
@@ -92,9 +92,10 @@ export const communityChestOversightColumn: SeedColumn = {
     {
       "title": "외투는 두 벌인데 보일러가 고장 났다면",
       "paragraphs": [
-        "사랑의열매 사회복지공동모금회는 지난해 법인에서 6,814억 원, 개인에게서 3,050억 원을 모았다. 모두 9,864억 원이다. 복권기금사업을 포함한 그해 배분액은 9,860억 원이었다.[8]",
+        "사랑의열매 사회복지공동모금회는 지난해 법인으로부터 6,814억 원, 개인에게서 3,050억 원을 모았다. 모두 9,864억 원이다. 복권기금사업을 포함한 그해 배분액은 9,860억 원이었다.[8]",
         "이 가운데 가장 큰 항목은 지정기탁사업이다. 4,510억 원, 전체의 45.7%다. 기부자가 지역이나 대상, 용도를 정해 돈을 맡긴다. 어디까지 정했느냐에 따라 모금회가 할 일도 달라진다.",
-        "남기철 등 연구진이 2016~2020년 배분 통계를 분석했더니 지정기탁사업 비중은 커지고 모금회가 직접 사업을 구상하는 기획사업 비중은 줄었다. 지회 간 격차도 드러났다. 연구진은 지정기탁을 받을 때부터 모금회가 기획력을 발휘하고 사업 분류도 손보라고 제안했다.[9]",
+        "기획사업에는 1,517억 원, 신청사업에는 301억 원이 돌아갔다. 그렇다고 301억 원만 공개 경쟁을 거쳤다는 뜻은 아니다. 기부자가 ‘아동 돌봄’으로 용도를 정해도 어느 단체에 맡길지는 따로 공모할 수 있다. 지금의 통계로는 누가 마지막 결정을 했는지 알기 어렵다.",
+        "남기철 등 연구진이 2016~2020년 배분 통계를 분석했더니 지정기탁사업 비중은 커지고 모금회가 직접 구상하는 기획사업 비중은 줄었다. 지회 간 격차도 드러났다. 연구진은 지정기탁을 받을 때부터 모금회가 기획력을 발휘하고 사업 분류도 손보라고 제안했다.[9]",
         "가령 기업이 아이들 겨울 외투를 사 주겠다고 한다. 알아봤더니 아이에게 외투가 벌써 두 벌 있다. 정작 그 집은 보일러가 고장 나 아이가 외투를 입고 잔다.",
         "“이번엔 보일러를 고쳐 주시면 어떻겠습니까.”",
         "그 말을 해 줄 사람이 있어야 한다. 그래서 기업도 동네 사정을 잘 아는 모금회에 돈을 맡기는 것 아닌가. 지회가 주민들과 함께 아직 지원받지 못한 일부터 추려 기부자에게 보여 주자. 이미 용도가 정해진 돈이라면 바꾸기 전에 기부자의 동의를 구해야 한다.",
@@ -240,7 +241,7 @@ export const communityChestOversightColumn: SeedColumn = {
 
 export const communityChestOversightEnglish: ColumnTranslation = {
   "title": "Is Writing a Check All the Community Chest Wants From Citizens?",
-  "subtitle": "The charity reports its fundraising temperature to a decimal point. Its national citizen committee got two lines of substance per meeting in the public record.",
+  "subtitle": "The Chest tracks donations to a tenth of a degree. Each of its four public summaries devoted just two lines to the business of its national citizen committee.",
   "author": "Small Seed",
   "summary": "The Community Chest of Korea raised 986.4 billion won last year. Who decides whether a first-time applicant is trustworthy? Give donors and the people receiving help a say in where the money goes.",
   "heroImage": {
@@ -300,7 +301,7 @@ export const communityChestOversightEnglish: ColumnTranslation = {
     {
       "title": "A question for the news anchors wearing those berries",
       "paragraphs": [
-        "Yesterday, in [“33 Noncompliant Donation Organizations Disclosed: Good Intentions Cannot Replace the Books”](/columns/donation-accountability-2026), SEED VOICE examined the obligations of groups that receive donations. Today I want to go back a step. Who decides where the money goes?",
+        "On December 26, in [“33 Noncompliant Donation Organizations Disclosed: Good Intentions Cannot Replace the Books”](/columns/donation-accountability-2026), SEED VOICE examined the obligations of groups that receive donations. Today I want to go back a step. Who decides where the money goes?",
         "Koreans can give directly to any number of causes. So why talk of a monopoly?",
         "The Community Chest of Korea Act entrusts the statutory nationwide fundraising program to a single corporation with regional branches. The Chest can designate news organizations as collection channels and open donation accounts in their names.[6]",
         "This winter, newspapers again announced a joint appeal with the Korean Association of Newspapers and the Chest. How many neighborhood foundations can count on that kind of help?[7]",
@@ -312,6 +313,7 @@ export const communityChestOversightEnglish: ColumnTranslation = {
       "paragraphs": [
         "In 2025, the Chest raised 681.4 billion won from corporate and other institutional donors and 305 billion from individuals, a total of 986.4 billion. Its distributions that year, including lottery-funded programs, totaled 986 billion won.[8]",
         "The largest category was earmarked gifts, at 451 billion won, or 45.7% of distributions. A donor can specify a region, a beneficiary or a purpose. How much the Chest can decide depends on how much the donor has already decided.",
+        "The Chest reported 151.7 billion won for planned programs and 30.1 billion for application grants. More than one category can involve competition. A donor could earmark money for child care while leaving the choice of provider to an open call. These totals alone tell us little about who made the final decision.",
         "Nam Ki-cheol and colleagues examined the Chest’s allocations from 2016 through 2020. The share of earmarked programs grew as the share of programs devised by the Chest fell. They also found disparities across branches. They urged the Chest to play a greater role in designing projects with donors and to revise its program categories.[9]",
         "Suppose a company offers to buy children winter coats. A child in one family already has two. She wears one to bed because the boiler is broken.",
         "“Would you consider paying for the repair instead?”",
