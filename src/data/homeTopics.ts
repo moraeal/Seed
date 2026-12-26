@@ -4,6 +4,7 @@ import { hotIssueColumnTrackerSlugs } from "./columns";
 // articles and tracker routes here when publishing them. Unlisted routes
 // remain their own topics, so broad categories do not hide unrelated work.
 const homeTopicGroups: Record<string, string[]> = {
+  "new-leap-fund-debt-relief": ["/monitoring/tax/commentary/new-leap-fund-debt-purchase-price-2026", "/columns/debt-relief-responsible-citizens-2026"],
   "fuel-price-ceiling-compensation": ["/news/fuel-price-cap-tax-bill", "/monitoring/tax/commentary/fuel-tax-relief-needs-an-exit-rule", "/monitoring/tax/commentary/fuel-price-cap-compensation-ledger-2026"],
   "neighborhood-clinic-laboratory-reform": ["/columns/neighborhood-clinics-patient-care-laboratory-reform-2026", "/columns/clinic-laboratory-fee-reform-2027"],
   "basic-society-panel": ["/columns/basic-society-citizens-panel-2026", "/columns/welfare-exit-risk-work-and-fairness"],
