@@ -1,3 +1,4 @@
+import { communityChestOversightEnglish } from "../../columns/communityChestOversight";
 import { muanTwoYearsEnglish } from "../../columns/muanTwoYears";
 import { donationAccountabilityEnglish } from "../../columns/donationAccountability";
 import { militaryMoraleEnglish } from "../../columns/militaryMorale";
@@ -201,6 +202,7 @@ import { issue43 } from "./issue43";
 import type { ColumnTranslation } from "../types";
 
 export const columnTranslations: Record<number, ColumnTranslation> = {
+  202: communityChestOversightEnglish,
   201: muanTwoYearsEnglish,
   200: donationAccountabilityEnglish,
   196: clinicLaboratoryFeeReformEnglish,
