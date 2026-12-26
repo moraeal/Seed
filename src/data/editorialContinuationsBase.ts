@@ -9,6 +9,10 @@ import {
 export type { EditorialContentKind, EditorialContinuation } from "./editorialContinuationsLegacy";
 
 const extraContinuations: Record<string, { ko: EditorialContinuation; en: EditorialContinuation }> = {
+  "column:donation-accountability-2026": {
+    ko: { href: "/columns/seed-thought-07-public-interest-programs", title: "공익사업이 시민의 질문을 놓칠 때", relationship: "공익과 설명 책임", reason: "돈의 흐름을 확인했다면, 사업의 결과가 시민의 삶을 실제로 바꾸었는지 살펴보는 글로 이어갑니다.", listHref: "/monitoring/public-interest", listLabel: "공익감시 전체 보기" },
+    en: { href: "/columns/seed-thought-07-public-interest-programs", title: "When Public Programs Miss Citizens’ Questions", relationship: "Public benefit and accountability", reason: "After tracking the money, consider how to judge whether public-interest work actually improves citizens’ lives.", listHref: "/monitoring/public-interest", listLabel: "All public-interest watch articles" },
+  },
   "column:toward-a-police-state-2026": {
     ko: { href: "/columns/chief-justice-impeachment-and-limits-on-power", title: "국회는 대법원장을 멈춰 세웠다. 누가 권력을 멈춰 세울 것인가", relationship: "사법독립과 권력 견제", reason: "대법원장 탄핵 사태를 통해 권력분립이 시민의 자유에 갖는 의미를 함께 살펴봅니다.", listHref: "/columns", listLabel: "칼럼 전체 보기" },
     en: { href: "/columns/chief-justice-impeachment-and-limits-on-power", title: "Parliament Has Stopped the Chief Justice. Who Will Stop Those in Power?", relationship: "Judicial independence and checks on power", reason: "Explore what separation of powers means for citizens' freedom in the wake of the Chief Justice’s impeachment.", listHref: "/columns", listLabel: "All columns" },
