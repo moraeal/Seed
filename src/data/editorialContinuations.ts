@@ -467,6 +467,10 @@ const realEstateCitizenFreedomContinuation: Record<Language, EditorialContinuati
 };
 
 const novemberReadingLinks: Record<string, Record<Language, EditorialContinuation>> = {
+  "column:peter-thiel-democracy-and-free-speech-2026": {
+    ko: { href: "/columns/democracy-is-the-essence-of-citizenship-2026", title: "민주는 수식어가 아니라 시민의 본질이다", relationship: "시민의 자유와 민주주의", reason: "압도적인 다수 앞에서도 반대표를 던진 시민의 한 표에서 민주주의의 뜻을 다시 읽습니다.", listHref: "/columns", listLabel: "칼럼 전체 보기" },
+    en: { href: "/columns/democracy-is-the-essence-of-citizenship-2026", title: "Democracy Is Not an Adjective; It Is the Essence of Citizenship", relationship: "Freedom and citizenship", reason: "What can a few dissenting votes in an overwhelming majority teach us about the rights of a citizen?", listHref: "/columns", listLabel: "All columns" },
+  },
   "column:sewol-seven-hours-muan-two-years": {
     "ko": {"href":"/columns/remembering-choi-un-ho","title":"고 최운호 씨의 뜻을 지키는 일","relationship":"추모와 시민의 책임","reason":"최운호 씨가 생전에 당원들에게 전하려 했던 말을 돌아봅니다.","listHref":"/columns","listLabel":"칼럼 전체 보기"},
     "en": {"href":"/columns/remembering-choi-un-ho","title":"Honoring What Choi Un-ho Asked of Us","relationship":"Remembrance and civic responsibility","reason":"Read the message Choi Un-ho wanted his fellow party members to hear.","listHref":"/columns","listLabel":"All columns"}

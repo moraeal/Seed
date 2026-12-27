@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 840" width="1080" height="840" lang="ko" role="img" aria-labelledby="title desc">
+<title id="title">선거 댓글 실명 확인제</title><desc id="desc">국회가 만든 법에 시민이 이의를 제기하다</desc>
+<rect width="1080" height="840" fill="#f8f5ef"/>
+<g font-family="Pretendard, Noto Sans KR, Noto Sans CJK KR, Arial, sans-serif" fill="#152c32" font-weight="500">
+<path d="M56 49h48" stroke="#b23420" stroke-width="10"/>
+<text x="123" y="59" font-weight="700" font-size="27" letter-spacing="1.3" fill="#982812">헌법재판소 결정 읽기</text>
+<text x="54" y="129" font-weight="700" font-size="54">선거 댓글 실명 확인제</text>
+<text x="56" y="180" font-size="33" fill="#425458">국회가 만든 법에 시민이 이의를 제기하다</text>
+<path d="M56 213 H1024" stroke="#1c343a" stroke-width="3"/>
+<path d="M269 272 V648" stroke="#bfb8a9" stroke-width="3"/>
+<g transform="translate(0 275)">
+<text x="56" y="7" font-size="30" font-weight="700" fill="#435355">2016  /  2017</text>
+<circle cx="269" cy="-3" r="13" fill="#16473e" stroke="#f8f5ef" stroke-width="5"/>
+<text x="312" y="10" font-weight="700" font-size="38" fill="#153e36">인터넷신문사에 과태료</text>
+<text x="312" y="62" font-size="31">총선과 대선 선거운동 기간에 게시판 실명 확인</text>
+<text x="312" y="105" font-size="31">장치를 마련하지 않았다는 이유로 과태료 처분</text>
+</g>
+<g transform="translate(0 462)">
+<text x="56" y="7" font-size="30" font-weight="700" fill="#435355">2018  /  2020</text>
+<circle cx="269" cy="-3" r="13" fill="#16473e" stroke="#f8f5ef" stroke-width="5"/>
+<text x="312" y="10" font-weight="700" font-size="38" fill="#153e36">법원의 위헌 제청과 유권자의 헌법소원</text>
+<text x="312" y="62" font-size="31">신문사의 이의 제기를 계기로 법원이 위헌 심판을</text>
+<text x="312" y="105" font-size="31">요청하고 유권자들도 헌법소원을 청구</text>
+</g>
+<g transform="translate(0 649)">
+<text x="56" y="7" font-size="30" font-weight="700" fill="#a52b18">2021. 01. 28</text>
+<circle cx="269" cy="-3" r="13" fill="#b23420" stroke="#f8f5ef" stroke-width="5"/>
+<text x="312" y="10" font-weight="700" font-size="38" fill="#a52b18">헌법재판소, 재판관 6 대 3으로 위헌 결정</text>
+<text x="312" y="62" font-size="31">정치적 보복을 걱정해 비판을 삼가게 되면</text>
+<text x="312" y="105" font-size="31">자유로운 여론 형성을 방해할 수 있다고 판단</text>
+</g>
+<path d="M56 786H1024" stroke="#c9c5ba" stroke-width="2"/>
+<text x="56" y="822" font-size="23" fill="#485c62">자료  헌법재판소  ·  2018헌마456 등 병합 사건</text>
+</g></svg>
+
