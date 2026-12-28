@@ -71,14 +71,14 @@ export const seedCitizensColumn: SeedColumn = {
       ]
     },
     {
-      "title": "▶ 유튜브에서 보기 · 브릭과 최홍만의 신림동 청소 작전",
+      "title": "브릭과 최홍만의 신림동 청소 작전",
       "paragraphs": [
         "브릭은 대원들에게 이런 이야기를 했다.",
         "“한 번 주워본 사람은 다시 안 버린다.” [2]",
         "담배꽁초 하나를 줍기 위해 허리를 숙여 본 사람은 안다. 내가 무심코 하나를 버리면 어디선가 누군가의 허리가 한 번 더 굽어야 한다는 것을.",
         "이 젊은이는 담배꽁초를 주우면서 굳이 정치를 이야기하지 않는다. 아직 깨어나지 못한 시민들을 깨우겠다며 목청을 높이지도 않는다. 제가 좋아서 하는 일을 세상에 유쾌하게 알렸을 뿐인데 어느새 수십만 명에게 영향을 미치는 사람이 됐다. [1]"
       ],
-      "titleHref": "https://www.youtube.com/watch?v=fgPNNp7Lt9c"
+      "verticalVideo": { "thumbnailSrc": "images/columns/age-of-seed-citizens/brick.jpg", "youtubeId": "fgPNNp7Lt9c" }
     },
     {
       "title": "반사경을 닦아 주었더니",
@@ -90,7 +90,7 @@ export const seedCitizensColumn: SeedColumn = {
       ]
     },
     {
-      "title": "▶ 유튜브에서 보기 · 싸클이 공개한 민원과 그 뒷이야기",
+      "title": "싸클이 공개한 민원과 그 뒷이야기",
       "paragraphs": [
         "싸클의 설명에 따르면 담당 부서에서도 그의 청소 행위는 불법도, 과태료 부과 대상도 아니라고 했다. 그런데 그가 공개한 담당자의 문자에는 제설함 청소와 관련한 민원이 계속 들어오니 영상을 내려 달라는 부탁이 담겨 있었다. [4]",
         "왠지 개운치 않다.",
@@ -99,7 +99,7 @@ export const seedCitizensColumn: SeedColumn = {
         "어느 골목 반사경이 그렇게 더럽더냐고, 혹시 다니면서 보아 둔 곳이 더 있거든 우리에게도 좀 알려 달라고.",
         "공익을 위해 제 시간을 내어놓은 시민이 민원을 해명하느라 또 제 시간을 써야 했다. 나는 그 시간이 참 아깝다."
       ],
-      "titleHref": "https://www.youtube.com/watch?v=rl8X4eQ8jJY"
+      "verticalVideo": { "thumbnailSrc": "images/columns/age-of-seed-citizens/ssakle.jpg", "youtubeId": "rl8X4eQ8jJY" }
     },
     {
       "title": "시민운동은 꼭 그렇게 비장해야 했을까",
@@ -228,14 +228,14 @@ export const seedCitizensEnglish: ColumnTranslation = {
       ]
     },
     {
-      "title": "▶ Watch on YouTube · Brick and Choi Hong-man clean up Sillim",
+      "title": "Brick and Choi Hong-man clean up Sillim",
       "paragraphs": [
         "Brick told his crew something that has stayed with me.",
         "“Once you’ve picked up litter, you won’t drop it again.” [2]",
         "Bend down to pick up a cigarette butt just once and you know what it costs to flick one away. Somewhere, somebody else will have to bend down one more time.",
         "Brick sees no need to talk politics as he goes. He has no grand plans to awaken the unenlightened. He simply let people in on the fun he was having. Hundreds of thousands now follow him. [1]"
       ],
-      "titleHref": "https://www.youtube.com/watch?v=fgPNNp7Lt9c"
+      "verticalVideo": { "thumbnailSrc": "images/columns/age-of-seed-citizens/brick.jpg", "youtubeId": "fgPNNp7Lt9c" }
     },
     {
       "title": "A clean mirror and a formal complaint",
@@ -247,7 +247,7 @@ export const seedCitizensEnglish: ColumnTranslation = {
       ]
     },
     {
-      "title": "▶ Watch on YouTube · Ssakle shares the complaint and what followed",
+      "title": "Ssakle shares the complaint and what followed",
       "paragraphs": [
         "According to Ssakle, the department responsible told him that his cleaning was lawful and carried no fine. Yet a text message he shared showed an official asking him to take down a video about cleaning a roadside grit bin because complaints kept coming in. [4]",
         "That leaves me uneasy.",
@@ -256,7 +256,7 @@ export const seedCitizensEnglish: ColumnTranslation = {
         "Which alley was that mirror in? If you’ve seen any others in that condition on your rounds, would you let us know?",
         "A citizen who had given his time to the public had to give up still more of it to explain himself. I wish he could have that time back."
       ],
-      "titleHref": "https://www.youtube.com/watch?v=rl8X4eQ8jJY"
+      "verticalVideo": { "thumbnailSrc": "images/columns/age-of-seed-citizens/ssakle.jpg", "youtubeId": "rl8X4eQ8jJY" }
     },
     {
       "title": "Did civic life have to be so solemn?",
