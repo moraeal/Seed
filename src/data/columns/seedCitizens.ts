@@ -46,6 +46,15 @@ export const seedCitizensColumn: SeedColumn = {
       "afterSection": 4,
       "contain": true,
       "sourceUrl": ""
+    },
+    {
+      "src": "images/columns/age-of-seed-citizens/student-speech.jpg",
+      "alt": "12월 27일 국회 앞 교복행진에서 발언하는 경북체육고등학교 학생회장",
+      "caption": "경북체육고등학교 학생회장의 교복행진 자유발언 · 4분 26초",
+      "credit": "시사포커스TV · YouTube",
+      "sourceUrl": "https://www.youtube.com/watch?v=IXrOYMOOjF4",
+      "afterSection": 7,
+      "contain": true
     }
   ],
   "sections": [
@@ -165,7 +174,12 @@ export const seedCitizensColumn: SeedColumn = {
         "그 무거운 이야기를 어쩌면 저렇게 유쾌하게 풀어낼까.",
         "자유발언 순서가 되자 스무 명, 서른 명이 기다렸다는 듯이 발언을 신청했다. 시간이 모자라 다들 연단에 오르지는 못했다. [6]",
         "경북체육고등학교 학생회장이 국회의원들에게 물었다.",
-        "“당이 틀렸을 때 틀렸다고 말할 수 있나? 공천은 당이 줄지 몰라도 그 자리는 국민이 줬다.” [6]",
+        "“당이 틀렸을 때 틀렸다고 말할 수 있나? 공천은 당이 줄지 몰라도 그 자리는 국민이 줬다.” [6]"
+      ]
+    },
+    {
+      "title": "",
+      "paragraphs": [
         "이 아이의 물음에 얼굴을 들고 대답할 수 있는 국회의원이 과연 몇이나 될까.",
         "나는 이 아이들이 무대에 올라 자신이 하고 싶은 이야기를 자신이 알고 있는 만큼만이라도 거침없이 해내는 모습이 참 좋았다.",
         "권력의 눈치를 살피지도 않고, 특정 정치인에게 잘 보이려 애쓰는 기색도 없이 자신들의 언어로 세상에 말을 걸고 있었다.",
@@ -284,6 +298,11 @@ export const seedCitizensEnglish: ColumnTranslation = {
       "alt": "Brick 1 new follower 1 piece of litter collected / Ssakle 10 new followers 1 public fixture cleaned",
       "caption": "With every new audience milestone comes more work.",
       "credit": "SEED VOICE graphic"
+    },
+    {
+      "alt": "The student council president of Gyeongbuk Physical Education High School speaking at the December 27 march",
+      "caption": "Student council president’s address at the National Assembly in Seoul · 4:26",
+      "credit": "Sisa Focus TV · YouTube"
     }
   ],
   "sections": [
@@ -396,7 +415,12 @@ export const seedCitizensEnglish: ColumnTranslation = {
         "How lightly they carried such a weighty subject.",
         "When the floor opened, twenty or thirty students immediately asked to speak. There wasn’t time for everyone. [6]",
         "The student council president of Gyeongbuk Physical Education High School had a question for lawmakers.",
-        "“When your party is wrong, can you say it’s wrong? Your party may give you the nomination, but the people gave you that seat.” [6]",
+        "“When your party is wrong, can you say it’s wrong? Your party may give you the nomination, but the people gave you that seat.” [6]"
+      ]
+    },
+    {
+      "title": "",
+      "paragraphs": [
         "How many of our legislators could look that student in the eye and answer?",
         "I loved watching those students get up and say exactly what they wanted to say, as far as their knowledge took them.",
         "They spoke to the world in their own words, seemingly unconcerned with the reaction of those in power or with winning any particular politician’s favor.",
