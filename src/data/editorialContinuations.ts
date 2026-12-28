@@ -467,6 +467,10 @@ const realEstateCitizenFreedomContinuation: Record<Language, EditorialContinuati
 };
 
 const novemberReadingLinks: Record<string, Record<Language, EditorialContinuation>> = {
+  "column:age-of-seed-citizens": {
+    ko: { href: "/columns/democracy-is-the-essence-of-citizenship-2026", title: "민주는 수식어가 아니라 시민의 본질이다", relationship: "시민의 자유와 민주주의", reason: "압도적인 다수 앞에서도 반대표를 던진 시민의 한 표에서 민주주의의 뜻을 다시 읽습니다.", listHref: "/columns", listLabel: "칼럼 전체 보기" },
+    en: { href: "/columns/democracy-is-the-essence-of-citizenship-2026", title: "Democracy Is Not an Adjective; It Is the Essence of Citizenship", relationship: "Freedom and citizenship", reason: "What can a few dissenting votes in an overwhelming majority teach us about the rights of a citizen?", listHref: "/columns", listLabel: "All columns" },
+  },
   "column:peter-thiel-democracy-and-free-speech-2026": {
     ko: { href: "/columns/democracy-is-the-essence-of-citizenship-2026", title: "민주는 수식어가 아니라 시민의 본질이다", relationship: "시민의 자유와 민주주의", reason: "압도적인 다수 앞에서도 반대표를 던진 시민의 한 표에서 민주주의의 뜻을 다시 읽습니다.", listHref: "/columns", listLabel: "칼럼 전체 보기" },
     en: { href: "/columns/democracy-is-the-essence-of-citizenship-2026", title: "Democracy Is Not an Adjective; It Is the Essence of Citizenship", relationship: "Freedom and citizenship", reason: "What can a few dissenting votes in an overwhelming majority teach us about the rights of a citizen?", listHref: "/columns", listLabel: "All columns" },
