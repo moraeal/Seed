@@ -36,6 +36,24 @@ try {
       "/columns/china-auto-chapter-14", "Same-day series publications must show the later chapter");
   } finally { columns.splice(originalLength); }
 
+  // A new tax commentary must appear in No More Tax, not just in Civic Watch.
+  const { taxCommentaries } = await server.ssrLoadModule("/src/data/taxCommentaries.ts");
+  const taxFixture = slug => ({ ...taxCommentaries[0], slug, date: "2099-01-03" });
+  const taxSlugs = ["zz-latest-tax", "aa-previous-tax", "bb-earlier-tax"];
+  taxCommentaries.unshift(...taxSlugs.map(taxFixture));
+  try {
+    const paths = taxSlugs.map(slug => `/monitoring/tax/commentary/${slug}`);
+    for (const route of ["/", "/en"]) {
+      const html = renderToStaticMarkup(React.createElement(MemoryRouter, { initialEntries: [route] },
+        React.createElement(LanguageProvider, null, React.createElement(Home))));
+      const sidebar = html.split("NO MORE TAX · ")[1]?.split("</aside>")[0] ?? "";
+      const links = [...sidebar.matchAll(/href="(\/monitoring\/tax\/commentary\/[^"]+)"/g)].map(m => m[1]);
+      assert.deepEqual(links, paths.slice(0, 2), `${route}: No More Tax must follow publication order on the same day`);
+      for (const path of links) assert.equal(html.split(`href="${path}"`).length - 1, 1,
+        `${route}: ${path} must not repeat in another homepage section`);
+    }
+  } finally { taxCommentaries.splice(0, taxSlugs.length); }
+
   const { watchHomePublication } = await server.ssrLoadModule("/src/lib/homePublicationRefresh.ts");
   const nativeFetch = globalThis.fetch;
   const windowEvents = new Map(), documentEvents = new Map();

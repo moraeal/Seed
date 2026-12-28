@@ -210,23 +210,23 @@ export default function Home() {
   // An older Hot Issue must not hide a new briefing or column on the same event.
   const placedPaths = new Set(selectedHotIssueCards.map((card) => canonicalHomePath(card.to)));
   if (activeFeaturedPath) placedPaths.add(canonicalHomePath(activeFeaturedPath));
-  // Keep the right rail focused on No More Tax commentary; serialized ATR
-  // chapters are already available in the dedicated Editorial Series section.
-  // The shared published-content registry prevents drafts from appearing here.
-  const noMoreTaxSidebarPaths = new Set([
+  // Include published tax commentaries automatically, alongside selected
+  // campaign pieces. Use publication order for ties, independent of language.
+  const noMoreTaxSidebarOrder = new Map([
+    ...taxCommentaries.map((article) => `/monitoring/tax/commentary/${article.slug}`),
     "/columns/nexon-inheritance-tax-family-home",
     "/columns/paycheck-inflation-tax-brackets-2026",
     "/columns/no-more-tax-budget-statement-2026",
     "/columns/inheritance-tax-korea-discount",
-    "/monitoring/tax/commentary/inheritance-taxpayer-rights-2026",
-    "/monitoring/tax/commentary/wages-flat-tax-rises-faster-2026",
     "/columns/no-more-tax-increases-civic-declaration-2026",
     "/columns/france-fiscal-crisis-korea-spending-no-more-tax-2026",
     "/columns/jangjado-future-response-fund-no-more-tax-2026",
     "/briefings/korean-civic-tax-watch-movement-ktr",
-  ]);
+  ].map((path, index) => [path, index] as const));
   const noMoreTaxSidebarArticles = claimHomeStories(
-    featuredCandidates.filter((article) => noMoreTaxSidebarPaths.has(article.path) && !placedPaths.has(article.path)).sort((a, b) => b.date.localeCompare(a.date) || a.path.localeCompare(b.path)),
+    featuredCandidates
+      .filter((article) => noMoreTaxSidebarOrder.has(article.path) && !placedPaths.has(article.path))
+      .sort((a, b) => b.date.localeCompare(a.date) || noMoreTaxSidebarOrder.get(a.path)! - noMoreTaxSidebarOrder.get(b.path)!),
     (article) => article.path,
     topStoryTopics,
     2,
