@@ -1156,6 +1156,7 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
 };
 
 export function hasEditorialContinuation(kind: EditorialContentKind, slug: string) {
+  if (kind === "briefing" && slug === "paper-carton-separate-recycling-2027") return true;
   if (kind === "column" && (slug === "retirement-of-86-generation-civic-era-2026" || slug === "democracy-belongs-to-citizens-2026")) return true;
   if (kind === "column" && slug === "beyond-industrialization-democratization-citizenization-2026") return true;
   if (kind === "column" && slug === "mbc-basic-income-population-competition-2026") return true;
@@ -1239,6 +1240,19 @@ export function hasEditorialContinuation(kind: EditorialContentKind, slug: strin
 }
 
 export function getEditorialContinuation(kind: EditorialContentKind, slug: string, language: Language): EditorialContinuation | undefined {
+  if (kind === "briefing" && slug === "paper-carton-separate-recycling-2027") return language === "ko" ? {
+    href: "/columns/citizens-dilemma-05-recycling-group-chat",
+    title: "분리수거장에 버린 상자, 송장 사진을 단톡방에 올려도 될까요?",
+    relationship: "생활 속 시민의 책임",
+    reason: "분리수거장에서 생기는 갈등과 이웃의 사생활을 함께 살펴봅니다.",
+    listHref: "/briefings", listLabel: "브리핑 전체 보기",
+  } : {
+    href: "/columns/citizens-dilemma-05-recycling-group-chat",
+    title: "Boxes Left at the Recycling Area: Should I Post the Shipping Label in the Group Chat?",
+    relationship: "Civic responsibility in daily life",
+    reason: "Consider how recycling-area disputes can affect neighbors’ privacy.",
+    listHref: "/briefings", listLabel: "All briefings",
+  };
   if (kind === "briefing" && slug === "telemedicine-patient-guide-2026") return language === "ko" ? {
     href: "/briefings/health-insurance-state-support-144-percent-citizen-cost-2026",
     title: "건강보험 국고지원 20% 기준, 예산은 14.4%…내 보험료는 어떻게 되나",

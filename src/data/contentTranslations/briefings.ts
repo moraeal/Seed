@@ -1,3 +1,4 @@
+import { paperCartonEnglish } from "../paperCartonBriefing";
 import { telemedicineEnglish } from "../telemedicineBriefing";
 import { government24AiEnglish } from "../government24AiBriefing";
 import { livelihoodCreditEnglish } from "../livelihoodCreditBriefing";
@@ -49,6 +50,7 @@ import { youthRentCredit2026Translation } from "./youthRentCredit2026";
 import { farmlandRetirementTranslation } from "./briefingFarmlandRetirement";
 
 export const briefingTranslations: Record<string, BriefingTranslation> = {
+  "paper-carton-separate-recycling-2027": paperCartonEnglish,
   "telemedicine-patient-guide-2026": telemedicineEnglish,
   "government24-ai-secretary-citizen-guide-2026": government24AiEnglish,
   "livelihood-credit-loan-not-grant-2026": livelihoodCreditEnglish,
