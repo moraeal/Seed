@@ -1,3 +1,4 @@
+import { haveYouEatenRingsEnglish } from "../../columns/haveYouEatenRings";
 import { seedCitizensEnglish } from "../../columns/seedCitizens";
 import { peterThielDemocracyEnglish } from "../../columns/peterThielDemocracy";
 import { communityChestOversightEnglish } from "../../columns/communityChestOversight";
@@ -204,6 +205,7 @@ import { issue43 } from "./issue43";
 import type { ColumnTranslation } from "../types";
 
 export const columnTranslations: Record<number, ColumnTranslation> = {
+  205: haveYouEatenRingsEnglish,
   204: seedCitizensEnglish,
   203: peterThielDemocracyEnglish,
   202: communityChestOversightEnglish,
