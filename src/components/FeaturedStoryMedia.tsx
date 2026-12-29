@@ -22,7 +22,7 @@ export default function FeaturedStoryMedia({ to, imageSrc, imageAlt, animate, ko
         fetchPriority="high"
         referrerPolicy="no-referrer"
         onLoad={() => setLoaded(true)}
-        className={`absolute inset-0 h-full w-full object-cover ${animate && loaded ? "featured-story-zoom" : ""}`}
+        className={`absolute inset-0 h-full w-full object-cover ${imageSrc.includes("columns/who-sent-the-students-2026/hero.webp") ? "object-top " : ""}${animate && loaded ? "featured-story-zoom" : ""}`}
       />
     </Link>
   );
