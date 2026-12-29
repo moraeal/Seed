@@ -37,6 +37,10 @@ const extraContinuations: Record<string, { ko: EditorialContinuation; en: Editor
     ko: { href: "/monitoring/military-academy-integration-tracker", title: "사관학교를 합치면 군은 강해지나", relationship: "사관학교 통합 뉴스트래커", reason: "통합안의 변화와 사업비 추산, 생도 설문을 날짜별로 확인합니다.", listHref: "/columns", listLabel: "칼럼 전체 보기" },
     en: { href: "/monitoring/military-academy-integration-tracker", title: "Will Merging the Service Academies Make the Military Stronger?", relationship: "Service academy tracker", reason: "Follow revisions to the integration plan, cost estimates and the cadet survey.", listHref: "/columns", listLabel: "All columns" },
   },
+  "column:have-you-eaten-05-daegu-gwangju": {
+    ko: { href: "/columns/have-you-eaten-04-empty-chair", title: "정이 든다는 것은, 그 사람의 빈자리를 알아보는 일", relationship: "밥은 드셨습니까 · ④편", reason: "단골의 빈소에 커피를 들고 간 카페 주인의 이야기입니다.", listHref: "/series/have-you-eaten", listLabel: "연재 전체 보기" },
+    en: { href: "/columns/have-you-eaten-04-empty-chair", title: "Growing Fond of Someone Means Noticing Their Empty Chair", relationship: "Have You Eaten? · Part 4", reason: "A café owner brings coffee to a regular’s funeral.", listHref: "/series/have-you-eaten", listLabel: "All essays in the series" },
+  },
   "column:have-you-eaten-04-empty-chair": {
     ko: { href: "/columns/have-you-eaten-03-ojirap", title: "고마운 오지랖, 대답하고 싶지 않은 질문", relationship: "밥은 드셨습니까 · ③편", reason: "식사 도중 먼저 일어나는 이웃에게 어떻게 인사를 건넬지 생각한 지난 편입니다.", listHref: "/series/have-you-eaten", listLabel: "연재 전체 보기" },
     en: { href: "/columns/have-you-eaten-03-ojirap", title: "When a Helping Hand Comes with a Question You’d Rather Not Answer", relationship: "Have You Eaten? · Part 3", reason: "What can we say to a neighbor who leaves the table early?", listHref: "/series/have-you-eaten", listLabel: "All essays in the series" },

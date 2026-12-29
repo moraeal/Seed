@@ -3,7 +3,7 @@ import type { ColumnTranslation } from "../contentTranslations/types";
 
 export const seedThoughtFourPrinciplesColumn: SeedColumn = {
   "slug": "seed-thought-15-four-principles",
-  "issue": 205,
+  "issue": 206,
   "title": "제보 한 건 앞에서 씨드의 네 원칙을 묻다",
   "subtitle": "씨앗을 만든 생각 ⑮",
   "date": "2026-12-29",

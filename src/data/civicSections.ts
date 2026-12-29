@@ -44,6 +44,7 @@ export function getCivicSectionForArticle(path: string) {
 // suitable stories here in the same publishing update, regardless of category.
 export const civicLifeArticlePaths = [
   "/columns/seed-thought-15-four-principles",
+  "/columns/have-you-eaten-05-daegu-gwangju",
   "/monitoring/tax/commentary/tax-refund-fairness-2026",
   "/columns/age-of-seed-citizens",
   "/briefings/paper-carton-separate-recycling-2027",
