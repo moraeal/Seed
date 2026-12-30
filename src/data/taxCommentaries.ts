@@ -1,3 +1,4 @@
+import { nhisPayrollTaxWatch2026 } from "./nhisPayrollTaxWatch2026";
 import { taxRefundFairness2026 } from "./taxRefundFairness2026";
 import { newLeapFundDebtPurchase2026 } from "./newLeapFundDebtPurchase2026";
 import { fuelPriceCapCompensation2026 } from "./fuelPriceCapCompensation2026";
@@ -69,6 +70,7 @@ export type TaxCommentary = {
 };
 
 export const taxCommentaries: TaxCommentary[] = [
+  nhisPayrollTaxWatch2026,
   taxRefundFairness2026,
   newLeapFundDebtPurchase2026,
   fuelPriceCapCompensation2026,
