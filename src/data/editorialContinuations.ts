@@ -909,6 +909,10 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
     "ko": { "href": "/columns/neighborhood-clinics-patient-care-laboratory-reform-2026", "title": "동네의원을 어렵게 하면서 국민 건강을 지킬 수 있나", "relationship": "동네의료와 시민", "reason": "정부의 최종 시행안에 앞서 동네 진료실의 현장과 의료 접근성을 살펴본 글입니다.", "listHref": "/civic-life", "listLabel": "시민생활 전체 보기" },
     "en": { "href": "/columns/neighborhood-clinics-patient-care-laboratory-reform-2026", "title": "Can We Protect Public Health While Squeezing Neighborhood Clinics?", "relationship": "Local medicine and citizens", "reason": "Read the earlier column on local clinical practice and access to care before final implementation.", "listHref": "/civic-life", "listLabel": "All Civic Life articles" }
   },
+  "column:kim-nuri-silence-2026": {
+    "ko": {"href":"/columns/student-protests-conspiracy-theories-2026","title":"그럴 줄 알았다. 이젠 음모론이다","relationship":"대학생 시위와 시민의 판단","reason":"탄핵소추에 반대하는 학생들의 주장보다 집회의 배후에 관심이 쏠린 경위를 앞선 칼럼에서 짚었습니다.","listHref":"/columns","listLabel":"칼럼 전체 보기"},
+    "en": {"href":"/columns/student-protests-conspiracy-theories-2026","title":"I Knew It. Here Come the Conspiracy Theories.","relationship":"Students and civic judgment","reason":"The previous column looks at how speculation about the organizers came to overshadow the students’ arguments against impeachment.","listHref":"/columns","listLabel":"All columns"}
+  },
   "column:student-protests-conspiracy-theories-2026": {
     "ko": {"href":"/columns/who-sent-the-students-2026","title":"우리가 대학생일 때는 민주투사였고, 너희는 동원된 학생들이냐","relationship":"학생 시위와 배후설","reason":"서울대 학생총회와 교복 행진 후원 내역을 살펴본 앞선 칼럼입니다.","listHref":"/columns","listLabel":"칼럼 전체 보기"},
     "en": {"href":"/columns/who-sent-the-students-2026","title":"We Were Democracy Activists. Were Today’s Students Just Sent There?","relationship":"Student protests","reason":"The preceding column examines campus votes and funding for the school uniform march.","listHref":"/columns","listLabel":"All columns"}
