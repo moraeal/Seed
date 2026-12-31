@@ -9,6 +9,7 @@ const homeTopicGroups: Record<string, string[]> = {
   "neighborhood-clinic-laboratory-reform": ["/columns/neighborhood-clinics-patient-care-laboratory-reform-2026", "/columns/clinic-laboratory-fee-reform-2027"],
   "basic-society-panel": ["/columns/basic-society-citizens-panel-2026", "/columns/welfare-exit-risk-work-and-fairness"],
   "chief-justice-impeachment": [
+  "/columns/student-protests-conspiracy-theories-2026",
   "/columns/who-sent-the-students-2026",
   "/columns/age-of-seed-citizens",
   "/columns/remembering-choi-un-ho",

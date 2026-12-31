@@ -909,6 +909,10 @@ const novemberReadingLinks: Record<string, Record<Language, EditorialContinuatio
     "ko": { "href": "/columns/neighborhood-clinics-patient-care-laboratory-reform-2026", "title": "동네의원을 어렵게 하면서 국민 건강을 지킬 수 있나", "relationship": "동네의료와 시민", "reason": "정부의 최종 시행안에 앞서 동네 진료실의 현장과 의료 접근성을 살펴본 글입니다.", "listHref": "/civic-life", "listLabel": "시민생활 전체 보기" },
     "en": { "href": "/columns/neighborhood-clinics-patient-care-laboratory-reform-2026", "title": "Can We Protect Public Health While Squeezing Neighborhood Clinics?", "relationship": "Local medicine and citizens", "reason": "Read the earlier column on local clinical practice and access to care before final implementation.", "listHref": "/civic-life", "listLabel": "All Civic Life articles" }
   },
+  "column:student-protests-conspiracy-theories-2026": {
+    "ko": {"href":"/columns/who-sent-the-students-2026","title":"우리가 대학생일 때는 민주투사였고, 너희는 동원된 학생들이냐","relationship":"학생 시위와 배후설","reason":"서울대 학생총회와 교복 행진 후원 내역을 살펴본 앞선 칼럼입니다.","listHref":"/columns","listLabel":"칼럼 전체 보기"},
+    "en": {"href":"/columns/who-sent-the-students-2026","title":"We Were Democracy Activists. Were Today’s Students Just Sent There?","relationship":"Student protests","reason":"The preceding column examines campus votes and funding for the school uniform march.","listHref":"/columns","listLabel":"All columns"}
+  },
   "column:who-sent-the-students-2026": {
     "ko": {"href":"/columns/retirement-of-86-generation-civic-era-2026","title":"86세대의 퇴장, 새로운 시민의 시대는 열리는가?","relationship":"86세대와 대학생","reason":"1987년 거리에서 독재타도를 외쳤던 세대가 오늘 국회로 행진하는 학생들에게서 무엇을 들어야 할지 묻습니다.","listHref":"/columns","listLabel":"칼럼 전체 보기"},
     "en": {"href":"/columns/retirement-of-86-generation-civic-era-2026","title":"The 86 Generation's Exit: Is a New Civic Era Dawning?","relationship":"Two generations in the streets","reason":"What can South Koreans who marched against dictatorship in 1987 learn from students marching on the National Assembly today?","listHref":"/columns","listLabel":"All columns"}

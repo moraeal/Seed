@@ -1,3 +1,4 @@
+import { studentProtestConspiraciesEnglish } from "../../columns/studentProtestConspiracies";
 import { whoSentTheStudentsEnglish } from "../../columns/whoSentTheStudents";
 import { seedThoughtFourPrinciplesEnglish } from "../../columns/seedThoughtFourPrinciples";
 import { haveYouEatenRingsEnglish } from "../../columns/haveYouEatenRings";
@@ -207,6 +208,7 @@ import { issue43 } from "./issue43";
 import type { ColumnTranslation } from "../types";
 
 export const columnTranslations: Record<number, ColumnTranslation> = {
+  208: studentProtestConspiraciesEnglish,
   207: whoSentTheStudentsEnglish,
   206: seedThoughtFourPrinciplesEnglish,
   205: haveYouEatenRingsEnglish,
