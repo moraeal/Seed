@@ -69,7 +69,7 @@ export const studentProtestConspiracies: SeedColumn = {
         "대학생 시위가 새로운 국면으로 넘어갔다. 23일 신촌에서 국회까지 걸어간 대학생들은 국회 다수당이 탄핵소추권을 이렇게 써도 되느냐고 따졌다.",
         "그날 한국외대 김주은 씨는 조 대법원장에게 책임을 묻는 과정에 문제가 있다고 했다. [3]",
         "엿새 뒤 홍익대 학생총회에선 한 재학생이 대학 선배 김어준 씨를 향해 청년들의 노력을 매도하지 말라고 항변했다. [4]",
-        "1980년대 민주화운동을 한 내게 선전과 선동은 낯익은 말이다. 여론전에서 가장 힘센 사람은 무엇을 놓고 싸울지 정하는 사람이다.",
+        "여론전에서 가장 힘센 사람은 무엇을 놓고 싸울지 정하는 사람이다.",
         "학생들이 외친 대로 ‘판결 불복’이 쟁점이 되면 이재명 대통령의 선거법 재판을 문제 삼아 대법원장 탄핵소추를 밀어붙인 민주당이 답해야 한다. ‘극우의 대학가 침투’가 쟁점이 되면 총학생회장이 어느 동아리 출신인지가 뉴스가 된다.",
         "운동권 좌파의 전매특허처럼 여겨지던 여론전과 선전·선동이 다시 시작됐다. 학생들이 다 극우라고 우길 필요도 없다. 학생들 말에 귀를 기울이던 시민이 ‘그런데 그 학생들도 뒤가 좀 수상하다더군’ 하고 돌아서면 그만이다."
       ]
@@ -290,7 +290,7 @@ export const studentProtestConspiraciesEnglish: ColumnTranslation = {
         "The student protests have entered a new phase. On December 23, university students marched from Sinchon to the National Assembly to ask whether the parliamentary majority was entitled to use its impeachment power this way.",
         "Kim Ju-eun, a student at Hankuk University of Foreign Studies, questioned the way lawmakers were seeking to hold the chief justice accountable. [3]",
         "Six days later, at a student assembly at Hongik University, a student was telling Kim Eo-jun, a fellow Hongik alumnus, to stop disparaging the efforts of young people. [4]",
-        "I was in South Korea’s democracy movement in the 1980s. We were well acquainted with propaganda and agitation. In a contest for public opinion, the person who gets to choose the subject has considerable power.",
+        "In a contest for public opinion, the person who gets to choose the subject has considerable power.",
         "If, as the students charged, the governing Democratic Party refused to accept a court ruling, the party has to explain why it cited President Lee Jae-myung’s election law case in its drive to impeach the chief justice. Make the issue far-right infiltration of campuses, and suddenly the news is which student club a council president belonged to.",
         "The old campus left had a reputation for this kind of campaigning. Its tactics are back. There is no need to persuade anyone that every student is a far-right activist. It’s enough for a citizen who was listening to the students to walk away thinking, “I hear there’s something fishy about the people behind them.”"
       ]
