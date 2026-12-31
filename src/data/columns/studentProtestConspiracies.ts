@@ -127,7 +127,7 @@ export const studentProtestConspiracies: SeedColumn = {
       "paragraphs": [
         "연합뉴스에 따르면 31일 오후 3시까지 조 대법원장 탄핵소추 규탄 결의안을 채택한 대학은 75곳이다. 학생총회와 총투표 등에서 규탄에 찬성한 학생은 10만 명을 넘었다.",
         "이날 한국외대에 모인 총학생회 대표들은 국회에 탄핵소추 철회를 요구했다. 이재명 대통령과 조정식 국회의장에게는 사법권 독립에 대한 입장을 밝혀 달라고 했다. 정치권의 답변과 조치가 없으면 내년 1월 8일 여의도에 다시 모이겠다고 했다. [20]",
-        "나는 학생이 열 명만 나왔어도 이번 탄핵소추에 반대했을 것이다. 여섯 가지 소추 사유 가운데 특히 이재명 대통령의 선거법 재판이 마음에 걸린다. 자기 당 대선 후보의 재판을 맡았던 대법원장을 국회 다수당이 탄핵소추해 직무를 정지시킨 선례가 두렵다.",
+        "내가 조희대 대법원장 탄핵에 반대하는 이유는 분명하다. 국회 다수당이 자기 당 대통령 후보의 재판을 담당했던 대법원장을 탄핵소추하고 직무를 정지시켰다는 사실 때문이다. 이런 선례가 남는다면 앞으로 어느 판사가 살아 있는 권력에 불리한 판결을 소신껏 내릴 수 있겠는가.",
         "국회 측은 판결 내용이 아닌 재판 절차를 문제 삼았다고 했다. 그렇다면 재판을 이례적으로 서둘렀다는 설명에서 한 걸음 더 나가야 한다. 조희대가 무슨 법을 어떻게 어겼는가. [21]",
         "29일 첫 변론준비기일에서 헌법재판소도 국회 측에 구체적인 위반 행위와 해당 헌법·법률 조항을 명확히 하라고 했다. 조 대법원장 측에는 이 대통령 선거법 재판의 진행 경위를 설명하라고 했다. [22]",
         "국민이 뽑아 준 사람도 제 마음대로 다 할 수는 없다는 것, 나는 그게 지금 젊은이들이 요구하는 민주화라고 생각한다.",
@@ -348,7 +348,7 @@ export const studentProtestConspiraciesEnglish: ColumnTranslation = {
       "paragraphs": [
         "By 3 p.m. on December 31, students at 75 universities had adopted resolutions condemning the impeachment vote, according to Yonhap. More than 100,000 students had voted in favor of those resolutions at student assemblies and in campus ballots.",
         "Meeting that day at Hankuk University of Foreign Studies, student council representatives called on the Assembly to withdraw the impeachment. They asked President Lee and National Assembly Speaker Cho Jung-sik to state their positions on judicial independence. Without a meaningful response, they said, they would return to Yeouido on January 8, 2027. [20]",
-        "I would have opposed this impeachment if only ten students had shown up. Of the six grounds cited, the one involving Lee’s election law case troubles me most. A parliamentary majority has used impeachment to suspend the chief justice who presided over a case involving its own presidential candidate. I fear the precedent.",
+        "My reason for opposing the impeachment of Chief Justice Cho Hee-dae is simple. The majority party in the National Assembly voted to impeach the chief justice who had presided over its own presidential candidate’s case, suspending him from his duties. With that precedent, what judge will feel free to rule against those in power?",
         "The Assembly’s lawyers say they distinguish between the merits of a ruling and the conduct of a trial. Then they need to go a step beyond saying the proceedings were unusually fast. What law did Cho break, and how? [21]",
         "At the first preliminary hearing on December 29, the Constitutional Court asked the Assembly’s lawyers to specify the acts at issue and the constitutional or statutory provisions allegedly violated. It also asked the chief justice’s side to explain how the election law case had proceeded. [22]",
         "Even the people we elect can’t do as they please. To my mind, that’s what this generation’s demand for democracy comes down to.",
