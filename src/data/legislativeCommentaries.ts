@@ -1,3 +1,4 @@
+import { repatriationJudicialReview } from "./repatriationJudicialReview";
 import { constitutionalComplaintWatch } from "./constitutionalComplaintWatch";
 import { dawnDeliveryWatch } from "./dawnDeliveryWatch";
 import { assemblyBillReview } from "./assemblyBillReview";
@@ -76,6 +77,7 @@ export const linkedLegislativeColumnCommentaries = [{
 }];
 
 export const legislativeCommentaries: LegislativeCommentary[] = [
+  repatriationJudicialReview,
   constitutionalComplaintWatch,
   dawnDeliveryWatch,
   assemblyBillReview,
