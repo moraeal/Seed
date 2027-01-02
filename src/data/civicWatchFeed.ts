@@ -1,3 +1,4 @@
+import { repatriationJudicialReview } from "./repatriationJudicialReview";
 import { constitutionalComplaintWatch } from "./constitutionalComplaintWatch";
 import { dawnDeliveryWatch } from "./dawnDeliveryWatch";
 import { assemblyBillReview } from "./assemblyBillReview";
@@ -99,6 +100,7 @@ export function getIssueWatchRows(language: Language) {
 export function getCivicWatchFeed(language: Language, bills: LegislativeBill[] = []): CivicWatchItem[] {
   const ko = language === "ko";
   const items: CivicWatchItem[] = [
+    { key: `legislation-${repatriationJudicialReview.slug}`, category: "legislation", date: repatriationJudicialReview.date, to: `/monitoring/legislation/commentary/${repatriationJudicialReview.slug}`, title: repatriationJudicialReview.editions[language].title, summary: repatriationJudicialReview.editions[language].summary, status: ko ? "입법논평" : "Legislative commentary" },
     { key: `legislation-${constitutionalComplaintWatch.slug}`, category: "legislation", date: constitutionalComplaintWatch.date, to: `/monitoring/legislation/commentary/${constitutionalComplaintWatch.slug}`, title: constitutionalComplaintWatch.editions[language].title, summary: constitutionalComplaintWatch.editions[language].summary, status: ko ? "입법논평" : "Legislative commentary" },
     { key: `legislation-${dawnDeliveryWatch.slug}`, category: "legislation", date: dawnDeliveryWatch.date, to: `/monitoring/legislation/commentary/${dawnDeliveryWatch.slug}`, title: dawnDeliveryWatch.editions[language].title, summary: dawnDeliveryWatch.editions[language].summary, status: ko ? "입법논평" : "Legislative commentary" },
     { key: `legislation-${assemblyBillReview.slug}`, category: "legislation", date: assemblyBillReview.date, to: `/monitoring/legislation/commentary/${assemblyBillReview.slug}`, title: assemblyBillReview.editions[language].title, summary: assemblyBillReview.editions[language].summary, status: ko ? "입법논평" : "Legislative commentary" },
